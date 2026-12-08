@@ -1,0 +1,154 @@
+{
+  "citations": [
+    {
+      "id": "kepes-1944",
+      "author": "György Kepes",
+      "year": "1944",
+      "title": "Language of Vision",
+      "venue": "Paul Theobald, Chicago (with introductory essays by S. Giedion and S. I. Hayakawa)",
+      "rights_note": "Active copyright anthology/monograph with third-party visual plates; referenced strictly via independent exact symbolic formalizations with zero verbatim quotes or scans."
+    },
+    {
+      "id": "kepes-1956",
+      "author": "György Kepes (ed.)",
+      "year": "1956",
+      "title": "The New Landscape in Art and Science",
+      "venue": "Paul Theobald and Co., Chicago",
+      "rights_note": "Composite anthology with third-party scientific and artistic copyrights; referenced strictly via bibliographic pointers and original mathematical models."
+    },
+    {
+      "id": "kepes-1960",
+      "author": "György Kepes (ed.)",
+      "year": "1960",
+      "title": "The Visual Arts Today",
+      "venue": "Wesleyan University Press, Middletown, CT (originally Daedalus, Vol. 89, No. 1, Winter 1960)",
+      "rights_note": "In copyright through 2055 (US); cited strictly for bibliographic completeness with zero quoted text."
+    },
+    {
+      "id": "kepes-1965-education",
+      "author": "György Kepes (ed.)",
+      "year": "1965",
+      "title": "Education of Vision (Vision + Value Series, Vol. 1)",
+      "venue": "George Braziller, New York",
+      "rights_note": "In copyright through 2060 (US) and 2072–2093+ (EU); cataloged strictly via essay-level concordance with zero verbatim text or plates."
+    },
+    {
+      "id": "kepes-1965-structure",
+      "author": "György Kepes (ed.)",
+      "year": "1965",
+      "title": "Structure in Art and in Science (Vision + Value Series, Vol. 2)",
+      "venue": "George Braziller, New York",
+      "rights_note": "In copyright through 2060 (US) and 2072–2093+ (EU); cataloged strictly via essay-level concordance with zero verbatim text or plates."
+    },
+    {
+      "id": "kepes-1965-motion",
+      "author": "György Kepes (ed.)",
+      "year": "1965",
+      "title": "The Nature and Art of Motion (Vision + Value Series, Vol. 3)",
+      "venue": "George Braziller, New York",
+      "rights_note": "In copyright through 2060 (US) and 2072–2093+ (EU); cataloged strictly via essay-level concordance with zero verbatim text or plates."
+    },
+    {
+      "id": "kepes-1966-module",
+      "author": "György Kepes (ed.)",
+      "year": "1966",
+      "title": "Module, Proportion, Symmetry, Rhythm (Vision + Value Series, Vol. 4)",
+      "venue": "George Braziller, New York",
+      "rights_note": "In copyright through 2061 (US) and 2072–2093+ (EU); mathematical themes independently derived and proved in exact SymPy with zero verbatim text or plates."
+    },
+    {
+      "id": "kepes-1966-object",
+      "author": "György Kepes (ed.)",
+      "year": "1966",
+      "title": "The Man-Made Object (Vision + Value Series, Vol. 5)",
+      "venue": "George Braziller, New York",
+      "rights_note": "In copyright through 2061 (US) and 2072–2093+ (EU); cataloged strictly via essay-level concordance with zero verbatim text or plates."
+    },
+    {
+      "id": "kepes-1966-sign",
+      "author": "György Kepes (ed.)",
+      "year": "1966",
+      "title": "Sign, Image, Symbol (Vision + Value Series, Vol. 6)",
+      "venue": "George Braziller, New York",
+      "rights_note": "In copyright through 2061 (US) and 2072–2093+ (EU); cataloged strictly via essay-level concordance with zero verbatim text or plates."
+    },
+    {
+      "id": "kepes-1972-environment",
+      "author": "György Kepes (ed.)",
+      "year": "1972",
+      "title": "Arts of the Environment",
+      "venue": "George Braziller, New York (seventh Braziller volume extending Vision + Value)",
+      "rights_note": "In copyright through 2067 (US) and 2072–2093+ (EU); cataloged strictly via bibliographic concordance with zero verbatim text or plates."
+    },
+    {
+      "id": "blakinger-2016",
+      "author": "John R. Blakinger",
+      "year": "2016",
+      "title": "The Aesthetics of Collaboration: Complicity and Conversion at MIT's Center for Advanced Visual Studies",
+      "venue": "Tate Papers, No. 25 (Spring 2016), Tate Research Publication",
+      "url": "https://www.tate.org.uk/research/publications/tate-papers/25/aesthetics-of-collaboration",
+      "rights_note": "Open-access scholarly history; referenced strictly via external URL and bibliographic citation."
+    },
+    {
+      "id": "aaa-kepes-papers",
+      "author": "Archives of American Art, Smithsonian Institution",
+      "year": "1919–2002",
+      "title": "György Kepes Papers, 1919–2002 (Finding Aid 725)",
+      "venue": "Smithsonian Archives of American Art, Washington, D.C.",
+      "url": "https://www.aaa.si.edu/collections/gyorgy-kepes-papers-725",
+      "rights_note": "Primary archival finding aid; external institutional pointer."
+    },
+    {
+      "id": "mit-mc0773",
+      "author": "MIT Libraries, Department of Distinctive Collections",
+      "year": "1937–2001",
+      "title": "György Kepes Papers (MC-0773)",
+      "venue": "Massachusetts Institute of Technology Libraries, Cambridge, MA",
+      "url": "https://archivesspace.mit.edu/repositories/2/resources/1345",
+      "rights_note": "Primary institutional finding aid for Kepes's MIT faculty papers."
+    },
+    {
+      "id": "mit-ac0664",
+      "author": "MIT Libraries, Department of Distinctive Collections",
+      "year": "1967–2009",
+      "title": "MIT Center for Advanced Visual Studies (CAVS) Records (AC-0664)",
+      "venue": "Massachusetts Institute of Technology Libraries, Cambridge, MA",
+      "url": "https://archivesspace.mit.edu/repositories/2/resources/1357",
+      "rights_note": "Primary institutional finding aid for MIT CAVS archives; see also MIT ACT CAVS portal (https://act.mit.edu/cavs)."
+    },
+    {
+      "id": "stanford-m1796",
+      "author": "Stanford University Libraries, Department of Special Collections",
+      "year": "1928–2001",
+      "title": "György Kepes Papers (M1796)",
+      "venue": "Online Archive of California / Stanford University Special Collections",
+      "url": "https://oac.cdlib.org/findaid/ark:/13030/c80r9v19",
+      "rights_note": "Primary archival finding aid documenting correspondence, manuscripts, and exhibition files."
+    },
+    {
+      "id": "eger-kepes-centre",
+      "author": "Kepes Visual Centre (Kepes Intézet)",
+      "year": "1991–present",
+      "title": "György Kepes Permanent Collection & Visual Centre, Eger",
+      "venue": "Eger, Hungary",
+      "url": "http://www.kepeskozpont.hu/",
+      "rights_note": "Permanent Hungarian museum archive established with Kepes's donation."
+    },
+    {
+      "id": "thompson-1917",
+      "author": "Sir D'Arcy Wentworth Thompson",
+      "year": "1917",
+      "title": "On Growth and Form",
+      "venue": "Cambridge University Press (1st ed. 1917, public domain in US)",
+      "repository": "geometor/thompson"
+    },
+    {
+      "id": "hambidge-1920",
+      "author": "Jay Hambidge",
+      "year": "1920",
+      "title": "Dynamic Symmetry: The Greek Vase",
+      "venue": "Yale University Press, New Haven (public domain in US)",
+      "repository": "geometor/hambidge"
+    }
+  ]
+}

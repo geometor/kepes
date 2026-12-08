@@ -1,0 +1,430 @@
+{
+  "catalog": "kepes",
+  "copyright_policy": "Bibliographic metadata and thematic cross-corpus mappings only; zero quoted text or scanned figures.",
+  "sister_repositories": [
+    "thompson",
+    "hambidge",
+    "durer",
+    "pacioli",
+    "kepler",
+    "byrne",
+    "haeckel",
+    "turing",
+    "kayser",
+    "polyhedra",
+    "phyllotaxis",
+    "trees",
+    "wildberger",
+    "divine",
+    "euclid"
+  ],
+  "works_concordance": [
+    {
+      "work_id": "kepes-1944-language-of-vision",
+      "title": "Language of Vision",
+      "year": 1944,
+      "publisher": "Paul Theobald, Chicago",
+      "role": "Monograph by György Kepes (introductory essays by S. Giedion and S. I. Hayakawa)",
+      "catalog_entries": ["KEPES-01", "KEPES-08"],
+      "key_themes": [
+        "Plastic organization of the picture plane",
+        "Dynamic visual equilibrium and optical weight balance",
+        "Figure-ground articulation and spatial depth cues",
+        "Transparency, overlapping planes, and perceptual hierarchy"
+      ],
+      "geometor_witnesses": [
+        {
+          "repo": "byrne",
+          "relation": "Chromatic visual-grammar encoding of geometric primitives (Elements in color, 1847) anticipating Kepes's optical coding and GEOMETOR's 5-layer SVG semantics."
+        },
+        {
+          "repo": "hambidge",
+          "relation": "Dynamic symmetry diagonals and root-rectangle subdivisions underlying balanced planar layout."
+        }
+      ]
+    },
+    {
+      "work_id": "kepes-1956-new-landscape",
+      "title": "The New Landscape in Art and Science",
+      "year": 1956,
+      "publisher": "Paul Theobald, Chicago",
+      "role": "Edited anthology and visual morphology survey by György Kepes",
+      "catalog_entries": ["KEPES-05", "KEPES-06"],
+      "notable_contributors": [
+        "Norbert Wiener (Pure Patterns in a Natural World)",
+        "Lancelot Law Whyte (Order and Disorder)",
+        "Naum Gabo",
+        "Jean Arp",
+        "Charles Morris",
+        "S. Giedion",
+        "Walter Gropius",
+        "Richard Neutra",
+        "Heinz Werner"
+      ],
+      "geometor_witnesses": [
+        {
+          "repo": "haeckel",
+          "relation": "Microscopic symmetry and radiolarian polyhedral morphology (Kunstformen der Natur, 1899–1904) paralleled by mid-century photomicrography."
+        },
+        {
+          "repo": "thompson",
+          "relation": "Physical morphogenesis, splash crowns, soap films, and spiral shells (On Growth and Form, 1917)."
+        },
+        {
+          "repo": "kayser",
+          "relation": "Acoustic standing-wave ratios (Chladni integer modes m/n) directly corresponding to Hans Kayser's rational Lambdoma lattice."
+        },
+        {
+          "repo": "turing",
+          "relation": "Mathematical pattern-formation dynamics (reaction-diffusion eigenmodes and spherical harmonics, 1952–1954)."
+        }
+      ]
+    },
+    {
+      "work_id": "kepes-1965-vv1-education-of-vision",
+      "title": "Education of Vision (Vision + Value, Vol. 1)",
+      "year": 1965,
+      "publisher": "George Braziller, New York",
+      "catalog_entries": ["KEPES-01", "KEPES-07", "KEPES-08"],
+      "notable_contributors": [
+        "Rudolf Arnheim (Visual Thinking)",
+        "Johannes Itten (The Foundation Course at the Bauhaus)",
+        "Tomás Maldonado & Gui Bonsiepe (Science and Design)",
+        "Anton Ehrenzweig (Conscious Planning and Unconscious Scanning)",
+        "Gerald Holton (Conveying Science by Visual Presentation)",
+        "Wolfgang Metzger (The Influence of Aesthetic Examples)",
+        "William J. J. Gordon (The Metaphorical Way of Knowing)"
+      ],
+      "geometor_witnesses": [
+        {
+          "repo": "byrne",
+          "relation": "Visual proof pedagogy communicating deductive structure without heavy algebraic notation."
+        },
+        {
+          "repo": "durer",
+          "relation": "Renaissance workshop geometry manuals (Underweysung der Messung, 1525) linking craft education with exact projection."
+        }
+      ]
+    },
+    {
+      "work_id": "kepes-1965-vv2-structure-in-art-and-science",
+      "title": "Structure in Art and in Science (Vision + Value, Vol. 2)",
+      "year": 1965,
+      "publisher": "George Braziller, New York",
+      "catalog_entries": ["KEPES-03", "KEPES-06", "KEPES-07"],
+      "notable_contributors": [
+        "Lancelot Law Whyte (Atomism, Structure, and Form)",
+        "Cyril Stanley Smith (Structure, Substructure, Superstructure)",
+        "R. Buckminster Fuller (Conceptuality of Fundamental Structures)",
+        "Eduard F. Sekler (Structure, Construction, Tectonics)",
+        "Pier Luigi Nervi (Is Architecture Moving Toward Unchangeable Forms?)",
+        "Jacob Bronowski (The Discovery of Form)",
+        "Max Bill (Structure as Art? Art as Structure?)",
+        "Richard Lippold (Illusion as Structure)"
+      ],
+      "geometor_witnesses": [
+        {
+          "repo": "polyhedra",
+          "relation": "Exact symbolic Platonic, Archimedean, and geodesic truss symmetries studied by Fuller and Smith."
+        },
+        {
+          "repo": "kepler",
+          "relation": "Six-cornered snowflake packing (Strena, 1611) and cosmic polyhedral nesting (Mysterium Cosmographicum, 1596)."
+        },
+        {
+          "repo": "thompson",
+          "relation": "Cellular minimal-energy foams and structural engineering analogies in living skeletons."
+        }
+      ]
+    },
+    {
+      "work_id": "kepes-1965-vv3-nature-and-art-of-motion",
+      "title": "The Nature and Art of Motion (Vision + Value, Vol. 3)",
+      "year": 1965,
+      "publisher": "George Braziller, New York",
+      "catalog_entries": ["KEPES-05", "KEPES-07", "KEPES-08"],
+      "notable_contributors": [
+        "Gerald Holton (On Trying to Understand Scientific Genius / Motion)",
+        "James S. Ackerman (On Scientia)",
+        "Gillo Dorfles (Motion in Architecture)",
+        "Hans Richter (My Experience with Movement in Painting and in Film)",
+        "George Rickey (The Morphology of Movement: A Study of Kinetic Art)",
+        "Stanley William Hayter (Orientation, Direction, Cheirality, Velocity, and Rhythm)",
+        "Karl Gerstner (Structure and Movement)"
+      ],
+      "geometor_witnesses": [
+        {
+          "repo": "wildberger",
+          "relation": "Exact rational kinematics and rational-angle moiré rotation trajectories free of transcendental approximations."
+        },
+        {
+          "repo": "turing",
+          "relation": "Travelling oscillatory chemical waves and dynamic symmetry breaking."
+        }
+      ]
+    },
+    {
+      "work_id": "kepes-1966-vv4-module-proportion-symmetry-rhythm",
+      "title": "Module, Proportion, Symmetry, Rhythm (Vision + Value, Vol. 4)",
+      "year": 1966,
+      "publisher": "George Braziller, New York",
+      "catalog_entries": ["KEPES-02", "KEPES-03", "KEPES-04", "KEPES-05", "KEPES-07"],
+      "notable_contributors": [
+        "Philip Morrison (The Modularity of Knowing)",
+        "Stanislaw Ulam (Patterns of Growth of Figures: Mathematical Aspects)",
+        "Arthur L. Loeb (The Architecture of Crystals / Topological Valency)",
+        "C. H. Waddington (The Modular Principle and Biological Form)",
+        "Ezra D. Ehrenkrantz (Modular Number Pattern)",
+        "Richard Paul Lohse (Standard, Series, Module: New Problems and Tasks of Painting)",
+        "Anthony Hill (Art and Mathesis: Mondrian's Structures)",
+        "François Molnar (Towards Science in Art)",
+        "Ernő Lendvai (Duality and Synthesis in the Music of Béla Bartók)",
+        "John Cage (Rhythm Etc.)",
+        "Lawrence B. Anderson (Modular Coordination in Architecture)"
+      ],
+      "geometor_witnesses": [
+        {
+          "repo": "hambidge",
+          "relation": "Root rectangles (sqrt(1) through sqrt(5)) and dynamic symmetry diagonals."
+        },
+        {
+          "repo": "pacioli",
+          "relation": "Divina Proportione (1509) golden-section ratios echoed by Lendvai's Fibonacci-golden axes."
+        },
+        {
+          "repo": "durer",
+          "relation": "Modular grids, proportional canons, and regular polygonal tilings (1525)."
+        },
+        {
+          "repo": "kepler",
+          "relation": "Plane tilings and polyhedral coordination in Harmonices Mundi Book II (1619) formalized by Loeb."
+        },
+        {
+          "repo": "kayser",
+          "relation": "Just-intonation rational ratios and harmonic proportion paralleling Lendvai's musical symmetry."
+        },
+        {
+          "repo": "phyllotaxis",
+          "relation": "Fibonacci modular growth sequences and spiral lattices."
+        }
+      ]
+    },
+    {
+      "work_id": "kepes-1966-vv5-man-made-object",
+      "title": "The Man-Made Object (Vision + Value, Vol. 5)",
+      "year": 1966,
+      "publisher": "George Braziller, New York",
+      "catalog_entries": ["KEPES-07", "KEPES-08"],
+      "notable_contributors": [
+        "Gillo Dorfles (The Man-Made Object)",
+        "Marcel Breuer (The Faceted Molded Facade)",
+        "Christopher Alexander (From a Set of Forces to a Form)",
+        "Henry S. Stone, Jr.",
+        "Dore Ashton",
+        "Jean Hélion",
+        "Leo Lionni",
+        "Kazuhiko Egawa"
+      ],
+      "geometor_witnesses": [
+        {
+          "repo": "trees",
+          "relation": "Hierarchical decomposition of design forces and semi-lattice combinatorial graphs."
+        },
+        {
+          "repo": "durer",
+          "relation": "Geometric instrument design and Renaissance architectural joinery."
+        }
+      ]
+    },
+    {
+      "work_id": "kepes-1966-vv6-sign-image-symbol",
+      "title": "Sign, Image, Symbol (Vision + Value, Vol. 6)",
+      "year": 1966,
+      "publisher": "George Braziller, New York",
+      "catalog_entries": ["KEPES-07", "KEPES-08"],
+      "notable_contributors": [
+        "Lawrence K. Frank (The World as a Communication Network)",
+        "Rudolf Modley (Graphic Symbols for World-Wide Communication)",
+        "S. I. Hayakawa (The Revision of Vision)",
+        "Sigfried Giedion (Symbolic Expression in Prehistory and in the First High Civilizations)",
+        "Paul Rand (Design and the Play Instinct)",
+        "Saul Bass",
+        "Ad Reinhardt",
+        "Edmund Carpenter"
+      ],
+      "geometor_witnesses": [
+        {
+          "repo": "byrne",
+          "relation": "Symbolic color-and-shape visual signifiers replacing verbose textual identifiers in Euclidean proof."
+        },
+        {
+          "repo": "explorer",
+          "relation": "Canonical GEOMETOR 5-layer SVG semantic token architecture (--geom-*) encoding visual signs systematically."
+        }
+      ]
+    },
+    {
+      "work_id": "kepes-1972-arts-of-the-environment",
+      "title": "Arts of the Environment",
+      "year": 1972,
+      "publisher": "George Braziller, New York",
+      "role": "Seventh Braziller volume extending Vision + Value into civic, ecological, and CAVS collaborative art",
+      "catalog_entries": ["KEPES-07", "KEPES-08"],
+      "notable_contributors": [
+        "György Kepes (Art and Ecological Consciousness)",
+        "Erik H. Erikson",
+        "Kevin Lynch",
+        "Edward T. Hall",
+        "René Dubos",
+        "Jay W. Forrester",
+        "Otto Piene",
+        "Pulsa Group",
+        "Robert Smithson"
+      ],
+      "geometor_witnesses": [
+        {
+          "repo": "haeckel",
+          "relation": "Origin of the term 'ecology' (Oecologie, 1866) and unified natural morphology."
+        },
+        {
+          "repo": "thompson",
+          "relation": "Environmental physical forces shaping biological and civic form."
+        }
+      ]
+    }
+  ],
+  "mappings": [
+    {
+      "entry_id": "KEPES-01",
+      "topic": "Gestalt dynamic visual equilibrium and quadrance-tension minimization",
+      "links": [
+        {
+          "repo": "wildberger",
+          "relation": "Expresses visual moment inertia strictly via exact quadrance Q(p, c_i) without square-root approximations."
+        },
+        {
+          "repo": "divine",
+          "relation": "Golden-field Q(phi) compositional rectangles anchored in exact symbolic algebra."
+        }
+      ]
+    },
+    {
+      "entry_id": "KEPES-02",
+      "topic": "Lohse modular progressions, Lendvai Fibonacci-golden axes, and Hambidge root rectangles",
+      "links": [
+        {
+          "repo": "hambidge",
+          "relation": "Direct exact formalization of root-1 through root-5 rectangles and perpendicular reciprocal diagonals."
+        },
+        {
+          "repo": "pacioli",
+          "relation": "Golden ratio geometric mean identity major^2 = L * minor (Divina Proportione, 1509)."
+        },
+        {
+          "repo": "phyllotaxis",
+          "relation": "Fibonacci sequence and Cassini determinant identity F_{k-1} F_{k+1} - F_k^2 = (-1)^k."
+        }
+      ]
+    },
+    {
+      "entry_id": "KEPES-03",
+      "topic": "7 frieze groups, 17 wallpaper groups, and Arthur Loeb topological valency",
+      "links": [
+        {
+          "repo": "kepler",
+          "relation": "Harmonices Mundi Book II regular plane tilings (3,6), (4,4), (6,3) proved exhaustively via Loeb's reciprocal equation."
+        },
+        {
+          "repo": "polyhedra",
+          "relation": "Exact classification of the 5 Platonic solids and Fuller geodesic valency deficits sum((6-k)F_k) = 12."
+        },
+        {
+          "repo": "haeckel",
+          "relation": "Spherical radiolarian foam and lattice coordination obeying Euler-Loeb topological constraints."
+        },
+        {
+          "repo": "thompson",
+          "relation": "Chapter IX polygonal cell networks and soap-film vertex valency."
+        }
+      ]
+    },
+    {
+      "entry_id": "KEPES-04",
+      "topic": "Stanislaw Ulam 1966 recursive cellular growth on Z^2 and Z[omega]",
+      "links": [
+        {
+          "repo": "turing",
+          "relation": "Discrete deterministic algorithmic morphogenesis complementing Turing's continuous reaction-diffusion instabilities."
+        },
+        {
+          "repo": "trees",
+          "relation": "Exact binary popcount branching law |F_t| = 4 * 3^(popcount(t)-1) and tree-like dendritic exclusion."
+        }
+      ]
+    },
+    {
+      "entry_id": "KEPES-05",
+      "topic": "Pythagorean rational-angle moiré beat quadrance and Chladni nodal plates",
+      "links": [
+        {
+          "repo": "wildberger",
+          "relation": "Purely rational rotation SO(2, Q), rational spread s = b^2/c^2, and rational beat quadrance Q_beat = c / (2(c-a))."
+        },
+        {
+          "repo": "kayser",
+          "relation": "Chladni integer mode pairs (m, n) map directly onto Hans Kayser's Lambdoma frequency-ratio lattice L(m, n) = m/n."
+        },
+        {
+          "repo": "euclid",
+          "relation": "Euclid's Elements Book X primitive Pythagorean triple parametrization (p^2-q^2, 2pq, p^2+q^2) governs the exact CSL basis."
+        }
+      ]
+    },
+    {
+      "entry_id": "KEPES-06",
+      "topic": "The New Landscape in Art and Science (1956) visual morphology bridge",
+      "links": [
+        {
+          "repo": "haeckel",
+          "relation": "19th-century microscopic morphology directly anticipates Kepes's 1956 scientific-imaging exhibitions."
+        },
+        {
+          "repo": "thompson",
+          "relation": "D'Arcy Thompson's physical morphology supplies the structural bridge between photomicrographs and mathematical law."
+        },
+        {
+          "repo": "turing",
+          "relation": "Dynamical wave patterns and spherical eigenfunctions explaining natural symmetry breaking."
+        }
+      ]
+    },
+    {
+      "entry_id": "KEPES-07",
+      "topic": "Complete bibliographic and thematic concordance of Vision + Value (1965-1966) and Arts of the Environment (1972)",
+      "links": [
+        {
+          "repo": "durer",
+          "relation": "Renaissance integration of artistic workshop geometry, proportion, and mathematical treatises."
+        },
+        {
+          "repo": "pacioli",
+          "relation": "Interdisciplinary visual-mathematical anthology tradition linking artists, architects, and mathematicians."
+        }
+      ]
+    },
+    {
+      "entry_id": "KEPES-08",
+      "topic": "MIT CAVS (1967) and Gestalt visual grammar in GEOMETOR 5-layer SVG architecture",
+      "links": [
+        {
+          "repo": "explorer",
+          "relation": "Maps Kepes's figure-ground, hierarchy, and optical-weight principles directly onto GEOMETOR's 5-layer paint order and --geom-* CSS tokens."
+        },
+        {
+          "repo": "byrne",
+          "relation": "Semantic color and form differentiation as an epistemological visual language."
+        }
+      ]
+    }
+  ]
+}

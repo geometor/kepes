@@ -1,0 +1,116 @@
+{
+  "persons": [
+    {
+      "id": "kepes",
+      "name": "György Kepes",
+      "dates": "1906–2001",
+      "role": "Hungarian-Born Painter, Photographer, Visual Theorist, Educator & Founder of MIT CAVS",
+      "affiliation": "New Bauhaus / Institute of Design (Chicago); Massachusetts Institute of Technology (MIT)",
+      "summary": "Author of Language of Vision (1944) and The New Landscape in Art and Science (1956), editor of the seven-volume Vision + Value / Arts of the Environment series (1965–1972), and founder (1967) of the MIT Center for Advanced Visual Studies (CAVS)."
+    },
+    {
+      "id": "moholy-nagy",
+      "name": "László Moholy-Nagy",
+      "dates": "1895–1946",
+      "role": "Hungarian Painter, Photographer, Bauhaus Master & Founder of the New Bauhaus",
+      "affiliation": "Bauhaus (Weimar & Dessau); New Bauhaus / Institute of Design (Chicago)",
+      "summary": "Close collaborator and mentor who invited Kepes to Berlin, London, and Chicago (1937) to head the Light and Color Workshop at the New Bauhaus, anchoring Kepes's synthesis of optics, typography, and Constructivist visual pedagogy."
+    },
+    {
+      "id": "whyte",
+      "name": "Lancelot Law Whyte",
+      "dates": "1896–1972",
+      "role": "Scottish Physicist, Philosopher of Science & Morphologist",
+      "affiliation": "Independent Scholar, London; Editor of Aspects of Form (1951)",
+      "summary": "Key scientific interlocutor contributing essays on order, disorder, atomism, and form to both The New Landscape in Art and Science (1956) and Structure in Art and in Science (Vision + Value Vol. 2, 1965)."
+    },
+    {
+      "id": "smith",
+      "name": "Cyril Stanley Smith",
+      "dates": "1903–1992",
+      "role": "British-Born Metallurgist, Materials Historian & Structural Morphologist",
+      "affiliation": "University of Chicago; Massachusetts Institute of Technology (MIT)",
+      "summary": "Institute Professor at MIT who contributed 'Structure, Substructure, Superstructure' to Structure in Art and in Science (1965), linking crystalline grain boundaries, topological foams, and hierarchical order across metallurgy and visual art."
+    },
+    {
+      "id": "loeb",
+      "name": "Arthur Lee Loeb",
+      "dates": "1923–2002",
+      "role": "Dutch-Born Crystallographer, Physical Chemist & Design-Science Educator",
+      "affiliation": "MIT; Carpenter Center for the Visual Arts, Harvard University",
+      "summary": "Author of the valency and coordination geometry framework in Module, Proportion, Symmetry, Rhythm (Vision + Value Vol. 4, 1966) and Color and Symmetry (1971), formalizing Euler-Loeb topological invariants for regular tilings and polyhedral networks."
+    },
+    {
+      "id": "ulam",
+      "name": "Stanislaw Marcin Ulam",
+      "dates": "1909–1984",
+      "role": "Polish-American Mathematician & Cellular Automata Pioneer",
+      "affiliation": "Los Alamos National Laboratory; University of Colorado",
+      "summary": "Contributed 'Patterns of Growth of Figures: Mathematical Aspects' to Module, Proportion, Symmetry, Rhythm (1966), introducing deterministic recursive single-parent cellular growth automata on square and hexagonal lattices."
+    },
+    {
+      "id": "fuller",
+      "name": "Richard Buckminster Fuller",
+      "dates": "1895–1983",
+      "role": "American Architect, Systems Theorist & Geodesic Polyhedral Designer",
+      "affiliation": "Black Mountain College; Southern Illinois University",
+      "summary": "Contributed 'Conceptuality of Fundamental Structures' to Structure in Art and in Science (1965), advancing triangulated tensegrity, octet trusses, and icosahedral geodesic domes obeying Loeb's twelve-pentagon topological defect theorem."
+    },
+    {
+      "id": "lendvai",
+      "name": "Ernő Lendvai",
+      "dates": "1925–1993",
+      "role": "Hungarian Musicologist & Proportional Theorist",
+      "affiliation": "Hungarian Radio; Budapest Conservatory",
+      "summary": "Contributed 'Duality and Synthesis in the Music of Béla Bartók' to Module, Proportion, Symmetry, Rhythm (1966), analyzing golden-section formal partitions, Fibonacci semitone intervals, and symmetric tonal axis systems."
+    },
+    {
+      "id": "lohse",
+      "name": "Richard Paul Lohse",
+      "dates": "1902–1988",
+      "role": "Swiss Constructivist Painter, Graphic Designer & Modular Systems Theorist",
+      "affiliation": "Zürich Concrete Art Movement",
+      "summary": "Contributed 'Standard, Series, Module: New Problems and Tasks of Painting' to Module, Proportion, Symmetry, Rhythm (1966), pioneering systematic chromatic progressions and cyclic modular grids with balanced row and column weights."
+    },
+    {
+      "id": "arnheim",
+      "name": "Rudolf Arnheim",
+      "dates": "1904–2007",
+      "role": "German-Born Gestalt Psychologist & Art Theorist",
+      "affiliation": "Sarah Lawrence College; Harvard University; University of Michigan",
+      "summary": "Leading exponent of Gestalt visual psychology who contributed 'Visual Thinking' to Education of Vision (1965), complementing Kepes's Language of Vision analysis of perceptual vectors, structural skeletons, and equilibrium."
+    },
+    {
+      "id": "wiener",
+      "name": "Norbert Wiener",
+      "dates": "1894–1964",
+      "role": "American Mathematician & Founder of Cybernetics",
+      "affiliation": "Massachusetts Institute of Technology (MIT)",
+      "summary": "MIT colleague of Kepes and author of 'Pure Patterns in a Natural World' in The New Landscape in Art and Science (1956), connecting harmonic analysis, optical wave patterns, feedback control, and visual information."
+    },
+    {
+      "id": "piene",
+      "name": "Otto Piene",
+      "dates": "1928–2014",
+      "role": "German Kinetic & Light Artist; Second Director of MIT CAVS",
+      "affiliation": "Group ZERO (Düsseldorf); MIT Center for Advanced Visual Studies (CAVS)",
+      "summary": "First fellow invited by Kepes to MIT CAVS (1968), contributor to Arts of the Environment (1972), and director of CAVS from 1974 to 1994, expanding Kepes's light, sky-art, and kinetic environmental art programs."
+    },
+    {
+      "id": "thompson",
+      "name": "Sir D'Arcy Wentworth Thompson",
+      "dates": "1860–1948",
+      "role": "Scottish Mathematical Biologist & Classical Scholar",
+      "affiliation": "University of St Andrews",
+      "summary": "Author of On Growth and Form (1917, 1942; geometor/thompson), whose geometric analyses of splash rings, cellular foams, phyllotaxis, and radiolarian skeletons profoundly shaped Kepes's New Landscape and Vision + Value volumes."
+    },
+    {
+      "id": "hambidge",
+      "name": "Jay Hambidge",
+      "dates": "1867–1924",
+      "role": "Canadian-American Artist & Dynamic Symmetry Theorist",
+      "affiliation": "Yale University Press / Dynamic Symmetry School",
+      "summary": "Author of Dynamic Symmetry: The Greek Vase (1920; geometor/hambidge), whose exact root-rectangle constructions (sqrt(1) through sqrt(5)) and whirling-square golden subdivisions informed mid-century modular proportion systems."
+    }
+  ]
+}

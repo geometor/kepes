@@ -1,0 +1,91 @@
+{
+  "catalog": "kepes",
+  "title": "Language of Vision and Modular Structure",
+  "author": "György Kepes",
+  "copyright_policy": "100% copyright-clean original mathematical synthesis, exact SymPy models, essay-level bibliographic concordance, and verified archival pointers. Zero verbatim quotes, zero copied prose, and zero scanned plates from Kepes (1944-1972) or any Vision + Value contributor.",
+  "entries": [
+    {
+      "id": "KEPES-01",
+      "slug": "01_dynamic_equilibrium",
+      "chapter": "I",
+      "title": "Gestalt Dynamic Visual Equilibrium and Quadrance Tension",
+      "source_locus": "Kepes (1944), Language of Vision — Visual Forces & Equilibrium (Copyright-Clean Formalization)",
+      "field": "Q(phi, sqrt(2))",
+      "validator": "geometor.kepes.equilibrium.canonical_equilibrium_composition",
+      "figure": "kepes_dynamic_equilibrium.svg",
+      "status": "verified"
+    },
+    {
+      "id": "KEPES-02",
+      "slug": "02_modular_proportion",
+      "chapter": "II",
+      "title": "Modular Proportion Lattices: Lohse, Lendvai, and Hambidge",
+      "source_locus": "Kepes, ed. (1966), Module, Proportion, Symmetry, Rhythm — Vision + Value Vol. 4",
+      "field": "Q(phi, sqrt(2), sqrt(3))",
+      "validator": "geometor.kepes.equilibrium.hambidge_root_rectangle",
+      "status": "verified"
+    },
+    {
+      "id": "KEPES-03",
+      "slug": "03_symmetry_and_loeb_valency",
+      "chapter": "III",
+      "title": "7 Frieze Groups, 17 Wallpaper Groups, and Arthur Loeb Valency Proofs",
+      "source_locus": "Kepes, ed. (1966), Module, Proportion, Symmetry, Rhythm — Arthur L. Loeb Coordination Geometry",
+      "field": "Q(sqrt(3))",
+      "validator": "geometor.kepes.symmetry.verify_all_wallpaper_groups",
+      "status": "verified"
+    },
+    {
+      "id": "KEPES-04",
+      "slug": "04_ulam_cellular_growth",
+      "chapter": "IV",
+      "title": "Stanislaw Ulam's Recursive Cellular Growth Patterns",
+      "source_locus": "Kepes, ed. (1966), Module, Proportion, Symmetry, Rhythm — Stanislaw Ulam Cellular Automata",
+      "field": "Q(sqrt(3))",
+      "validator": "geometor.kepes.growth.simulate_ulam_square",
+      "figure": "kepes_ulam_growth.svg",
+      "status": "verified"
+    },
+    {
+      "id": "KEPES-05",
+      "slug": "05_moire_and_chladni",
+      "chapter": "V",
+      "title": "Pythagorean Rational Moiré and Chladni Nodal Interference Fields",
+      "source_locus": "Kepes (1956), The New Landscape in Art and Science & Vision + Value (1965–1966)",
+      "field": "Q",
+      "validator": "geometor.kepes.interference.rational_moire_analysis",
+      "figure": "kepes_rational_moire.svg",
+      "status": "verified"
+    },
+    {
+      "id": "KEPES-06",
+      "slug": "06_new_landscape_optics",
+      "chapter": "VI",
+      "title": "The New Landscape in Art and Science: Optical Morphology Bridge",
+      "source_locus": "Kepes (1956), The New Landscape in Art and Science (Paul Theobald, Chicago)",
+      "field": "Q(phi)",
+      "validator": "geometor.kepes.interference.chladni_mode",
+      "status": "verified"
+    },
+    {
+      "id": "KEPES-07",
+      "slug": "07_vision_and_value_concordance",
+      "chapter": "VII",
+      "title": "Vision + Value Series (1965–1966) and Arts of the Environment (1972) Concordance",
+      "source_locus": "Kepes, ed. (1965–1972), George Braziller Seven-Volume Series — Bibliographic Concordance",
+      "field": "Q",
+      "validator": "geometor.kepes.catalog.load_catalog_manifest",
+      "status": "verified"
+    },
+    {
+      "id": "KEPES-08",
+      "slug": "08_mit_cavs_and_visual_grammar",
+      "chapter": "VIII",
+      "title": "MIT CAVS (1967) and Gestalt Visual Grammar in GEOMETOR SVG Architecture",
+      "source_locus": "MIT CAVS Archive (AC-0664), MIT MC-0773, AAA Papers & Blakinger (2016)",
+      "field": "Q(phi)",
+      "validator": "geometor.kepes.figures.render_medallion_svg",
+      "status": "verified"
+    }
+  ]
+}

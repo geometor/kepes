@@ -1,0 +1,55 @@
+[project]
+name = "geometor-kepes"
+dynamic = ["version"]
+authors = [
+  { name = "phiarchitect", email = "github@geometor.com" },
+]
+description = "Exact symbolic modular proportion grids, dynamic visual equilibrium, 7 frieze and 17 wallpaper symmetry groups, Ulam cellular growth DAGs, rational moire and Chladni interference fields, and Vision + Value concordance honoring Gy\u00f6rgy Kepes (1906-2001)"
+readme = "README.rst"
+requires-python = ">=3.13"
+license = { file = "LICENSE" }
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.13",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "sympy",
+    "geometor-model",
+]
+
+[project.scripts]
+kepes = "geometor.kepes.__main__:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["geometor*"]
+namespaces = true
+
+[tool.setuptools.dynamic]
+version = { attr = "geometor.kepes.__version__" }
+
+[project.urls]
+"Website" = "https://geometor.github.io/kepes"
+"Repository" = "https://github.com/geometor/kepes"
+"Issues" = "https://github.com/geometor/kepes/issues"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py313"
+line-length = 100
+src = ["src", "tests", "demos"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "ANN", "D"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
