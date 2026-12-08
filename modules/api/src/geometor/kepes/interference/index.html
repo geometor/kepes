@@ -1,0 +1,501 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-content_root="../../../../../../">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>src.geometor.kepes.interference — Language of Vision and Modular Structure • GEOMETOR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="canonical" href="https://geometor.github.io/kepes/modules/api/src/geometor/kepes/interference/" />
+  <meta name="description" content="Exact symbolic Pythagorean rational-angle moiré and Chladni nodal fields." />
+  <meta property="og:site_name" content="GEOMETOR" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="src.geometor.kepes.interference — Language of Vision and Modular Structure • GEOMETOR" />
+  <meta property="og:description" content="Exact symbolic Pythagorean rational-angle moiré and Chladni nodal fields." />
+  <meta property="og:url" content="https://geometor.github.io/kepes/modules/api/src/geometor/kepes/interference/" />
+  <meta property="og:image" content="https://geometor.github.io/kepes/_static/logo.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta property="og:image:alt" content="Language of Vision and Modular Structure — GEOMETOR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="src.geometor.kepes.interference — Language of Vision and Modular Structure • GEOMETOR" />
+  <meta name="twitter:description" content="Exact symbolic Pythagorean rational-angle moiré and Chladni nodal fields." />
+  <meta name="twitter:image" content="https://geometor.github.io/kepes/_static/logo.png" />
+  <meta name="twitter:image:alt" content="Language of Vision and Modular Structure — GEOMETOR" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="../../../../../../_static/pygments.css?v=ea5fcf70" />
+  <link rel="stylesheet" type="text/css" href="../../../../../../_static/css/styles.css?v=b4642a73" />
+  <link rel="stylesheet" type="text/css" href="../../../../../../_static/graphviz.css?v=4ae1632d" />
+  <link rel="stylesheet" type="text/css" href="../../../../../../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" href="../../../../../../_static/css/print.css" type="text/css" media="print" />
+  <link rel="icon" href="../../../../../../_static/favicon.ico" />
+</head>
+
+<body class="book-theme-classical-serif">
+  <header>
+    <div class="logo">
+      <a href="../../../../../../index.html" title="Home">
+        <img src="../../../../../../_static/logo.png" class="logo" alt="GEOMETOR kepes"/>
+        <div class="org-repo">
+          <span class="org">GEOMETOR</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span class="repo">kepes</span>
+        </div>
+      </a>
+    </div>
+    <nav aria-label="Header">
+      <input type="checkbox" id="nav-Header-toggle" >
+      <label for="nav-Header-toggle" >Header</label>
+      <ul>
+        <li>
+          <a href="../../../../../../catalog/index.html"  >Language of Vision and Modular Structure</a>
+        </li>
+        <li>
+          <a href="../../../../../../persons.html"  >People</a>
+        </li>
+        <li>
+          <a href="../../../../../../bibliography.html"  >Bibliography</a>
+        </li>
+        <li>
+          <a href="../../../../../../about/index.html"  >About</a>
+        </li>
+        <li>
+          <a href="../../../../../../sources/index.html"  >Sources</a>
+        </li>
+        <li>
+          <a href="../../../../../../usage/index.html"  >Usage</a>
+        </li>
+        <li>
+          <a href="../../../../../../demos/index.html"  >Demos</a>
+        </li>
+        <li>
+          <a href="../../../../../../log/index.html"  >Log</a>
+        </li>
+        <li>
+          <a href="../../../../../index.html" class="is-active" aria-selected="true" >Modules</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="motto"></div>
+  </header>
+  <main class="book-main">
+    <article class="book-layout book-reading-pane">
+      <header class="book-header">
+        <div class="book-header-bar">
+          <nav class="book-breadcrumbs" aria-label="Breadcrumb">
+            <a class="book-section-home-link" href="../../../../../index.html">Modules</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <a class="book-crumb-link" href="../index.html">src.geometor.kepes</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <span class="book-crumb-current" aria-current="page">src.geometor.kepes.interference</span>
+          </nav>
+        </div>
+      </header>
+      <div class="content body book-content" role="main">
+        <section class="level-1" id="module-src.geometor.kepes.interference">
+        <span id="src-geometor-kepes-interference"></span><h1>src.geometor.kepes.interference<a class="headerlink" href="#module-src.geometor.kepes.interference" title="Link to this heading">¶</a></h1>
+        <p>Exact symbolic Pythagorean rational-angle moiré and Chladni nodal fields.</p>
+        <p>Implements two exact interference engines uniting György Kepes’s <em>The New
+        Landscape in Art and Science</em> (1956) and <em>Module, Proportion, Symmetry, Rhythm</em>
+        (1966) with Rational Trigonometry (<code class="docutils literal notranslate"><span class="pre">geometor/wildberger</span></code>) and Hans Kayser’s
+        Lambdoma (<code class="docutils literal notranslate"><span class="pre">geometor/kayser</span></code>):</p>
+        <ol class="arabic simple">
+        <li><p><strong>Pythagorean-Triple Rational-Angle Moiré Beat Loci</strong>:
+        For any primitive Pythagorean triple <span class="math notranslate nohighlight">\((a, b, c)\)</span> with
+        <span class="math notranslate nohighlight">\(a^2 + b^2 = c^2\)</span>, constructs the exact rational rotation matrix
+        <span class="math notranslate nohighlight">\(R = \frac{1}{c}\begin{pmatrix} a &amp; -b \\ b &amp; a \end{pmatrix}
+        \in SO(2, \mathbb{Q})\)</span>, derives the exact coincidence site lattice (CSL)
+        of index <span class="math notranslate nohighlight">\(\Sigma = c\)</span>, and proves the exact rational moiré beat
+        quadrance <span class="math notranslate nohighlight">\(Q_{\text{beat}} = \frac{c}{2(c - a)} \in \mathbb{Q}^+\)</span>
+        with zero floating-point trigonometry.</p></li>
+        <li><p><strong>Chladni Integer-Mode :math:`(m, n)` Nodal Fields</strong>:
+        Constructs exact symbolic standing-wave eigenfunctions
+        <span class="math notranslate nohighlight">\(u_{m,n}^{\pm}(x, y) = \cos(m\pi x)\cos(n\pi y) \pm
+        \cos(n\pi x)\cos(m\pi y)\)</span> on <span class="math notranslate nohighlight">\([0, 1]^2\)</span>, proves the exact
+        Laplacian eigenvalue <span class="math notranslate nohighlight">\(-\pi^2(m^2 + n^2)\)</span> and Neumann boundary
+        conditions, verifies exact nodal diagonals and universal rational nodal
+        crossings, and links <span class="math notranslate nohighlight">\(m / n \in \mathbb{Q}^+\)</span> directly to Hans
+        Kayser’s Lambdoma <span class="math notranslate nohighlight">\(L(m, n)\)</span>.</p></li>
+        </ol>
+        <section class="level-2" id="attributes">
+        <h2>Attributes<a class="headerlink" href="#attributes" title="Link to this heading">¶</a></h2>
+        <table class="autosummary longtable docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.kepes.interference.CANONICAL_PYTHAGOREAN_TRIPLES" title="src.geometor.kepes.interference.CANONICAL_PYTHAGOREAN_TRIPLES"><code class="xref py py-obj docutils literal notranslate"><span class="pre">CANONICAL_PYTHAGOREAN_TRIPLES</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        <section class="level-2" id="classes">
+        <h2>Classes<a class="headerlink" href="#classes" title="Link to this heading">¶</a></h2>
+        <table class="autosummary longtable docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.kepes.interference.RationalMoireSpec" title="src.geometor.kepes.interference.RationalMoireSpec"><code class="xref py py-obj docutils literal notranslate"><span class="pre">RationalMoireSpec</span></code></a></p></td>
+        <td><p>Exact Pythagorean rational-angle moiré and coincidence superlattice record.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.kepes.interference.ChladniModeSpec" title="src.geometor.kepes.interference.ChladniModeSpec"><code class="xref py py-obj docutils literal notranslate"><span class="pre">ChladniModeSpec</span></code></a></p></td>
+        <td><p>Exact symbolic Chladni standing-wave eigenmode on the unit square <span class="math notranslate nohighlight">\([0, 1]^2\)</span>.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.kepes.interference.ChladniDegeneracy" title="src.geometor.kepes.interference.ChladniDegeneracy"><code class="xref py py-obj docutils literal notranslate"><span class="pre">ChladniDegeneracy</span></code></a></p></td>
+        <td><p>Accidental eigenvalue degeneracy where distinct pairs share <span class="math notranslate nohighlight">\(m^2 + n^2\)</span>.</p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        <section class="level-2" id="functions">
+        <h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">¶</a></h2>
+        <table class="autosummary longtable docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.kepes.interference.pythagorean_rotation_matrix" title="src.geometor.kepes.interference.pythagorean_rotation_matrix"><code class="xref py py-obj docutils literal notranslate"><span class="pre">pythagorean_rotation_matrix</span></code></a>(a, b, c) → sympy.Matrix</p></td>
+        <td><p>Construct exact <span class="math notranslate nohighlight">\(SO(2, \mathbb{Q})\)</span> rotation from triple <code class="docutils literal notranslate"><span class="pre">(a,</span> <span class="pre">b,</span> <span class="pre">c)</span></code>.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.kepes.interference.rational_moire_analysis" title="src.geometor.kepes.interference.rational_moire_analysis"><code class="xref py py-obj docutils literal notranslate"><span class="pre">rational_moire_analysis</span></code></a>(a, b, c) → RationalMoireSpec</p></td>
+        <td><p>Prove exact moiré beat quadrance and CSL superlattice for triple <code class="docutils literal notranslate"><span class="pre">(a,</span> <span class="pre">b,</span> <span class="pre">c)</span></code>.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.kepes.interference.chladni_mode" title="src.geometor.kepes.interference.chladni_mode"><code class="xref py py-obj docutils literal notranslate"><span class="pre">chladni_mode</span></code></a>(m, n, *[, sign]) → ChladniModeSpec</p></td>
+        <td><p>Construct and prove exact Chladni eigenmode <span class="math notranslate nohighlight">\(u_{m,n}^{\pm}(x, y)\)</span>.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.kepes.interference.find_chladni_degeneracies" title="src.geometor.kepes.interference.find_chladni_degeneracies"><code class="xref py py-obj docutils literal notranslate"><span class="pre">find_chladni_degeneracies</span></code></a>([max_index]) → tuple[ChladniDegeneracy, ...]</p></td>
+        <td><p>Find accidental Chladni degeneracies with <span class="math notranslate nohighlight">\(1 \le m \le n \le \text{max\_index}\)</span>.</p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        <section class="level-2" id="module-contents">
+        <h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">¶</a></h2>
+        <dl class="py data">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.CANONICAL_PYTHAGOREAN_TRIPLES">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.kepes.interference.</span></span><span class="sig-name descname"><span class="pre">CANONICAL_PYTHAGOREAN_TRIPLES</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">((3,</span> <span class="pre">4,</span> <span class="pre">5),</span> <span class="pre">(4,</span> <span class="pre">3,</span> <span class="pre">5),</span> <span class="pre">(5,</span> <span class="pre">12,</span> <span class="pre">13),</span> <span class="pre">(12,</span> <span class="pre">5,</span> <span class="pre">13),</span> <span class="pre">(8,</span> <span class="pre">15,</span> <span class="pre">17),</span> <span class="pre">(15,</span> <span class="pre">8,</span> <span class="pre">17),</span> <span class="pre">(7,</span> <span class="pre">24,</span> <span class="pre">25),</span> <span class="pre">(24,</span> <span class="pre">7,</span> <span class="pre">25))</span></span><a class="headerlink" href="#src.geometor.kepes.interference.CANONICAL_PYTHAGOREAN_TRIPLES" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.pythagorean_rotation_matrix">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.kepes.interference.</span></span><span class="sig-name descname"><span class="pre">pythagorean_rotation_matrix</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">a</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">b</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">c</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">sympy.Matrix</span></span></span><a class="headerlink" href="#src.geometor.kepes.interference.pythagorean_rotation_matrix" title="Link to this definition">¶</a></dt>
+        <dd><p>Construct exact <span class="math notranslate nohighlight">\(SO(2, \mathbb{Q})\)</span> rotation from triple <code class="docutils literal notranslate"><span class="pre">(a,</span> <span class="pre">b,</span> <span class="pre">c)</span></code>.</p>
+        <div class="math notranslate nohighlight">
+        \[\begin{split}R = \frac{1}{c} \begin{pmatrix} a &amp; -b \\ b &amp; a \end{pmatrix}\end{split}\]</div>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>a</strong> – Adjacent integer leg (<span class="math notranslate nohighlight">\(\cos\theta = a / c\)</span>).</p></li>
+        <li><p><strong>b</strong> – Opposite integer leg (<span class="math notranslate nohighlight">\(\sin\theta = b / c\)</span>).</p></li>
+        <li><p><strong>c</strong> – Integer hypotenuse (<span class="math notranslate nohighlight">\(a^2 + b^2 = c^2\)</span>).</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Exact <span class="math notranslate nohighlight">\(2 \times 2\)</span> rational SymPy rotation matrix.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py class">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.RationalMoireSpec">
+        <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">src.geometor.kepes.interference.</span></span><span class="sig-name descname"><span class="pre">RationalMoireSpec</span></span><a class="headerlink" href="#src.geometor.kepes.interference.RationalMoireSpec" title="Link to this definition">¶</a></dt>
+        <dd><p>Exact Pythagorean rational-angle moiré and coincidence superlattice record.</p>
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.RationalMoireSpec.triple">
+        <span class="sig-name descname"><span class="pre">triple</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.geometor.kepes.interference.RationalMoireSpec.triple" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.RationalMoireSpec.rotation_matrix">
+        <span class="sig-name descname"><span class="pre">rotation_matrix</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">sympy.Matrix</span></span><a class="headerlink" href="#src.geometor.kepes.interference.RationalMoireSpec.rotation_matrix" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.RationalMoireSpec.spread">
+        <span class="sig-name descname"><span class="pre">spread</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">sympy.Rational</span></span><a class="headerlink" href="#src.geometor.kepes.interference.RationalMoireSpec.spread" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.RationalMoireSpec.beat_wavevector">
+        <span class="sig-name descname"><span class="pre">beat_wavevector</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">sympy.Rational</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">sympy.Rational</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.geometor.kepes.interference.RationalMoireSpec.beat_wavevector" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.RationalMoireSpec.beat_quadrance">
+        <span class="sig-name descname"><span class="pre">beat_quadrance</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">sympy.Rational</span></span><a class="headerlink" href="#src.geometor.kepes.interference.RationalMoireSpec.beat_quadrance" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.RationalMoireSpec.beat_basis">
+        <span class="sig-name descname"><span class="pre">beat_basis</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">sympy.Rational</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">sympy.Rational</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">sympy.Rational</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">sympy.Rational</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.geometor.kepes.interference.RationalMoireSpec.beat_basis" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.RationalMoireSpec.csl_index">
+        <span class="sig-name descname"><span class="pre">csl_index</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.kepes.interference.RationalMoireSpec.csl_index" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.RationalMoireSpec.csl_basis">
+        <span class="sig-name descname"><span class="pre">csl_basis</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.geometor.kepes.interference.RationalMoireSpec.csl_basis" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.RationalMoireSpec.proved">
+        <span class="sig-name descname"><span class="pre">proved</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">bool</span></span><a class="headerlink" href="#src.geometor.kepes.interference.RationalMoireSpec.proved" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.rational_moire_analysis">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.kepes.interference.</span></span><span class="sig-name descname"><span class="pre">rational_moire_analysis</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">a</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">b</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">c</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="#src.geometor.kepes.interference.RationalMoireSpec" title="src.geometor.kepes.interference.RationalMoireSpec"><span class="pre">RationalMoireSpec</span></a></span></span><a class="headerlink" href="#src.geometor.kepes.interference.rational_moire_analysis" title="Link to this definition">¶</a></dt>
+        <dd><p>Prove exact moiré beat quadrance and CSL superlattice for triple <code class="docutils literal notranslate"><span class="pre">(a,</span> <span class="pre">b,</span> <span class="pre">c)</span></code>.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>a</strong> – Integer cosine numerator (<span class="math notranslate nohighlight">\(\cos\theta = a / c\)</span>).</p></li>
+        <li><p><strong>b</strong> – Integer sine numerator (<span class="math notranslate nohighlight">\(\sin\theta = b / c\)</span>).</p></li>
+        <li><p><strong>c</strong> – Primitive integer hypotenuse (<span class="math notranslate nohighlight">\(a^2 + b^2 = c^2\)</span>).</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Verified <a class="reference internal" href="#src.geometor.kepes.interference.RationalMoireSpec" title="src.geometor.kepes.interference.RationalMoireSpec"><code class="xref py py-class docutils literal notranslate"><span class="pre">RationalMoireSpec</span></code></a> over <span class="math notranslate nohighlight">\(\mathbb{Q}\)</span>.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py class">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.ChladniModeSpec">
+        <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">src.geometor.kepes.interference.</span></span><span class="sig-name descname"><span class="pre">ChladniModeSpec</span></span><a class="headerlink" href="#src.geometor.kepes.interference.ChladniModeSpec" title="Link to this definition">¶</a></dt>
+        <dd><p>Exact symbolic Chladni standing-wave eigenmode on the unit square <span class="math notranslate nohighlight">\([0, 1]^2\)</span>.</p>
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.ChladniModeSpec.m">
+        <span class="sig-name descname"><span class="pre">m</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.kepes.interference.ChladniModeSpec.m" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.ChladniModeSpec.n">
+        <span class="sig-name descname"><span class="pre">n</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.kepes.interference.ChladniModeSpec.n" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.ChladniModeSpec.sign">
+        <span class="sig-name descname"><span class="pre">sign</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.kepes.interference.ChladniModeSpec.sign" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.ChladniModeSpec.expression">
+        <span class="sig-name descname"><span class="pre">expression</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">sympy.Expr</span></span><a class="headerlink" href="#src.geometor.kepes.interference.ChladniModeSpec.expression" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.ChladniModeSpec.eigenvalue">
+        <span class="sig-name descname"><span class="pre">eigenvalue</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">sympy.Expr</span></span><a class="headerlink" href="#src.geometor.kepes.interference.ChladniModeSpec.eigenvalue" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.ChladniModeSpec.spectral_index">
+        <span class="sig-name descname"><span class="pre">spectral_index</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.kepes.interference.ChladniModeSpec.spectral_index" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.ChladniModeSpec.lambdoma_ratio">
+        <span class="sig-name descname"><span class="pre">lambdoma_ratio</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">sympy.Rational</span></span><a class="headerlink" href="#src.geometor.kepes.interference.ChladniModeSpec.lambdoma_ratio" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.ChladniModeSpec.laplacian_verified">
+        <span class="sig-name descname"><span class="pre">laplacian_verified</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">bool</span></span><a class="headerlink" href="#src.geometor.kepes.interference.ChladniModeSpec.laplacian_verified" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.ChladniModeSpec.neumann_verified">
+        <span class="sig-name descname"><span class="pre">neumann_verified</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">bool</span></span><a class="headerlink" href="#src.geometor.kepes.interference.ChladniModeSpec.neumann_verified" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.ChladniModeSpec.diagonal_nodal">
+        <span class="sig-name descname"><span class="pre">diagonal_nodal</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">bool</span></span><a class="headerlink" href="#src.geometor.kepes.interference.ChladniModeSpec.diagonal_nodal" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.ChladniModeSpec.antidiagonal_nodal">
+        <span class="sig-name descname"><span class="pre">antidiagonal_nodal</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">bool</span></span><a class="headerlink" href="#src.geometor.kepes.interference.ChladniModeSpec.antidiagonal_nodal" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.ChladniModeSpec.universal_nodal_points">
+        <span class="sig-name descname"><span class="pre">universal_nodal_points</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">sympy.Rational</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">sympy.Rational</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.geometor.kepes.interference.ChladniModeSpec.universal_nodal_points" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.ChladniModeSpec.proved">
+        <span class="sig-name descname"><span class="pre">proved</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">bool</span></span><a class="headerlink" href="#src.geometor.kepes.interference.ChladniModeSpec.proved" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.chladni_mode">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.kepes.interference.</span></span><span class="sig-name descname"><span class="pre">chladni_mode</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">m</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">n</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">sign</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">-1</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="#src.geometor.kepes.interference.ChladniModeSpec" title="src.geometor.kepes.interference.ChladniModeSpec"><span class="pre">ChladniModeSpec</span></a></span></span><a class="headerlink" href="#src.geometor.kepes.interference.chladni_mode" title="Link to this definition">¶</a></dt>
+        <dd><p>Construct and prove exact Chladni eigenmode <span class="math notranslate nohighlight">\(u_{m,n}^{\pm}(x, y)\)</span>.</p>
+        <div class="math notranslate nohighlight">
+        \[u_{m,n}^{\pm}(x, y) = \cos(m\pi x)\cos(n\pi y) \pm \cos(n\pi x)\cos(m\pi y)\]</div>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>m</strong> – First positive integer mode number.</p></li>
+        <li><p><strong>n</strong> – Second positive integer mode number.</p></li>
+        <li><p><strong>sign</strong> – <code class="docutils literal notranslate"><span class="pre">+1</span></code> for symmetric mode or <code class="docutils literal notranslate"><span class="pre">-1</span></code> for anti-symmetric mode.</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Verified <a class="reference internal" href="#src.geometor.kepes.interference.ChladniModeSpec" title="src.geometor.kepes.interference.ChladniModeSpec"><code class="xref py py-class docutils literal notranslate"><span class="pre">ChladniModeSpec</span></code></a>.</p>
+        </dd>
+        <dt class="field-odd">Raises<span class="colon">:</span></dt>
+        <dd class="field-odd"><p><strong>ValueError</strong> – If <code class="docutils literal notranslate"><span class="pre">m</span> <span class="pre">&lt;</span> <span class="pre">1</span></code>, <code class="docutils literal notranslate"><span class="pre">n</span> <span class="pre">&lt;</span> <span class="pre">1</span></code>, <code class="docutils literal notranslate"><span class="pre">sign</span> <span class="pre">not</span> <span class="pre">in</span> <span class="pre">(-1,</span> <span class="pre">1)</span></code>, or <code class="docutils literal notranslate"><span class="pre">m</span> <span class="pre">==</span> <span class="pre">n</span></code>
+        with <code class="docutils literal notranslate"><span class="pre">sign</span> <span class="pre">==</span> <span class="pre">-1</span></code> (identically zero mode).</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py class">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.ChladniDegeneracy">
+        <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">src.geometor.kepes.interference.</span></span><span class="sig-name descname"><span class="pre">ChladniDegeneracy</span></span><a class="headerlink" href="#src.geometor.kepes.interference.ChladniDegeneracy" title="Link to this definition">¶</a></dt>
+        <dd><p>Accidental eigenvalue degeneracy where distinct pairs share <span class="math notranslate nohighlight">\(m^2 + n^2\)</span>.</p>
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.ChladniDegeneracy.spectral_index">
+        <span class="sig-name descname"><span class="pre">spectral_index</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.kepes.interference.ChladniDegeneracy.spectral_index" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.ChladniDegeneracy.mode_pairs">
+        <span class="sig-name descname"><span class="pre">mode_pairs</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.geometor.kepes.interference.ChladniDegeneracy.mode_pairs" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.kepes.interference.find_chladni_degeneracies">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.kepes.interference.</span></span><span class="sig-name descname"><span class="pre">find_chladni_degeneracies</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">max_index</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">10</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#src.geometor.kepes.interference.ChladniDegeneracy" title="src.geometor.kepes.interference.ChladniDegeneracy"><span class="pre">ChladniDegeneracy</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.geometor.kepes.interference.find_chladni_degeneracies" title="Link to this definition">¶</a></dt>
+        <dd><p>Find accidental Chladni degeneracies with <span class="math notranslate nohighlight">\(1 \le m \le n \le \text{max\_index}\)</span>.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><p><strong>max_index</strong> – Maximum integer mode index to scan.</p>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Sorted tuple of <a class="reference internal" href="#src.geometor.kepes.interference.ChladniDegeneracy" title="src.geometor.kepes.interference.ChladniDegeneracy"><code class="xref py py-class docutils literal notranslate"><span class="pre">ChladniDegeneracy</span></code></a> records (e.g., <span class="math notranslate nohighlight">\(50 = 1^2+7^2 = 5^2+5^2\)</span>,
+        <span class="math notranslate nohighlight">\(65 = 1^2+8^2 = 4^2+7^2\)</span>).</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        </section>
+        </section>
+
+      </div>
+      <footer class="book-footer">
+        <div class="book-footer-ornament">&#10086;</div>
+        <div class="book-footer-nav">
+          <div class="book-nav-prev">
+          </div>
+          <div class="book-nav-center">
+            <a class="book-toc-link" href="../../../../../index.html">Modules</a>
+          </div>
+          <div class="book-nav-next">
+          </div>
+        </div>
+      </footer>
+    </article>
+  </main>
+  <div class="asides">
+    <aside class="aside-search">
+      <h3>Search</h3>
+      <div id="searchbox" role="search">
+        <form id="rtd-search-form" class="wy-form search-form" action="../../../../../../search.html" method="get">
+          <div class="search-field">
+            <input type="search" name="q" placeholder="Search docs..." aria-label="Search docs" autocomplete="off" />
+            <button type="submit" class="search-submit" aria-label="Search" title="Search">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+      </div>
+    </aside>
+    <aside class="aside-recent-logs">
+      <h3>Recent Logs</h3>
+      <ul>
+        <li><a href="../../../../../../log/26.341-000000/index.html">Build Exact Symbolic Visual-Grammar Lab & Vision + Value Catalog (kepes)</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-tags">
+      <h3>Tags</h3>
+      <ul>
+        <li><a href="../../../../../../tags/catalog.html">catalog</a></li>
+        <li><a href="../../../../../../tags/chladni.html">chladni</a></li>
+        <li><a href="../../../../../../tags/init.html">init</a></li>
+        <li><a href="../../../../../../tags/kepes.html">kepes</a></li>
+        <li><a href="../../../../../../tags/moire.html">moire</a></li>
+        <li><a href="../../../../../../tags/symmetry.html">symmetry</a></li>
+        <li><a href="../../../../../../tags/ulam.html">ulam</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-categories">
+      <h3>Categories</h3>
+      <ul>
+        <li><a href="../../../../../../categories/initialization.html">initialization</a></li>
+        <li><a href="../../../../../../categories/release.html">release</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-types">
+      <h3>Types</h3>
+      <ul>
+        <li><a href="../../../../../../types/book.html">book</a></li>
+        <li><a href="../../../../../../types/catalog_entry.html">catalog_entry</a></li>
+        <li><a href="../../../../../../types/log.html">log</a></li>
+        <li><a href="../../../../../../types/source_record.html">source_record</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer>
+    <div class="footer-nav">
+      <ul>
+        <li><a href="../../../../../../glossary.html"  >Glossary</a></li>
+        <li><a href="../../../../../../connect.html"  >Connect</a></li>
+        <li><a href="../../../../../../todos/index.html"  >Todos</a></li>
+        <li><a href="../../../../../../changelog.html"  >changelog</a></li>
+        <li><a href="https://github.com/geometor/kepes" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/geometor/kepes/issues" target="_blank" rel="noopener">Support</a></li>
+      </ul>
+    </div>
+    <hr />
+    <div role="contentinfo">
+      <p>
+        &copy; Copyright 2026, GEOMETOR.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../../../../../../_static/jquery.js?v=5d32c60e"></script>
+  <script src="../../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+  <script src="../../../../../../_static/documentation_options.js?v=01f34227"></script>
+  <script src="../../../../../../_static/doctools.js?v=fd6eb6e6"></script>
+  <script src="../../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+  <script src="../../../../../../_static/js/collection_controls.js?v=aec22690"></script>
+  <script src="../../../../../../_static/js/collection_directory.js?v=7a037c0e"></script>
+  <script src="../../../../../../_static/js/geometor-stage.js?v=7baf8423"></script>
+  <script src="../../../../../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../../../../../_static/js/margin_notes.js?v=b3cd3304"></script>
+  <script src="../../../../../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
+  <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+  <script src="../../../../../../_static/js/search_highlight.js"></script>
+
+</body>
+</html>

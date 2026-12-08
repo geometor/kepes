@@ -1,0 +1,11 @@
+src.geometor.kepes.__main__
+===========================
+
+.. py:module:: src.geometor.kepes.__main__
+
+.. autoapi-nested-parse::
+
+   Package entry point for ``python -m geometor.kepes``.
+
+
+

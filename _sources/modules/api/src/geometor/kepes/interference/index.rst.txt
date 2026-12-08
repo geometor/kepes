@@ -1,0 +1,235 @@
+src.geometor.kepes.interference
+===============================
+
+.. py:module:: src.geometor.kepes.interference
+
+.. autoapi-nested-parse::
+
+   Exact symbolic Pythagorean rational-angle moiré and Chladni nodal fields.
+
+   Implements two exact interference engines uniting György Kepes's *The New
+   Landscape in Art and Science* (1956) and *Module, Proportion, Symmetry, Rhythm*
+   (1966) with Rational Trigonometry (``geometor/wildberger``) and Hans Kayser's
+   Lambdoma (``geometor/kayser``):
+
+   1. **Pythagorean-Triple Rational-Angle Moiré Beat Loci**:
+      For any primitive Pythagorean triple :math:`(a, b, c)` with
+      :math:`a^2 + b^2 = c^2`, constructs the exact rational rotation matrix
+      :math:`R = \frac{1}{c}\begin{pmatrix} a & -b \\ b & a \end{pmatrix}
+      \in SO(2, \mathbb{Q})`, derives the exact coincidence site lattice (CSL)
+      of index :math:`\Sigma = c`, and proves the exact rational moiré beat
+      quadrance :math:`Q_{\text{beat}} = \frac{c}{2(c - a)} \in \mathbb{Q}^+`
+      with zero floating-point trigonometry.
+   2. **Chladni Integer-Mode :math:`(m, n)` Nodal Fields**:
+      Constructs exact symbolic standing-wave eigenfunctions
+      :math:`u_{m,n}^{\pm}(x, y) = \cos(m\pi x)\cos(n\pi y) \pm
+      \cos(n\pi x)\cos(m\pi y)` on :math:`[0, 1]^2`, proves the exact
+      Laplacian eigenvalue :math:`-\pi^2(m^2 + n^2)` and Neumann boundary
+      conditions, verifies exact nodal diagonals and universal rational nodal
+      crossings, and links :math:`m / n \in \mathbb{Q}^+` directly to Hans
+      Kayser's Lambdoma :math:`L(m, n)`.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.kepes.interference.CANONICAL_PYTHAGOREAN_TRIPLES
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.geometor.kepes.interference.RationalMoireSpec
+   src.geometor.kepes.interference.ChladniModeSpec
+   src.geometor.kepes.interference.ChladniDegeneracy
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.kepes.interference.pythagorean_rotation_matrix
+   src.geometor.kepes.interference.rational_moire_analysis
+   src.geometor.kepes.interference.chladni_mode
+   src.geometor.kepes.interference.find_chladni_degeneracies
+
+
+Module Contents
+---------------
+
+.. py:data:: CANONICAL_PYTHAGOREAN_TRIPLES
+   :type:  tuple[tuple[int, int, int], ...]
+   :value: ((3, 4, 5), (4, 3, 5), (5, 12, 13), (12, 5, 13), (8, 15, 17), (15, 8, 17), (7, 24, 25), (24, 7, 25))
+
+
+.. py:function:: pythagorean_rotation_matrix(a: int, b: int, c: int) -> sympy.Matrix
+
+   Construct exact :math:`SO(2, \mathbb{Q})` rotation from triple ``(a, b, c)``.
+
+   .. math::
+
+      R = \frac{1}{c} \begin{pmatrix} a & -b \\ b & a \end{pmatrix}
+
+   :param a: Adjacent integer leg (:math:`\cos\theta = a / c`).
+   :param b: Opposite integer leg (:math:`\sin\theta = b / c`).
+   :param c: Integer hypotenuse (:math:`a^2 + b^2 = c^2`).
+
+   :returns: Exact :math:`2 \times 2` rational SymPy rotation matrix.
+
+
+.. py:class:: RationalMoireSpec
+
+   Exact Pythagorean rational-angle moiré and coincidence superlattice record.
+
+
+   .. py:attribute:: triple
+      :type:  tuple[int, int, int]
+
+
+   .. py:attribute:: rotation_matrix
+      :type:  sympy.Matrix
+
+
+   .. py:attribute:: spread
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: beat_wavevector
+      :type:  tuple[sympy.Rational, sympy.Rational]
+
+
+   .. py:attribute:: beat_quadrance
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: beat_basis
+      :type:  tuple[tuple[sympy.Rational, sympy.Rational], tuple[sympy.Rational, sympy.Rational]]
+
+
+   .. py:attribute:: csl_index
+      :type:  int
+
+
+   .. py:attribute:: csl_basis
+      :type:  tuple[tuple[int, int], tuple[int, int]]
+
+
+   .. py:attribute:: proved
+      :type:  bool
+
+
+.. py:function:: rational_moire_analysis(a: int, b: int, c: int) -> RationalMoireSpec
+
+   Prove exact moiré beat quadrance and CSL superlattice for triple ``(a, b, c)``.
+
+   :param a: Integer cosine numerator (:math:`\cos\theta = a / c`).
+   :param b: Integer sine numerator (:math:`\sin\theta = b / c`).
+   :param c: Primitive integer hypotenuse (:math:`a^2 + b^2 = c^2`).
+
+   :returns: Verified :class:`RationalMoireSpec` over :math:`\mathbb{Q}`.
+
+
+.. py:class:: ChladniModeSpec
+
+   Exact symbolic Chladni standing-wave eigenmode on the unit square :math:`[0, 1]^2`.
+
+
+   .. py:attribute:: m
+      :type:  int
+
+
+   .. py:attribute:: n
+      :type:  int
+
+
+   .. py:attribute:: sign
+      :type:  int
+
+
+   .. py:attribute:: expression
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: eigenvalue
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: spectral_index
+      :type:  int
+
+
+   .. py:attribute:: lambdoma_ratio
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: laplacian_verified
+      :type:  bool
+
+
+   .. py:attribute:: neumann_verified
+      :type:  bool
+
+
+   .. py:attribute:: diagonal_nodal
+      :type:  bool
+
+
+   .. py:attribute:: antidiagonal_nodal
+      :type:  bool
+
+
+   .. py:attribute:: universal_nodal_points
+      :type:  tuple[tuple[sympy.Rational, sympy.Rational], ...]
+
+
+   .. py:attribute:: proved
+      :type:  bool
+
+
+.. py:function:: chladni_mode(m: int, n: int, *, sign: int = -1) -> ChladniModeSpec
+
+   Construct and prove exact Chladni eigenmode :math:`u_{m,n}^{\pm}(x, y)`.
+
+   .. math::
+
+      u_{m,n}^{\pm}(x, y) = \cos(m\pi x)\cos(n\pi y) \pm \cos(n\pi x)\cos(m\pi y)
+
+   :param m: First positive integer mode number.
+   :param n: Second positive integer mode number.
+   :param sign: ``+1`` for symmetric mode or ``-1`` for anti-symmetric mode.
+
+   :returns: Verified :class:`ChladniModeSpec`.
+
+   :raises ValueError: If ``m < 1``, ``n < 1``, ``sign not in (-1, 1)``, or ``m == n``
+       with ``sign == -1`` (identically zero mode).
+
+
+.. py:class:: ChladniDegeneracy
+
+   Accidental eigenvalue degeneracy where distinct pairs share :math:`m^2 + n^2`.
+
+
+   .. py:attribute:: spectral_index
+      :type:  int
+
+
+   .. py:attribute:: mode_pairs
+      :type:  tuple[tuple[int, int], ...]
+
+
+.. py:function:: find_chladni_degeneracies(max_index: int = 10) -> tuple[ChladniDegeneracy, ...]
+
+   Find accidental Chladni degeneracies with :math:`1 \le m \le n \le \text{max\_index}`.
+
+   :param max_index: Maximum integer mode index to scan.
+
+   :returns: Sorted tuple of :class:`ChladniDegeneracy` records (e.g., :math:`50 = 1^2+7^2 = 5^2+5^2`,
+             :math:`65 = 1^2+8^2 = 4^2+7^2`).
+
+

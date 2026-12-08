@@ -1,0 +1,184 @@
+src.geometor.kepes.growth
+=========================
+
+.. py:module:: src.geometor.kepes.growth
+
+.. autoapi-nested-parse::
+
+   Exact deterministic symbolic cellular growth models (Stanislaw Ulam, 1966).
+
+   Implements Stanislaw Ulam's recursive cellular growth automata discussed in
+   György Kepes, ed., *Module, Proportion, Symmetry, Rhythm* (1966) on both:
+
+   - The **square lattice** :math:`\mathbb{Z}^2` under the 4-neighbor von Neumann
+     single-parent exclusion rule (Ulam–Warburton automaton), proving exact
+     frontier counts :math:`|F_t| = 4 \cdot 3^{\operatorname{popcount}(t) - 1}`
+     for all :math:`t \ge 1`, exact checkerboard parity :math:`x + y \equiv t \pmod 2`,
+     and exact :math:`D_{4h}` (order 8) symmetry invariance at every generation.
+   - The **hexagonal / triangular lattice** :math:`\mathbb{Z}[\omega]` (axial
+     coordinates embedded exactly over :math:`\mathbb{Q}(\sqrt{3})`) under the
+     6-neighbor single-parent exclusion rule, proving exact 6-fold frontier
+     divisibility and exact :math:`D_{6h}` (order 12) symmetry invariance at every
+     generation.
+
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.geometor.kepes.growth.GrowthGeneration
+   src.geometor.kepes.growth.UlamGrowthHistory
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.kepes.growth.d4_symmetry_orbit
+   src.geometor.kepes.growth.d6_axial_symmetry_orbit
+   src.geometor.kepes.growth.axial_to_cartesian_exact
+   src.geometor.kepes.growth.ulam_square_expected_frontier
+   src.geometor.kepes.growth.simulate_ulam_square
+   src.geometor.kepes.growth.simulate_ulam_hexagonal
+
+
+Module Contents
+---------------
+
+.. py:function:: d4_symmetry_orbit(cell: tuple[int, int]) -> frozenset[tuple[int, int]]
+
+   Return the exact :math:`D_4` (order 8) symmetry orbit of ``(x, y)`` on :math:`\mathbb{Z}^2`.
+
+   :param cell: Integer lattice coordinate ``(x, y)``.
+
+   :returns: Frozenset of all images under the 8 plane isometries of the square.
+
+
+.. py:function:: d6_axial_symmetry_orbit(cell: tuple[int, int]) -> frozenset[tuple[int, int]]
+
+   Return exact :math:`D_6` (order 12) orbit of ``(q, r)`` on :math:`\mathbb{Z}[\omega]`.
+
+   Uses the exact integer lattice representations of :math:`R_6(q, r) = (-r, q + r)`
+   and :math:`M_x(q, r) = (q + r, -r)` in primitive hexagonal basis
+   :math:`\mathbf{e}_1 = (1, 0),\; \mathbf{e}_2 = (1/2, \sqrt{3}/2)`.
+
+   :param cell: Integer axial coordinate ``(q, r)``.
+
+   :returns: Frozenset of all images under the 12 plane isometries of the regular hexagon.
+
+
+.. py:function:: axial_to_cartesian_exact(q: int, r: int) -> tuple[sympy.Expr, sympy.Expr]
+
+   Map exact axial hexagonal coordinates ``(q, r)`` into :math:`\mathbb{Q}(\sqrt{3})^2`.
+
+   :param q: First axial integer coordinate along :math:`\mathbf{e}_1 = (1, 0)`.
+   :param r: Second axial integer coordinate along :math:`\mathbf{e}_2 = (1/2, \sqrt{3}/2)`.
+
+   :returns: Exact symbolic Cartesian coordinates ``(q + r/2, r*sqrt(3)/2)``.
+
+
+.. py:function:: ulam_square_expected_frontier(generation: int) -> int
+
+   Return the exact theoretical Ulam–Warburton frontier count at step ``generation``.
+
+   For :math:`t = 0`, returns ``1``; for :math:`t \ge 1`, returns
+   :math:`4 \cdot 3^{\operatorname{popcount}(t) - 1}`.
+
+   :param generation: Non-negative generation step ``t``.
+
+   :returns: Exact integer number of newly activated cells at step ``t``.
+
+   :raises ValueError: If ``generation < 0``.
+
+
+.. py:class:: GrowthGeneration
+
+   Exact state and verified invariants of a single Ulam growth generation.
+
+
+   .. py:attribute:: step
+      :type:  int
+
+
+   .. py:attribute:: frontier
+      :type:  frozenset[tuple[int, int]]
+
+
+   .. py:attribute:: occupied
+      :type:  frozenset[tuple[int, int]]
+
+
+   .. py:attribute:: frontier_count
+      :type:  int
+
+
+   .. py:attribute:: cumulative_count
+      :type:  int
+
+
+   .. py:attribute:: parity_invariant_ok
+      :type:  bool
+
+
+   .. py:attribute:: symmetry_preserved
+      :type:  bool
+
+
+.. py:class:: UlamGrowthHistory
+
+   Complete deterministic Ulam cellular growth trajectory through step ``T``.
+
+
+   .. py:attribute:: lattice
+      :type:  str
+
+
+   .. py:attribute:: symmetry_group
+      :type:  str
+
+
+   .. py:attribute:: generations
+      :type:  tuple[GrowthGeneration, ...]
+
+
+   .. py:attribute:: all_invariants_verified
+      :type:  bool
+
+
+.. py:function:: simulate_ulam_square(steps: int = 8) -> UlamGrowthHistory
+
+   Simulate Ulam's 1966 4-neighbor single-parent cellular growth on :math:`\mathbb{Z}^2`.
+
+   Starts from the single seed cell :math:`S_0 = \{(0, 0)\}` and at each step
+   :math:`t \to t + 1` activates every vacant lattice site having **exactly one**
+   occupied von Neumann neighbor in :math:`S_t`.
+
+   :param steps: Final generation index :math:`T \ge 0`.
+
+   :returns: :class:`UlamGrowthHistory` with verified :math:`D_{4h}` symmetry,
+             checkerboard parity :math:`(x + y) \equiv t \pmod 2`, and exact
+             popcount count :math:`|F_t| = 4 \cdot 3^{\operatorname{popcount}(t)-1}`.
+
+   :raises ValueError: If ``steps < 0``.
+
+
+.. py:function:: simulate_ulam_hexagonal(steps: int = 8) -> UlamGrowthHistory
+
+   Simulate Ulam's 1966 6-neighbor single-parent cellular growth on :math:`\mathbb{Z}[\omega]`.
+
+   Starts from :math:`S_0 = \{(0, 0)\}` in axial hexagonal coordinates and at
+   each step activates every vacant site having **exactly one** occupied neighbor
+   among its 6 nearest neighbors.
+
+   :param steps: Final generation index :math:`T \ge 0`.
+
+   :returns: :class:`UlamGrowthHistory` verifying exact :math:`D_{6h}` (order 12)
+             symmetry preservation and exact 6-fold frontier divisibility
+             (:math:`6 \mid |F_t|` for :math:`t \ge 1`).
+
+   :raises ValueError: If ``steps < 0``.
+
+

@@ -1,0 +1,444 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-content_root="../../../../../../">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>src.geometor.kepes.growth — Language of Vision and Modular Structure • GEOMETOR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="canonical" href="https://geometor.github.io/kepes/modules/api/src/geometor/kepes/growth/" />
+  <meta name="description" content="Exact deterministic symbolic cellular growth models (Stanislaw Ulam, 1966)." />
+  <meta property="og:site_name" content="GEOMETOR" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="src.geometor.kepes.growth — Language of Vision and Modular Structure • GEOMETOR" />
+  <meta property="og:description" content="Exact deterministic symbolic cellular growth models (Stanislaw Ulam, 1966)." />
+  <meta property="og:url" content="https://geometor.github.io/kepes/modules/api/src/geometor/kepes/growth/" />
+  <meta property="og:image" content="https://geometor.github.io/kepes/_static/logo.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta property="og:image:alt" content="Language of Vision and Modular Structure — GEOMETOR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="src.geometor.kepes.growth — Language of Vision and Modular Structure • GEOMETOR" />
+  <meta name="twitter:description" content="Exact deterministic symbolic cellular growth models (Stanislaw Ulam, 1966)." />
+  <meta name="twitter:image" content="https://geometor.github.io/kepes/_static/logo.png" />
+  <meta name="twitter:image:alt" content="Language of Vision and Modular Structure — GEOMETOR" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="../../../../../../_static/pygments.css?v=ea5fcf70" />
+  <link rel="stylesheet" type="text/css" href="../../../../../../_static/css/styles.css?v=b4642a73" />
+  <link rel="stylesheet" type="text/css" href="../../../../../../_static/graphviz.css?v=4ae1632d" />
+  <link rel="stylesheet" type="text/css" href="../../../../../../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" href="../../../../../../_static/css/print.css" type="text/css" media="print" />
+  <link rel="icon" href="../../../../../../_static/favicon.ico" />
+</head>
+
+<body class="book-theme-classical-serif">
+  <header>
+    <div class="logo">
+      <a href="../../../../../../index.html" title="Home">
+        <img src="../../../../../../_static/logo.png" class="logo" alt="GEOMETOR kepes"/>
+        <div class="org-repo">
+          <span class="org">GEOMETOR</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span class="repo">kepes</span>
+        </div>
+      </a>
+    </div>
+    <nav aria-label="Header">
+      <input type="checkbox" id="nav-Header-toggle" >
+      <label for="nav-Header-toggle" >Header</label>
+      <ul>
+        <li>
+          <a href="../../../../../../catalog/index.html"  >Language of Vision and Modular Structure</a>
+        </li>
+        <li>
+          <a href="../../../../../../persons.html"  >People</a>
+        </li>
+        <li>
+          <a href="../../../../../../bibliography.html"  >Bibliography</a>
+        </li>
+        <li>
+          <a href="../../../../../../about/index.html"  >About</a>
+        </li>
+        <li>
+          <a href="../../../../../../sources/index.html"  >Sources</a>
+        </li>
+        <li>
+          <a href="../../../../../../usage/index.html"  >Usage</a>
+        </li>
+        <li>
+          <a href="../../../../../../demos/index.html"  >Demos</a>
+        </li>
+        <li>
+          <a href="../../../../../../log/index.html"  >Log</a>
+        </li>
+        <li>
+          <a href="../../../../../index.html" class="is-active" aria-selected="true" >Modules</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="motto"></div>
+  </header>
+  <main class="book-main">
+    <article class="book-layout book-reading-pane">
+      <header class="book-header">
+        <div class="book-header-bar">
+          <nav class="book-breadcrumbs" aria-label="Breadcrumb">
+            <a class="book-section-home-link" href="../../../../../index.html">Modules</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <a class="book-crumb-link" href="../index.html">src.geometor.kepes</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <span class="book-crumb-current" aria-current="page">src.geometor.kepes.growth</span>
+          </nav>
+        </div>
+      </header>
+      <div class="content body book-content" role="main">
+        <section class="level-1" id="module-src.geometor.kepes.growth">
+        <span id="src-geometor-kepes-growth"></span><h1>src.geometor.kepes.growth<a class="headerlink" href="#module-src.geometor.kepes.growth" title="Link to this heading">¶</a></h1>
+        <p>Exact deterministic symbolic cellular growth models (Stanislaw Ulam, 1966).</p>
+        <p>Implements Stanislaw Ulam’s recursive cellular growth automata discussed in
+        György Kepes, ed., <em>Module, Proportion, Symmetry, Rhythm</em> (1966) on both:</p>
+        <ul class="simple">
+        <li><p>The <strong>square lattice</strong> <span class="math notranslate nohighlight">\(\mathbb{Z}^2\)</span> under the 4-neighbor von Neumann
+        single-parent exclusion rule (Ulam–Warburton automaton), proving exact
+        frontier counts <span class="math notranslate nohighlight">\(|F_t| = 4 \cdot 3^{\operatorname{popcount}(t) - 1}\)</span>
+        for all <span class="math notranslate nohighlight">\(t \ge 1\)</span>, exact checkerboard parity <span class="math notranslate nohighlight">\(x + y \equiv t \pmod 2\)</span>,
+        and exact <span class="math notranslate nohighlight">\(D_{4h}\)</span> (order 8) symmetry invariance at every generation.</p></li>
+        <li><p>The <strong>hexagonal / triangular lattice</strong> <span class="math notranslate nohighlight">\(\mathbb{Z}[\omega]\)</span> (axial
+        coordinates embedded exactly over <span class="math notranslate nohighlight">\(\mathbb{Q}(\sqrt{3})\)</span>) under the
+        6-neighbor single-parent exclusion rule, proving exact 6-fold frontier
+        divisibility and exact <span class="math notranslate nohighlight">\(D_{6h}\)</span> (order 12) symmetry invariance at every
+        generation.</p></li>
+        </ul>
+        <section class="level-2" id="classes">
+        <h2>Classes<a class="headerlink" href="#classes" title="Link to this heading">¶</a></h2>
+        <table class="autosummary longtable docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.kepes.growth.GrowthGeneration" title="src.geometor.kepes.growth.GrowthGeneration"><code class="xref py py-obj docutils literal notranslate"><span class="pre">GrowthGeneration</span></code></a></p></td>
+        <td><p>Exact state and verified invariants of a single Ulam growth generation.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.kepes.growth.UlamGrowthHistory" title="src.geometor.kepes.growth.UlamGrowthHistory"><code class="xref py py-obj docutils literal notranslate"><span class="pre">UlamGrowthHistory</span></code></a></p></td>
+        <td><p>Complete deterministic Ulam cellular growth trajectory through step <code class="docutils literal notranslate"><span class="pre">T</span></code>.</p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        <section class="level-2" id="functions">
+        <h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">¶</a></h2>
+        <table class="autosummary longtable docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.kepes.growth.d4_symmetry_orbit" title="src.geometor.kepes.growth.d4_symmetry_orbit"><code class="xref py py-obj docutils literal notranslate"><span class="pre">d4_symmetry_orbit</span></code></a>(cell) → frozenset[tuple[int, int]]</p></td>
+        <td><p>Return the exact <span class="math notranslate nohighlight">\(D_4\)</span> (order 8) symmetry orbit of <code class="docutils literal notranslate"><span class="pre">(x,</span> <span class="pre">y)</span></code> on <span class="math notranslate nohighlight">\(\mathbb{Z}^2\)</span>.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.kepes.growth.d6_axial_symmetry_orbit" title="src.geometor.kepes.growth.d6_axial_symmetry_orbit"><code class="xref py py-obj docutils literal notranslate"><span class="pre">d6_axial_symmetry_orbit</span></code></a>(cell) → frozenset[tuple[int, int]]</p></td>
+        <td><p>Return exact <span class="math notranslate nohighlight">\(D_6\)</span> (order 12) orbit of <code class="docutils literal notranslate"><span class="pre">(q,</span> <span class="pre">r)</span></code> on <span class="math notranslate nohighlight">\(\mathbb{Z}[\omega]\)</span>.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.kepes.growth.axial_to_cartesian_exact" title="src.geometor.kepes.growth.axial_to_cartesian_exact"><code class="xref py py-obj docutils literal notranslate"><span class="pre">axial_to_cartesian_exact</span></code></a>(q, r) → tuple[sympy.Expr, sympy.Expr]</p></td>
+        <td><p>Map exact axial hexagonal coordinates <code class="docutils literal notranslate"><span class="pre">(q,</span> <span class="pre">r)</span></code> into <span class="math notranslate nohighlight">\(\mathbb{Q}(\sqrt{3})^2\)</span>.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.kepes.growth.ulam_square_expected_frontier" title="src.geometor.kepes.growth.ulam_square_expected_frontier"><code class="xref py py-obj docutils literal notranslate"><span class="pre">ulam_square_expected_frontier</span></code></a>(generation) → int</p></td>
+        <td><p>Return the exact theoretical Ulam–Warburton frontier count at step <code class="docutils literal notranslate"><span class="pre">generation</span></code>.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.kepes.growth.simulate_ulam_square" title="src.geometor.kepes.growth.simulate_ulam_square"><code class="xref py py-obj docutils literal notranslate"><span class="pre">simulate_ulam_square</span></code></a>([steps]) → UlamGrowthHistory</p></td>
+        <td><p>Simulate Ulam's 1966 4-neighbor single-parent cellular growth on <span class="math notranslate nohighlight">\(\mathbb{Z}^2\)</span>.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.kepes.growth.simulate_ulam_hexagonal" title="src.geometor.kepes.growth.simulate_ulam_hexagonal"><code class="xref py py-obj docutils literal notranslate"><span class="pre">simulate_ulam_hexagonal</span></code></a>([steps]) → UlamGrowthHistory</p></td>
+        <td><p>Simulate Ulam's 1966 6-neighbor single-parent cellular growth on <span class="math notranslate nohighlight">\(\mathbb{Z}[\omega]\)</span>.</p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        <section class="level-2" id="module-contents">
+        <h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">¶</a></h2>
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.kepes.growth.d4_symmetry_orbit">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.kepes.growth.</span></span><span class="sig-name descname"><span class="pre">d4_symmetry_orbit</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">cell</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">frozenset</span><span class="p"><span class="pre">[</span></span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.geometor.kepes.growth.d4_symmetry_orbit" title="Link to this definition">¶</a></dt>
+        <dd><p>Return the exact <span class="math notranslate nohighlight">\(D_4\)</span> (order 8) symmetry orbit of <code class="docutils literal notranslate"><span class="pre">(x,</span> <span class="pre">y)</span></code> on <span class="math notranslate nohighlight">\(\mathbb{Z}^2\)</span>.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><p><strong>cell</strong> – Integer lattice coordinate <code class="docutils literal notranslate"><span class="pre">(x,</span> <span class="pre">y)</span></code>.</p>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Frozenset of all images under the 8 plane isometries of the square.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.kepes.growth.d6_axial_symmetry_orbit">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.kepes.growth.</span></span><span class="sig-name descname"><span class="pre">d6_axial_symmetry_orbit</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">cell</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">frozenset</span><span class="p"><span class="pre">[</span></span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.geometor.kepes.growth.d6_axial_symmetry_orbit" title="Link to this definition">¶</a></dt>
+        <dd><p>Return exact <span class="math notranslate nohighlight">\(D_6\)</span> (order 12) orbit of <code class="docutils literal notranslate"><span class="pre">(q,</span> <span class="pre">r)</span></code> on <span class="math notranslate nohighlight">\(\mathbb{Z}[\omega]\)</span>.</p>
+        <p>Uses the exact integer lattice representations of <span class="math notranslate nohighlight">\(R_6(q, r) = (-r, q + r)\)</span>
+        and <span class="math notranslate nohighlight">\(M_x(q, r) = (q + r, -r)\)</span> in primitive hexagonal basis
+        <span class="math notranslate nohighlight">\(\mathbf{e}_1 = (1, 0),\; \mathbf{e}_2 = (1/2, \sqrt{3}/2)\)</span>.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><p><strong>cell</strong> – Integer axial coordinate <code class="docutils literal notranslate"><span class="pre">(q,</span> <span class="pre">r)</span></code>.</p>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Frozenset of all images under the 12 plane isometries of the regular hexagon.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.kepes.growth.axial_to_cartesian_exact">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.kepes.growth.</span></span><span class="sig-name descname"><span class="pre">axial_to_cartesian_exact</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">q</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">r</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">sympy.Expr</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">sympy.Expr</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.geometor.kepes.growth.axial_to_cartesian_exact" title="Link to this definition">¶</a></dt>
+        <dd><p>Map exact axial hexagonal coordinates <code class="docutils literal notranslate"><span class="pre">(q,</span> <span class="pre">r)</span></code> into <span class="math notranslate nohighlight">\(\mathbb{Q}(\sqrt{3})^2\)</span>.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>q</strong> – First axial integer coordinate along <span class="math notranslate nohighlight">\(\mathbf{e}_1 = (1, 0)\)</span>.</p></li>
+        <li><p><strong>r</strong> – Second axial integer coordinate along <span class="math notranslate nohighlight">\(\mathbf{e}_2 = (1/2, \sqrt{3}/2)\)</span>.</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Exact symbolic Cartesian coordinates <code class="docutils literal notranslate"><span class="pre">(q</span> <span class="pre">+</span> <span class="pre">r/2,</span> <span class="pre">r*sqrt(3)/2)</span></code>.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.kepes.growth.ulam_square_expected_frontier">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.kepes.growth.</span></span><span class="sig-name descname"><span class="pre">ulam_square_expected_frontier</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">generation</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span><a class="headerlink" href="#src.geometor.kepes.growth.ulam_square_expected_frontier" title="Link to this definition">¶</a></dt>
+        <dd><p>Return the exact theoretical Ulam–Warburton frontier count at step <code class="docutils literal notranslate"><span class="pre">generation</span></code>.</p>
+        <p>For <span class="math notranslate nohighlight">\(t = 0\)</span>, returns <code class="docutils literal notranslate"><span class="pre">1</span></code>; for <span class="math notranslate nohighlight">\(t \ge 1\)</span>, returns
+        <span class="math notranslate nohighlight">\(4 \cdot 3^{\operatorname{popcount}(t) - 1}\)</span>.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><p><strong>generation</strong> – Non-negative generation step <code class="docutils literal notranslate"><span class="pre">t</span></code>.</p>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Exact integer number of newly activated cells at step <code class="docutils literal notranslate"><span class="pre">t</span></code>.</p>
+        </dd>
+        <dt class="field-odd">Raises<span class="colon">:</span></dt>
+        <dd class="field-odd"><p><strong>ValueError</strong> – If <code class="docutils literal notranslate"><span class="pre">generation</span> <span class="pre">&lt;</span> <span class="pre">0</span></code>.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py class">
+        <dt class="sig sig-object py" id="src.geometor.kepes.growth.GrowthGeneration">
+        <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">src.geometor.kepes.growth.</span></span><span class="sig-name descname"><span class="pre">GrowthGeneration</span></span><a class="headerlink" href="#src.geometor.kepes.growth.GrowthGeneration" title="Link to this definition">¶</a></dt>
+        <dd><p>Exact state and verified invariants of a single Ulam growth generation.</p>
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.growth.GrowthGeneration.step">
+        <span class="sig-name descname"><span class="pre">step</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.kepes.growth.GrowthGeneration.step" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.growth.GrowthGeneration.frontier">
+        <span class="sig-name descname"><span class="pre">frontier</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">frozenset</span><span class="p"><span class="pre">[</span></span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.geometor.kepes.growth.GrowthGeneration.frontier" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.growth.GrowthGeneration.occupied">
+        <span class="sig-name descname"><span class="pre">occupied</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">frozenset</span><span class="p"><span class="pre">[</span></span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.geometor.kepes.growth.GrowthGeneration.occupied" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.growth.GrowthGeneration.frontier_count">
+        <span class="sig-name descname"><span class="pre">frontier_count</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.kepes.growth.GrowthGeneration.frontier_count" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.growth.GrowthGeneration.cumulative_count">
+        <span class="sig-name descname"><span class="pre">cumulative_count</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.geometor.kepes.growth.GrowthGeneration.cumulative_count" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.growth.GrowthGeneration.parity_invariant_ok">
+        <span class="sig-name descname"><span class="pre">parity_invariant_ok</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">bool</span></span><a class="headerlink" href="#src.geometor.kepes.growth.GrowthGeneration.parity_invariant_ok" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.growth.GrowthGeneration.symmetry_preserved">
+        <span class="sig-name descname"><span class="pre">symmetry_preserved</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">bool</span></span><a class="headerlink" href="#src.geometor.kepes.growth.GrowthGeneration.symmetry_preserved" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        </dd></dl>
+
+        <dl class="py class">
+        <dt class="sig sig-object py" id="src.geometor.kepes.growth.UlamGrowthHistory">
+        <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">src.geometor.kepes.growth.</span></span><span class="sig-name descname"><span class="pre">UlamGrowthHistory</span></span><a class="headerlink" href="#src.geometor.kepes.growth.UlamGrowthHistory" title="Link to this definition">¶</a></dt>
+        <dd><p>Complete deterministic Ulam cellular growth trajectory through step <code class="docutils literal notranslate"><span class="pre">T</span></code>.</p>
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.growth.UlamGrowthHistory.lattice">
+        <span class="sig-name descname"><span class="pre">lattice</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.geometor.kepes.growth.UlamGrowthHistory.lattice" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.growth.UlamGrowthHistory.symmetry_group">
+        <span class="sig-name descname"><span class="pre">symmetry_group</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.geometor.kepes.growth.UlamGrowthHistory.symmetry_group" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.growth.UlamGrowthHistory.generations">
+        <span class="sig-name descname"><span class="pre">generations</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#src.geometor.kepes.growth.GrowthGeneration" title="src.geometor.kepes.growth.GrowthGeneration"><span class="pre">GrowthGeneration</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.geometor.kepes.growth.UlamGrowthHistory.generations" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.geometor.kepes.growth.UlamGrowthHistory.all_invariants_verified">
+        <span class="sig-name descname"><span class="pre">all_invariants_verified</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">bool</span></span><a class="headerlink" href="#src.geometor.kepes.growth.UlamGrowthHistory.all_invariants_verified" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.kepes.growth.simulate_ulam_square">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.kepes.growth.</span></span><span class="sig-name descname"><span class="pre">simulate_ulam_square</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">steps</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">8</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="#src.geometor.kepes.growth.UlamGrowthHistory" title="src.geometor.kepes.growth.UlamGrowthHistory"><span class="pre">UlamGrowthHistory</span></a></span></span><a class="headerlink" href="#src.geometor.kepes.growth.simulate_ulam_square" title="Link to this definition">¶</a></dt>
+        <dd><p>Simulate Ulam’s 1966 4-neighbor single-parent cellular growth on <span class="math notranslate nohighlight">\(\mathbb{Z}^2\)</span>.</p>
+        <p>Starts from the single seed cell <span class="math notranslate nohighlight">\(S_0 = \{(0, 0)\}\)</span> and at each step
+        <span class="math notranslate nohighlight">\(t \to t + 1\)</span> activates every vacant lattice site having <strong>exactly one</strong>
+        occupied von Neumann neighbor in <span class="math notranslate nohighlight">\(S_t\)</span>.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><p><strong>steps</strong> – Final generation index <span class="math notranslate nohighlight">\(T \ge 0\)</span>.</p>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p><a class="reference internal" href="#src.geometor.kepes.growth.UlamGrowthHistory" title="src.geometor.kepes.growth.UlamGrowthHistory"><code class="xref py py-class docutils literal notranslate"><span class="pre">UlamGrowthHistory</span></code></a> with verified <span class="math notranslate nohighlight">\(D_{4h}\)</span> symmetry,
+        checkerboard parity <span class="math notranslate nohighlight">\((x + y) \equiv t \pmod 2\)</span>, and exact
+        popcount count <span class="math notranslate nohighlight">\(|F_t| = 4 \cdot 3^{\operatorname{popcount}(t)-1}\)</span>.</p>
+        </dd>
+        <dt class="field-odd">Raises<span class="colon">:</span></dt>
+        <dd class="field-odd"><p><strong>ValueError</strong> – If <code class="docutils literal notranslate"><span class="pre">steps</span> <span class="pre">&lt;</span> <span class="pre">0</span></code>.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.kepes.growth.simulate_ulam_hexagonal">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.kepes.growth.</span></span><span class="sig-name descname"><span class="pre">simulate_ulam_hexagonal</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">steps</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">8</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="#src.geometor.kepes.growth.UlamGrowthHistory" title="src.geometor.kepes.growth.UlamGrowthHistory"><span class="pre">UlamGrowthHistory</span></a></span></span><a class="headerlink" href="#src.geometor.kepes.growth.simulate_ulam_hexagonal" title="Link to this definition">¶</a></dt>
+        <dd><p>Simulate Ulam’s 1966 6-neighbor single-parent cellular growth on <span class="math notranslate nohighlight">\(\mathbb{Z}[\omega]\)</span>.</p>
+        <p>Starts from <span class="math notranslate nohighlight">\(S_0 = \{(0, 0)\}\)</span> in axial hexagonal coordinates and at
+        each step activates every vacant site having <strong>exactly one</strong> occupied neighbor
+        among its 6 nearest neighbors.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><p><strong>steps</strong> – Final generation index <span class="math notranslate nohighlight">\(T \ge 0\)</span>.</p>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p><a class="reference internal" href="#src.geometor.kepes.growth.UlamGrowthHistory" title="src.geometor.kepes.growth.UlamGrowthHistory"><code class="xref py py-class docutils literal notranslate"><span class="pre">UlamGrowthHistory</span></code></a> verifying exact <span class="math notranslate nohighlight">\(D_{6h}\)</span> (order 12)
+        symmetry preservation and exact 6-fold frontier divisibility
+        (<span class="math notranslate nohighlight">\(6 \mid |F_t|\)</span> for <span class="math notranslate nohighlight">\(t \ge 1\)</span>).</p>
+        </dd>
+        <dt class="field-odd">Raises<span class="colon">:</span></dt>
+        <dd class="field-odd"><p><strong>ValueError</strong> – If <code class="docutils literal notranslate"><span class="pre">steps</span> <span class="pre">&lt;</span> <span class="pre">0</span></code>.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        </section>
+        </section>
+
+      </div>
+      <footer class="book-footer">
+        <div class="book-footer-ornament">&#10086;</div>
+        <div class="book-footer-nav">
+          <div class="book-nav-prev">
+          </div>
+          <div class="book-nav-center">
+            <a class="book-toc-link" href="../../../../../index.html">Modules</a>
+          </div>
+          <div class="book-nav-next">
+          </div>
+        </div>
+      </footer>
+    </article>
+  </main>
+  <div class="asides">
+    <aside class="aside-search">
+      <h3>Search</h3>
+      <div id="searchbox" role="search">
+        <form id="rtd-search-form" class="wy-form search-form" action="../../../../../../search.html" method="get">
+          <div class="search-field">
+            <input type="search" name="q" placeholder="Search docs..." aria-label="Search docs" autocomplete="off" />
+            <button type="submit" class="search-submit" aria-label="Search" title="Search">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+      </div>
+    </aside>
+    <aside class="aside-recent-logs">
+      <h3>Recent Logs</h3>
+      <ul>
+        <li><a href="../../../../../../log/26.341-000000/index.html">Build Exact Symbolic Visual-Grammar Lab & Vision + Value Catalog (kepes)</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-tags">
+      <h3>Tags</h3>
+      <ul>
+        <li><a href="../../../../../../tags/catalog.html">catalog</a></li>
+        <li><a href="../../../../../../tags/chladni.html">chladni</a></li>
+        <li><a href="../../../../../../tags/init.html">init</a></li>
+        <li><a href="../../../../../../tags/kepes.html">kepes</a></li>
+        <li><a href="../../../../../../tags/moire.html">moire</a></li>
+        <li><a href="../../../../../../tags/symmetry.html">symmetry</a></li>
+        <li><a href="../../../../../../tags/ulam.html">ulam</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-categories">
+      <h3>Categories</h3>
+      <ul>
+        <li><a href="../../../../../../categories/initialization.html">initialization</a></li>
+        <li><a href="../../../../../../categories/release.html">release</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-types">
+      <h3>Types</h3>
+      <ul>
+        <li><a href="../../../../../../types/book.html">book</a></li>
+        <li><a href="../../../../../../types/catalog_entry.html">catalog_entry</a></li>
+        <li><a href="../../../../../../types/log.html">log</a></li>
+        <li><a href="../../../../../../types/source_record.html">source_record</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer>
+    <div class="footer-nav">
+      <ul>
+        <li><a href="../../../../../../glossary.html"  >Glossary</a></li>
+        <li><a href="../../../../../../connect.html"  >Connect</a></li>
+        <li><a href="../../../../../../todos/index.html"  >Todos</a></li>
+        <li><a href="../../../../../../changelog.html"  >changelog</a></li>
+        <li><a href="https://github.com/geometor/kepes" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/geometor/kepes/issues" target="_blank" rel="noopener">Support</a></li>
+      </ul>
+    </div>
+    <hr />
+    <div role="contentinfo">
+      <p>
+        &copy; Copyright 2026, GEOMETOR.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../../../../../../_static/jquery.js?v=5d32c60e"></script>
+  <script src="../../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+  <script src="../../../../../../_static/documentation_options.js?v=01f34227"></script>
+  <script src="../../../../../../_static/doctools.js?v=fd6eb6e6"></script>
+  <script src="../../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+  <script src="../../../../../../_static/js/collection_controls.js?v=aec22690"></script>
+  <script src="../../../../../../_static/js/collection_directory.js?v=7a037c0e"></script>
+  <script src="../../../../../../_static/js/geometor-stage.js?v=7baf8423"></script>
+  <script src="../../../../../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../../../../../_static/js/margin_notes.js?v=b3cd3304"></script>
+  <script src="../../../../../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
+  <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+  <script src="../../../../../../_static/js/search_highlight.js"></script>
+
+</body>
+</html>

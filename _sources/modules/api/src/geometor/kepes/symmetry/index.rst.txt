@@ -1,0 +1,372 @@
+src.geometor.kepes.symmetry
+===========================
+
+.. py:module:: src.geometor.kepes.symmetry
+
+.. autoapi-nested-parse::
+
+   Exact symbolic frieze groups, wallpaper groups, and Arthur Loeb valency proofs.
+
+   Implements 100% exact :math:`3 \times 3` homogeneous affine transformation
+   matrices over :math:`\mathbb{Q}` and :math:`\mathbb{Q}(\sqrt{3})` generating
+   all **7 frieze groups** and all **17 wallpaper groups**, together with exact
+   symbolic verification of lattice preservation, quotient-group closure, and
+   point-group order.
+
+   Also implements **Arthur L. Loeb's topological valency and coordination
+   invariants** (from György Kepes, ed., *Module, Proportion, Symmetry, Rhythm*,
+   1966), proving the Euler–Loeb reciprocal valency identity on the sphere and
+   Euclidean plane and classifying all 3 regular plane tilings and all 5 Platonic
+   solids.
+
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.geometor.kepes.symmetry.FriezeGroupSpec
+   src.geometor.kepes.symmetry.WallpaperGroupSpec
+   src.geometor.kepes.symmetry.GroupVerification
+   src.geometor.kepes.symmetry.LoebValencyReport
+   src.geometor.kepes.symmetry.RegularTilingSpec
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.kepes.symmetry.affine_matrix
+   src.geometor.kepes.symmetry.affine_translation
+   src.geometor.kepes.symmetry.affine_rotation
+   src.geometor.kepes.symmetry.affine_reflection
+   src.geometor.kepes.symmetry.frieze_groups
+   src.geometor.kepes.symmetry.wallpaper_groups
+   src.geometor.kepes.symmetry.verify_frieze_group
+   src.geometor.kepes.symmetry.verify_wallpaper_group
+   src.geometor.kepes.symmetry.verify_all_frieze_groups
+   src.geometor.kepes.symmetry.verify_all_wallpaper_groups
+   src.geometor.kepes.symmetry.loeb_valency_invariants
+   src.geometor.kepes.symmetry.prove_regular_tilings
+   src.geometor.kepes.symmetry.prove_platonic_solids
+
+
+Module Contents
+---------------
+
+.. py:function:: affine_matrix(linear: sympy.Matrix, translation: tuple[int | sympy.Expr, int | sympy.Expr] = (sp.Integer(0), sp.Integer(0))) -> sympy.Matrix
+
+   Build an exact :math:`3 \times 3` homogeneous 2D affine matrix.
+
+   :param linear: Exact :math:`2 \times 2` SymPy matrix.
+   :param translation: Exact translation vector ``(tx, ty)``.
+
+   :returns: Exact :math:`3 \times 3` SymPy matrix ``[[L, t], [0, 1]]``.
+
+   :raises ValueError: If ``linear`` is not :math:`2 \times 2`.
+
+
+.. py:function:: affine_translation(tx: int | sympy.Expr, ty: int | sympy.Expr) -> sympy.Matrix
+
+   Return the exact :math:`3 \times 3` translation matrix by ``(tx, ty)``.
+
+
+.. py:function:: affine_rotation(order: int, translation: tuple[int | sympy.Expr, int | sympy.Expr] = (sp.Integer(0), sp.Integer(0))) -> sympy.Matrix
+
+   Return exact :math:`3 \times 3` crystallographic rotation of order ``n``.
+
+   :param order: Crystallographic rotation order in ``{1, 2, 3, 4, 6}``.
+   :param translation: Optional exact translation component.
+
+   :returns: Exact :math:`3 \times 3` affine rotation matrix over :math:`\mathbb{Q}`
+             or :math:`\mathbb{Q}(\sqrt{3})`.
+
+   :raises ValueError: If ``order`` violates the crystallographic restriction theorem.
+
+
+.. py:function:: affine_reflection(axis: str, translation: tuple[int | sympy.Expr, int | sympy.Expr] = (sp.Integer(0), sp.Integer(0))) -> sympy.Matrix
+
+   Return exact :math:`3 \times 3` reflection (or glide reflection) matrix.
+
+   :param axis: Reflection mirror axis: ``"x"`` (:math:`y \mapsto -y`),
+                ``"y"`` (:math:`x \mapsto -x`), ``"diag"`` (:math:`y = x`), or
+                ``"antidiag"`` (:math:`y = -x`).
+   :param translation: Optional exact translation vector (non-zero along axis gives a glide).
+
+   :returns: Exact :math:`3 \times 3` reflection or glide-reflection matrix.
+
+   :raises ValueError: If ``axis`` is unrecognized.
+
+
+.. py:class:: FriezeGroupSpec
+
+   Exact specification of one of the 7 Euclidean frieze symmetry groups.
+
+
+   .. py:attribute:: code
+      :type:  str
+
+
+   .. py:attribute:: iuc
+      :type:  str
+
+
+   .. py:attribute:: conway_name
+      :type:  str
+
+
+   .. py:attribute:: point_group
+      :type:  str
+
+
+   .. py:attribute:: point_group_order
+      :type:  int
+
+
+   .. py:attribute:: translation_vector
+      :type:  tuple[sympy.Expr, sympy.Expr]
+
+
+   .. py:attribute:: generators
+      :type:  tuple[sympy.Matrix, ...]
+
+
+.. py:class:: WallpaperGroupSpec
+
+   Exact specification of one of the 17 Euclidean wallpaper symmetry groups.
+
+
+   .. py:attribute:: iuc
+      :type:  str
+
+
+   .. py:attribute:: lattice_type
+      :type:  str
+
+
+   .. py:attribute:: point_group
+      :type:  str
+
+
+   .. py:attribute:: point_group_order
+      :type:  int
+
+
+   .. py:attribute:: field_label
+      :type:  str
+
+
+   .. py:attribute:: basis
+      :type:  tuple[tuple[sympy.Expr, sympy.Expr], tuple[sympy.Expr, sympy.Expr]]
+
+
+   .. py:attribute:: generators
+      :type:  tuple[sympy.Matrix, ...]
+
+
+.. py:class:: GroupVerification
+
+   Exact symbolic closure and lattice-invariance proof for a symmetry group.
+
+
+   .. py:attribute:: symbol
+      :type:  str
+
+
+   .. py:attribute:: quotient_order
+      :type:  int
+
+
+   .. py:attribute:: expected_order
+      :type:  int
+
+
+   .. py:attribute:: isometries_valid
+      :type:  bool
+
+
+   .. py:attribute:: lattice_preserved
+      :type:  bool
+
+
+   .. py:attribute:: closed
+      :type:  bool
+
+
+   .. py:attribute:: proved
+      :type:  bool
+
+
+.. py:function:: frieze_groups() -> tuple[FriezeGroupSpec, ...]
+
+   Return exact :math:`3 \times 3` matrix specifications for all 7 frieze groups.
+
+
+.. py:function:: wallpaper_groups() -> tuple[WallpaperGroupSpec, ...]
+
+   Return exact :math:`3 \times 3` matrix specifications for all 17 wallpaper groups.
+
+
+.. py:function:: verify_frieze_group(spec: FriezeGroupSpec) -> GroupVerification
+
+   Prove exact closure, lattice invariance, and point-group order for a frieze group.
+
+   :param spec: Frieze group specification from :func:`frieze_groups`.
+
+   :returns: :class:`GroupVerification` proving exact algebraic closure modulo :math:`\mathbb{Z}`.
+
+
+.. py:function:: verify_wallpaper_group(spec: WallpaperGroupSpec) -> GroupVerification
+
+   Prove exact closure, lattice invariance, and quotient order for a wallpaper group.
+
+   :param spec: Wallpaper group specification from :func:`wallpaper_groups`.
+
+   :returns: :class:`GroupVerification` proving exact closure of :math:`G / L` over
+             :math:`\mathbb{Q}` or :math:`\mathbb{Q}(\sqrt{3})`.
+
+
+.. py:function:: verify_all_frieze_groups() -> tuple[GroupVerification, ...]
+
+   Verify all 7 Euclidean frieze groups symbolically.
+
+
+.. py:function:: verify_all_wallpaper_groups() -> tuple[GroupVerification, ...]
+
+   Verify all 17 Euclidean wallpaper groups symbolically.
+
+
+.. py:class:: LoebValencyReport
+
+   Exact Arthur L. Loeb topological valency and coordination invariants.
+
+
+   .. py:attribute:: vertices
+      :type:  int
+
+
+   .. py:attribute:: edges
+      :type:  int
+
+
+   .. py:attribute:: faces
+      :type:  int
+
+
+   .. py:attribute:: euler_characteristic
+      :type:  int
+
+
+   .. py:attribute:: mean_valency
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: mean_face_degree
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: reciprocal_sum
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: expected_reciprocal_sum
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: four_valency_defect
+      :type:  int
+
+
+   .. py:attribute:: six_vertex_defect
+      :type:  int
+
+
+   .. py:attribute:: six_face_defect
+      :type:  int
+
+
+   .. py:attribute:: proved
+      :type:  bool
+
+
+.. py:function:: loeb_valency_invariants(vertex_counts: dict[int, int], face_counts: dict[int, int], *, expected_chi: int = 2) -> LoebValencyReport
+
+   Verify Arthur Loeb's exact Euler–Loeb valency identities for a cellular complex.
+
+   Checks incidence consistency :math:`\sum_r r V_r = \sum_k k F_k = 2E`,
+   the exact reciprocal identity :math:`\frac{1}{\bar{k}} + \frac{1}{\bar{v}} =
+   \frac{1}{2} + \frac{\chi}{2E}`, and the 4- and 6-valency defect laws.
+
+   :param vertex_counts: Mapping ``{valency r: count V_r}``.
+   :param face_counts: Mapping ``{face sides k: count F_k}``.
+   :param expected_chi: Expected Euler characteristic (``2`` for sphere :math:`S^2`,
+                        ``0`` for torus / periodic planar tiling :math:`T^2`).
+
+   :returns: Verified :class:`LoebValencyReport`.
+
+   :raises ValueError: If vertex/face edge-incidence sums disagree or are odd/zero.
+
+
+.. py:class:: RegularTilingSpec
+
+   Exact Schläfli classification record ``{k, v}`` for a regular tiling or solid.
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: face_degree
+      :type:  int
+
+
+   .. py:attribute:: vertex_valency
+      :type:  int
+
+
+   .. py:attribute:: reciprocal_sum
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: vertices
+      :type:  int | None
+      :value: None
+
+
+
+   .. py:attribute:: edges
+      :type:  int | None
+      :value: None
+
+
+
+   .. py:attribute:: faces
+      :type:  int | None
+      :value: None
+
+
+
+.. py:function:: prove_regular_tilings() -> tuple[RegularTilingSpec, ...]
+
+   Prove via Loeb's equation that only ``(3,6), (4,4), (6,3)`` tile the plane.
+
+   Solves :math:`\frac{1}{k} + \frac{1}{v} = \frac{1}{2}` equivalently as
+   :math:`(k - 2)(v - 2) = 4` over all integers :math:`k, v \ge 3`.
+
+   :returns: Exact 3-tuple of :class:`RegularTilingSpec` for triangular, square, and
+             hexagonal Euclidean tilings.
+
+
+.. py:function:: prove_platonic_solids() -> tuple[RegularTilingSpec, ...]
+
+   Prove via Loeb's spherical equation that exactly 5 Platonic solids exist.
+
+   Solves :math:`\frac{1}{k} + \frac{1}{v} > \frac{1}{2}` equivalently as
+   :math:`(k - 2)(v - 2) \in \{1, 2, 3\}` over integers :math:`k, v \ge 3`,
+   recovering exact :math:`(V, E, F)` from :math:`1/k + 1/v = 1/2 + 1/E`.
+
+   :returns: Exact 5-tuple of :class:`RegularTilingSpec` for the five Platonic solids.
+
+

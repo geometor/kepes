@@ -1,0 +1,1272 @@
+src.geometor.kepes
+==================
+
+.. py:module:: src.geometor.kepes
+
+.. autoapi-nested-parse::
+
+   Public package interface for ``geometor.kepes``.
+
+
+
+Submodules
+----------
+
+.. toctree::
+   :maxdepth: 1
+
+   /modules/api/src/geometor/kepes/__main__/index
+   /modules/api/src/geometor/kepes/app/index
+   /modules/api/src/geometor/kepes/catalog/index
+   /modules/api/src/geometor/kepes/equilibrium/index
+   /modules/api/src/geometor/kepes/figures/index
+   /modules/api/src/geometor/kepes/growth/index
+   /modules/api/src/geometor/kepes/interference/index
+   /modules/api/src/geometor/kepes/symmetry/index
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.kepes.PHI
+   src.geometor.kepes.SQRT2
+   src.geometor.kepes.SQRT3
+   src.geometor.kepes.SQRT5
+   src.geometor.kepes.CANONICAL_PYTHAGOREAN_TRIPLES
+   src.geometor.kepes.__version__
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.geometor.kepes.CatalogEntrySpec
+   src.geometor.kepes.CounterbalanceSolution
+   src.geometor.kepes.EquilibriumComposition
+   src.geometor.kepes.LendvaiGoldenAxis
+   src.geometor.kepes.LohseProgression
+   src.geometor.kepes.RootRectangle
+   src.geometor.kepes.VisualMass
+   src.geometor.kepes.GrowthGeneration
+   src.geometor.kepes.UlamGrowthHistory
+   src.geometor.kepes.ChladniDegeneracy
+   src.geometor.kepes.ChladniModeSpec
+   src.geometor.kepes.RationalMoireSpec
+   src.geometor.kepes.FriezeGroupSpec
+   src.geometor.kepes.GroupVerification
+   src.geometor.kepes.LoebValencyReport
+   src.geometor.kepes.RegularTilingSpec
+   src.geometor.kepes.WallpaperGroupSpec
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.kepes.main
+   src.geometor.kepes.run
+   src.geometor.kepes.assert_no_floats
+   src.geometor.kepes.load_catalog_manifest
+   src.geometor.kepes.build_root_rectangle_model
+   src.geometor.kepes.canonical_equilibrium_composition
+   src.geometor.kepes.hambidge_root_rectangle
+   src.geometor.kepes.lendvai_golden_axis
+   src.geometor.kepes.lohse_modular_progression
+   src.geometor.kepes.quadrance
+   src.geometor.kepes.quadrance_tension
+   src.geometor.kepes.solve_counterbalance
+   src.geometor.kepes.solve_counterbalance_weight
+   src.geometor.kepes.verify_huygens_steiner_tension
+   src.geometor.kepes.visual_centroid
+   src.geometor.kepes.generate_all_figures
+   src.geometor.kepes.render_chladni_nodal_svg
+   src.geometor.kepes.render_dynamic_equilibrium_svg
+   src.geometor.kepes.render_medallion_svg
+   src.geometor.kepes.render_rational_moire_svg
+   src.geometor.kepes.render_ulam_growth_svg
+   src.geometor.kepes.axial_to_cartesian_exact
+   src.geometor.kepes.d4_symmetry_orbit
+   src.geometor.kepes.d6_axial_symmetry_orbit
+   src.geometor.kepes.simulate_ulam_hexagonal
+   src.geometor.kepes.simulate_ulam_square
+   src.geometor.kepes.ulam_square_expected_frontier
+   src.geometor.kepes.chladni_mode
+   src.geometor.kepes.find_chladni_degeneracies
+   src.geometor.kepes.pythagorean_rotation_matrix
+   src.geometor.kepes.rational_moire_analysis
+   src.geometor.kepes.affine_matrix
+   src.geometor.kepes.affine_reflection
+   src.geometor.kepes.affine_rotation
+   src.geometor.kepes.affine_translation
+   src.geometor.kepes.frieze_groups
+   src.geometor.kepes.loeb_valency_invariants
+   src.geometor.kepes.prove_platonic_solids
+   src.geometor.kepes.prove_regular_tilings
+   src.geometor.kepes.verify_all_frieze_groups
+   src.geometor.kepes.verify_all_wallpaper_groups
+   src.geometor.kepes.verify_frieze_group
+   src.geometor.kepes.verify_wallpaper_group
+   src.geometor.kepes.wallpaper_groups
+
+
+Package Contents
+----------------
+
+.. py:function:: main() -> None
+
+   Console-script entry point.
+
+
+.. py:function:: run(argv: collections.abc.Sequence[str] | None = None) -> int
+
+   Execute the command-line workflow.
+
+   :param argv: Optional sequence of CLI arguments (defaults to empty list when ``None``).
+
+   :returns: Exit code (``0`` on success, ``1`` if symbolic verification fails).
+
+
+.. py:class:: CatalogEntrySpec
+
+   Metadata descriptor for an atomic mathematical catalog entry.
+
+
+   .. py:attribute:: id
+      :type:  str
+
+
+   .. py:attribute:: chapter
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: source_locus
+      :type:  str
+
+
+   .. py:attribute:: field
+      :type:  str
+      :value: 'Q(phi)'
+
+
+
+   .. py:attribute:: status
+      :type:  str
+      :value: 'planned'
+
+
+
+.. py:function:: assert_no_floats(expr: object) -> None
+
+   Raise ``TypeError`` if ``expr`` is a Python ``float`` or contains ``sympy.Float`` atoms.
+
+   :param expr: Python object or SymPy symbolic expression to inspect.
+
+   :raises TypeError: If any floating-point approximation is present.
+
+
+.. py:function:: load_catalog_manifest(manifest_path: pathlib.Path | None = None) -> list[CatalogEntrySpec]
+
+   Load atomic catalog entries from ``resources/catalog_manifest.json``.
+
+   :param manifest_path: Optional override path to a catalog manifest JSON file.
+
+   :returns: Ordered list of :class:`CatalogEntrySpec` records.
+
+
+.. py:data:: PHI
+   :type:  sympy.Expr
+
+.. py:data:: SQRT2
+   :type:  sympy.Expr
+
+.. py:data:: SQRT3
+   :type:  sympy.Expr
+
+.. py:data:: SQRT5
+   :type:  sympy.Expr
+
+.. py:class:: CounterbalanceSolution
+
+   Exact symbolic solution restoring asymmetric visual masses to equilibrium.
+
+
+   .. py:attribute:: target_center
+      :type:  tuple[sympy.Expr, sympy.Expr]
+
+
+   .. py:attribute:: unbalanced_centroid
+      :type:  tuple[sympy.Expr, sympy.Expr]
+
+
+   .. py:attribute:: compensating_mass
+      :type:  VisualMass
+
+
+   .. py:attribute:: combined_centroid
+      :type:  tuple[sympy.Expr, sympy.Expr]
+
+
+   .. py:attribute:: tension_before
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: tension_after
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: proved
+      :type:  bool
+
+
+.. py:class:: EquilibriumComposition
+
+   Canonical Gestalt equilibrium composition over :math:`\mathbb{Q}(\phi, \sqrt{2})`.
+
+
+   .. py:attribute:: canvas_width
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: canvas_height
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: target_center
+      :type:  tuple[sympy.Expr, sympy.Expr]
+
+
+   .. py:attribute:: initial_masses
+      :type:  tuple[VisualMass, ...]
+
+
+   .. py:attribute:: solution
+      :type:  CounterbalanceSolution
+
+
+.. py:class:: LendvaiGoldenAxis
+
+   Exact Fibonacci–golden proportional partition (Ernő Lendvai, 1966).
+
+
+   .. py:attribute:: span
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: major
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: minor
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: fibonacci_terms
+      :type:  tuple[sympy.Integer, ...]
+
+
+   .. py:attribute:: cassini_verified
+      :type:  bool
+
+
+   .. py:attribute:: geometric_mean_verified
+      :type:  bool
+
+
+.. py:class:: LohseProgression
+
+   Exact modular progression and cyclic equilibrium matrix (R. P. Lohse, 1966).
+
+
+   .. py:attribute:: kind
+      :type:  str
+
+
+   .. py:attribute:: terms
+      :type:  tuple[sympy.Expr, ...]
+
+
+   .. py:attribute:: grid
+      :type:  tuple[tuple[sympy.Expr, ...], ...]
+
+
+   .. py:attribute:: row_sums
+      :type:  tuple[sympy.Expr, ...]
+
+
+   .. py:attribute:: col_sums
+      :type:  tuple[sympy.Expr, ...]
+
+
+   .. py:attribute:: balanced
+      :type:  bool
+
+
+.. py:class:: RootRectangle
+
+   Exact Jay Hambidge dynamic-symmetry root or golden rectangle.
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: width
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: height
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: aspect_ratio
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: reciprocal_width
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: diagonal_quadrance
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: vertices
+      :type:  tuple[tuple[sympy.Expr, sympy.Expr], ...]
+
+
+   .. py:attribute:: field_label
+      :type:  str
+
+
+   .. py:attribute:: reciprocal_verified
+      :type:  bool
+
+
+.. py:class:: VisualMass
+
+   Exact planar polygonal visual mass with symbolic optical weight.
+
+
+   .. py:attribute:: label
+      :type:  str
+
+
+   .. py:attribute:: vertices
+      :type:  tuple[tuple[sympy.Expr, sympy.Expr], ...]
+
+
+   .. py:attribute:: weight
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: area
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: centroid
+      :type:  tuple[sympy.Expr, sympy.Expr]
+
+
+   .. py:attribute:: moment
+      :type:  sympy.Expr
+
+
+   .. py:method:: from_polygon(label: str, vertices: collections.abc.Sequence[tuple[int | sympy.Expr, int | sympy.Expr]], weight: int | sympy.Expr = sp.Integer(1)) -> VisualMass
+      :classmethod:
+
+
+      Create an exact :class:`VisualMass` from simple polygon vertices.
+
+      :param label: Element identifier.
+      :param vertices: At least 3 exact ``(x, y)`` polygon vertices.
+      :param weight: Exact positive tonal weight :math:`w > 0`.
+
+      :returns: Exact :class:`VisualMass` with computed shoelace area and centroid.
+
+      :raises ValueError: If fewer than 3 vertices are given, area is zero, or weight <= 0.
+
+
+
+   .. py:method:: from_rect(label: str, x: int | sympy.Expr, y: int | sympy.Expr, width: int | sympy.Expr, height: int | sympy.Expr, weight: int | sympy.Expr = sp.Integer(1)) -> VisualMass
+      :classmethod:
+
+
+      Create an axis-aligned rectangular :class:`VisualMass`.
+
+      :param label: Element identifier.
+      :param x: Lower-left ``x`` coordinate.
+      :param y: Lower-left ``y`` coordinate.
+      :param width: Exact positive width.
+      :param height: Exact positive height.
+      :param weight: Exact positive tonal weight.
+
+      :returns: Exact rectangular :class:`VisualMass`.
+
+
+
+.. py:function:: build_root_rectangle_model(kind: int | str = 'phi') -> geometor.model.Model
+
+   Build an exact ``geometor.model.Model`` of a root or golden rectangle.
+
+   Constructs the outer rectangle and its exact reciprocal subdivision diagonal
+   using ``auto_intersect=False`` and zero floating-point coordinates.
+
+   :param kind: Root index ``n`` (e.g. ``2``, ``3``, ``5``) or ``"phi"``.
+
+   :returns: Verified :class:`geometor.model.Model` instance with exact coordinates.
+
+
+.. py:function:: canonical_equilibrium_composition() -> EquilibriumComposition
+
+   Build the canonical golden/root-2 Gestalt equilibrium composition for Catalog I.
+
+   Inside a :math:`10 \times 6` modular field centered at :math:`(5, 3)`,
+   places three asymmetric visual masses proportioned in :math:`\mathbb{Q}`,
+   :math:`\mathbb{Q}(\sqrt{2})`, and :math:`\mathbb{Q}(\phi)`, then solves
+   symbolically for a dense dark-value compensating accent restoring exact
+   visual equilibrium at :math:`(5, 3)`.
+
+   :returns: Verified :class:`EquilibriumComposition` instance.
+
+
+.. py:function:: hambidge_root_rectangle(kind: int | str) -> RootRectangle
+
+   Construct an exact Jay Hambidge root-``n`` or golden rectangle.
+
+   :param kind: Integer ``n`` in ``{1, 2, 3, 4, 5}`` for a :math:`\sqrt{n}`
+                rectangle, or ``"phi"`` / ``"golden"`` for a :math:`\phi` rectangle.
+
+   :returns: :class:`RootRectangle` with exact vertices, reciprocal strip, and
+             diagonal quadrance.
+
+   :raises ValueError: If ``kind`` is not a supported positive integer or ``"phi"``/``"golden"``.
+
+
+.. py:function:: lendvai_golden_axis(span: int | sympy.Expr = sp.Integer(1), n_fibonacci: int = 10) -> LendvaiGoldenAxis
+
+   Compute exact golden-axis division and Fibonacci invariants (Lendvai, 1966).
+
+   :param span: Exact positive span :math:`L` to partition in extreme and mean ratio.
+   :param n_fibonacci: Number of Fibonacci terms :math:`F_1, \dots, F_n` (at least ``3``).
+
+   :returns: :class:`LendvaiGoldenAxis` with exact :math:`\mathbb{Q}(\phi)` segments
+             and verified Cassini and geometric-mean identities.
+
+   :raises ValueError: If ``n_fibonacci < 3``.
+
+
+.. py:function:: lohse_modular_progression(kind: str, count: int, base: int | sympy.Expr = sp.Integer(1), step: int | sympy.Expr = sp.Integer(1)) -> LohseProgression
+
+   Construct an exact Richard Paul Lohse modular progression and cyclic grid.
+
+   :param kind: One of ``"arithmetic"`` (:math:`a_k = b + k s`),
+                ``"geometric"`` (:math:`a_k = b s^k`), or
+                ``"harmonic"`` (:math:`a_k = b / (1 + k s)`).
+   :param count: Number of progression steps (must be at least ``2``).
+   :param base: Exact initial term :math:`b > 0`.
+   :param step: Exact step parameter :math:`s` (ratio for geometric, increment for
+                arithmetic/harmonic).
+
+   :returns: :class:`LohseProgression` verifying exact row/column weight conservation.
+
+   :raises ValueError: If ``count < 2`` or ``kind`` is unsupported.
+
+
+.. py:function:: quadrance(p: tuple[int | sympy.Expr, int | sympy.Expr], q: tuple[int | sympy.Expr, int | sympy.Expr]) -> sympy.Expr
+
+   Compute exact Rational Trigonometry quadrance :math:`Q(p, q)`.
+
+   :param p: First exact planar point ``(x1, y1)``.
+   :param q: Second exact planar point ``(x2, y2)``.
+
+   :returns: Simplified exact squared Euclidean distance ``(x2 - x1)**2 + (y2 - y1)**2``.
+
+
+.. py:function:: quadrance_tension(masses: collections.abc.Sequence[VisualMass], point: tuple[int | sympy.Expr, int | sympy.Expr]) -> sympy.Expr
+
+   Evaluate exact quadrance-tension functional :math:`T(\mathbf{p})`.
+
+   .. math::
+
+      T(\mathbf{p}) = \sum_i w_i A_i \, Q(\mathbf{p}, \mathbf{c}_i)
+
+   :param masses: Sequence of :class:`VisualMass` elements.
+   :param point: Exact reference point ``(px, py)``.
+
+   :returns: Exact simplified symbolic tension value.
+
+
+.. py:function:: solve_counterbalance(masses: collections.abc.Sequence[VisualMass], target_center: tuple[int | sympy.Expr, int | sympy.Expr], *, width: int | sympy.Expr, height: int | sympy.Expr, weight: int | sympy.Expr, label: str = 'Counterbalance') -> CounterbalanceSolution
+
+   Symbolically solve for the compensating rectangular mass restoring equilibrium.
+
+   Given an asymmetric composition ``masses``, a target equilibrium center
+   :math:`\mathbf{x}^*`, and a compensating rectangle of exact dimensions
+   ``(width, height)`` and tonal weight ``weight``, solves
+
+   .. math::
+
+      \mathbf{c}_c = \mathbf{x}^* + \frac{\sum_i w_i A_i (\mathbf{x}^* - \mathbf{c}_i)}{w_c A_c}
+
+   so that the augmented composition has exact visual centroid :math:`\mathbf{x}^*`.
+
+   :param masses: Initial asymmetric :class:`VisualMass` elements.
+   :param target_center: Exact target center ``(x_star, y_star)``.
+   :param width: Exact positive width of compensating rectangle.
+   :param height: Exact positive height of compensating rectangle.
+   :param weight: Exact positive tonal weight of compensating rectangle.
+   :param label: Label assigned to the compensating mass.
+
+   :returns: :class:`CounterbalanceSolution` with exact verification flag.
+
+
+.. py:function:: solve_counterbalance_weight(masses: collections.abc.Sequence[VisualMass], target_center: tuple[int | sympy.Expr, int | sympy.Expr], candidate_centroid: tuple[int | sympy.Expr, int | sympy.Expr], candidate_area: int | sympy.Expr) -> sympy.Expr
+
+   Solve for the exact tonal weight required at a fixed collinear counterbalance locus.
+
+   :param masses: Initial asymmetric :class:`VisualMass` elements.
+   :param target_center: Target equilibrium point :math:`\mathbf{x}^*`.
+   :param candidate_centroid: Fixed centroid :math:`\mathbf{c}_c` on the ray opposite
+                              the initial centroid through :math:`\mathbf{x}^*`.
+   :param candidate_area: Exact positive area :math:`A_c` of the compensating shape.
+
+   :returns: Exact positive tonal weight :math:`w_c` achieving :math:`\bar{\mathbf{x}} = \mathbf{x}^*`.
+
+   :raises ValueError: If ``candidate_centroid`` is not collinear with and opposite
+       to the initial visual centroid across ``target_center``.
+
+
+.. py:function:: verify_huygens_steiner_tension(masses: collections.abc.Sequence[VisualMass], point: tuple[int | sympy.Expr, int | sympy.Expr]) -> tuple[sympy.Expr, sympy.Expr, bool]
+
+   Verify the exact parallel-axis visual-tension identity at ``point``.
+
+   Proves symbolically that
+
+   .. math::
+
+      T(\mathbf{p}) = T(\bar{\mathbf{x}}) + M \, Q(\mathbf{p}, \bar{\mathbf{x}}),
+      \qquad M = \sum_i w_i A_i,
+
+   certifying that :math:`\bar{\mathbf{x}}` uniquely minimizes quadrance tension.
+
+   :param masses: Non-empty sequence of :class:`VisualMass` elements.
+   :param point: Arbitrary exact test point ``(px, py)``.
+
+   :returns: Tuple ``(T(p), T(x_bar) + M * Q(p, x_bar), proved)``.
+
+
+.. py:function:: visual_centroid(masses: collections.abc.Sequence[VisualMass]) -> tuple[sympy.Expr, sympy.Expr]
+
+   Compute exact area-weighted Gestalt visual centroid.
+
+   .. math::
+
+      \bar{\mathbf{x}} = \frac{\sum_i w_i A_i \mathbf{c}_i}{\sum_i w_i A_i}
+
+   :param masses: Non-empty sequence of :class:`VisualMass` elements.
+
+   :returns: Exact symbolic centroid ``(x_bar, y_bar)``.
+
+   :raises ValueError: If ``masses`` is empty.
+
+
+.. py:function:: generate_all_figures(repo_root: pathlib.Path | None = None) -> list[pathlib.Path]
+
+   Write all four catalog SVG figures and the Pantheon medallion to ``docsrc/``.
+
+   :param repo_root: Optional repository root path (defaults to the ``kepes`` repo).
+
+   :returns: List of written absolute SVG file paths.
+
+
+.. py:function:: render_chladni_nodal_svg() -> str
+
+   Render exact ``(3, 5)`` anti-symmetric and symmetric Chladni nodal plates.
+
+   Verifies :func:`~geometor.kepes.interference.chladni_mode` for ``(3, 5)``
+   with both signs, plotting zero-level standing-wave nodal contours, exact
+   nodal diagonals, and all 33 exact rational universal nodal crossings, while
+   linking directly to Hans Kayser's Lambdoma ratio :math:`L(5, 3) = 5/3`.
+
+   :returns: Valid 5-layer ``.euclid-graphic`` SVG XML string.
+
+
+.. py:function:: render_dynamic_equilibrium_svg() -> str
+
+   Render Gestalt dynamic equilibrium over :math:`\mathbb{Q}(\phi, \sqrt{2})`.
+
+   Uses :func:`~geometor.kepes.equilibrium.canonical_equilibrium_composition` to
+   plot three asymmetric modular visual masses (golden, root-2, and square),
+   their unbalanced visual centroid :math:`\bar{\mathbf{x}}_0`, the exact
+   solved compensating counterbalance accent restoring :math:`\bar{\mathbf{x}} = (5, 3)`,
+   quadrance-tension vectors, and an optical-moment comparison panel.
+
+   :returns: Valid 5-layer ``.euclid-graphic`` SVG XML string.
+
+
+.. py:function:: render_medallion_svg() -> str
+
+   Render the ``emblem_only`` Pantheon medallion for ``geometor/kepes``.
+
+   Depicts an exact Pythagorean :math:`(4, 3, 5)` rational-angle rotated moiré
+   modular square grid inside a dark circular badge (``#0e1410``) with emerald
+   (``#2e6f40``) and gold (``#d4af37``) strokes and zero text or JavaScript.
+
+   :returns: Valid 200x200 5-layer ``.euclid-graphic`` Pantheon medallion SVG XML string.
+
+
+.. py:function:: render_rational_moire_svg() -> str
+
+   Render Pythagorean ``(4,3,5)`` and ``(15,8,17)`` rational-angle moiré grids.
+
+   Uses :func:`~geometor.kepes.interference.rational_moire_analysis` to draw
+   two exact rational-angle superpositions of :math:`\mathbb{Z}^2` and
+   :math:`R(\mathbb{Z}^2)`, highlighting the exact coincidence site lattice
+   (CSL) fundamental square, coincidence nodes, and rational moiré beat
+   quadrance :math:`Q_{\text{beat}} = \frac{c}{2(c - a)}`.
+
+   :returns: Valid 5-layer ``.euclid-graphic`` SVG XML string.
+
+
+.. py:function:: render_ulam_growth_svg() -> str
+
+   Render Stanislaw Ulam's 1966 square-lattice growth crystal through ``t = 8``.
+
+   Left panel renders all 89 occupied cells on :math:`\mathbb{Z}^2` color-coded
+   by exact checkerboard generation parity with :math:`D_{4h}` reflection axes.
+   Right panel plots the exact frontier spectrum
+   :math:`|F_t| = 4 \cdot 3^{\operatorname{popcount}(t) - 1}`.
+
+   :returns: Valid 5-layer ``.euclid-graphic`` SVG XML string.
+
+
+.. py:class:: GrowthGeneration
+
+   Exact state and verified invariants of a single Ulam growth generation.
+
+
+   .. py:attribute:: step
+      :type:  int
+
+
+   .. py:attribute:: frontier
+      :type:  frozenset[tuple[int, int]]
+
+
+   .. py:attribute:: occupied
+      :type:  frozenset[tuple[int, int]]
+
+
+   .. py:attribute:: frontier_count
+      :type:  int
+
+
+   .. py:attribute:: cumulative_count
+      :type:  int
+
+
+   .. py:attribute:: parity_invariant_ok
+      :type:  bool
+
+
+   .. py:attribute:: symmetry_preserved
+      :type:  bool
+
+
+.. py:class:: UlamGrowthHistory
+
+   Complete deterministic Ulam cellular growth trajectory through step ``T``.
+
+
+   .. py:attribute:: lattice
+      :type:  str
+
+
+   .. py:attribute:: symmetry_group
+      :type:  str
+
+
+   .. py:attribute:: generations
+      :type:  tuple[GrowthGeneration, ...]
+
+
+   .. py:attribute:: all_invariants_verified
+      :type:  bool
+
+
+.. py:function:: axial_to_cartesian_exact(q: int, r: int) -> tuple[sympy.Expr, sympy.Expr]
+
+   Map exact axial hexagonal coordinates ``(q, r)`` into :math:`\mathbb{Q}(\sqrt{3})^2`.
+
+   :param q: First axial integer coordinate along :math:`\mathbf{e}_1 = (1, 0)`.
+   :param r: Second axial integer coordinate along :math:`\mathbf{e}_2 = (1/2, \sqrt{3}/2)`.
+
+   :returns: Exact symbolic Cartesian coordinates ``(q + r/2, r*sqrt(3)/2)``.
+
+
+.. py:function:: d4_symmetry_orbit(cell: tuple[int, int]) -> frozenset[tuple[int, int]]
+
+   Return the exact :math:`D_4` (order 8) symmetry orbit of ``(x, y)`` on :math:`\mathbb{Z}^2`.
+
+   :param cell: Integer lattice coordinate ``(x, y)``.
+
+   :returns: Frozenset of all images under the 8 plane isometries of the square.
+
+
+.. py:function:: d6_axial_symmetry_orbit(cell: tuple[int, int]) -> frozenset[tuple[int, int]]
+
+   Return exact :math:`D_6` (order 12) orbit of ``(q, r)`` on :math:`\mathbb{Z}[\omega]`.
+
+   Uses the exact integer lattice representations of :math:`R_6(q, r) = (-r, q + r)`
+   and :math:`M_x(q, r) = (q + r, -r)` in primitive hexagonal basis
+   :math:`\mathbf{e}_1 = (1, 0),\; \mathbf{e}_2 = (1/2, \sqrt{3}/2)`.
+
+   :param cell: Integer axial coordinate ``(q, r)``.
+
+   :returns: Frozenset of all images under the 12 plane isometries of the regular hexagon.
+
+
+.. py:function:: simulate_ulam_hexagonal(steps: int = 8) -> UlamGrowthHistory
+
+   Simulate Ulam's 1966 6-neighbor single-parent cellular growth on :math:`\mathbb{Z}[\omega]`.
+
+   Starts from :math:`S_0 = \{(0, 0)\}` in axial hexagonal coordinates and at
+   each step activates every vacant site having **exactly one** occupied neighbor
+   among its 6 nearest neighbors.
+
+   :param steps: Final generation index :math:`T \ge 0`.
+
+   :returns: :class:`UlamGrowthHistory` verifying exact :math:`D_{6h}` (order 12)
+             symmetry preservation and exact 6-fold frontier divisibility
+             (:math:`6 \mid |F_t|` for :math:`t \ge 1`).
+
+   :raises ValueError: If ``steps < 0``.
+
+
+.. py:function:: simulate_ulam_square(steps: int = 8) -> UlamGrowthHistory
+
+   Simulate Ulam's 1966 4-neighbor single-parent cellular growth on :math:`\mathbb{Z}^2`.
+
+   Starts from the single seed cell :math:`S_0 = \{(0, 0)\}` and at each step
+   :math:`t \to t + 1` activates every vacant lattice site having **exactly one**
+   occupied von Neumann neighbor in :math:`S_t`.
+
+   :param steps: Final generation index :math:`T \ge 0`.
+
+   :returns: :class:`UlamGrowthHistory` with verified :math:`D_{4h}` symmetry,
+             checkerboard parity :math:`(x + y) \equiv t \pmod 2`, and exact
+             popcount count :math:`|F_t| = 4 \cdot 3^{\operatorname{popcount}(t)-1}`.
+
+   :raises ValueError: If ``steps < 0``.
+
+
+.. py:function:: ulam_square_expected_frontier(generation: int) -> int
+
+   Return the exact theoretical Ulam–Warburton frontier count at step ``generation``.
+
+   For :math:`t = 0`, returns ``1``; for :math:`t \ge 1`, returns
+   :math:`4 \cdot 3^{\operatorname{popcount}(t) - 1}`.
+
+   :param generation: Non-negative generation step ``t``.
+
+   :returns: Exact integer number of newly activated cells at step ``t``.
+
+   :raises ValueError: If ``generation < 0``.
+
+
+.. py:data:: CANONICAL_PYTHAGOREAN_TRIPLES
+   :type:  tuple[tuple[int, int, int], ...]
+   :value: ((3, 4, 5), (4, 3, 5), (5, 12, 13), (12, 5, 13), (8, 15, 17), (15, 8, 17), (7, 24, 25), (24, 7, 25))
+
+
+.. py:class:: ChladniDegeneracy
+
+   Accidental eigenvalue degeneracy where distinct pairs share :math:`m^2 + n^2`.
+
+
+   .. py:attribute:: spectral_index
+      :type:  int
+
+
+   .. py:attribute:: mode_pairs
+      :type:  tuple[tuple[int, int], ...]
+
+
+.. py:class:: ChladniModeSpec
+
+   Exact symbolic Chladni standing-wave eigenmode on the unit square :math:`[0, 1]^2`.
+
+
+   .. py:attribute:: m
+      :type:  int
+
+
+   .. py:attribute:: n
+      :type:  int
+
+
+   .. py:attribute:: sign
+      :type:  int
+
+
+   .. py:attribute:: expression
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: eigenvalue
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: spectral_index
+      :type:  int
+
+
+   .. py:attribute:: lambdoma_ratio
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: laplacian_verified
+      :type:  bool
+
+
+   .. py:attribute:: neumann_verified
+      :type:  bool
+
+
+   .. py:attribute:: diagonal_nodal
+      :type:  bool
+
+
+   .. py:attribute:: antidiagonal_nodal
+      :type:  bool
+
+
+   .. py:attribute:: universal_nodal_points
+      :type:  tuple[tuple[sympy.Rational, sympy.Rational], ...]
+
+
+   .. py:attribute:: proved
+      :type:  bool
+
+
+.. py:class:: RationalMoireSpec
+
+   Exact Pythagorean rational-angle moiré and coincidence superlattice record.
+
+
+   .. py:attribute:: triple
+      :type:  tuple[int, int, int]
+
+
+   .. py:attribute:: rotation_matrix
+      :type:  sympy.Matrix
+
+
+   .. py:attribute:: spread
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: beat_wavevector
+      :type:  tuple[sympy.Rational, sympy.Rational]
+
+
+   .. py:attribute:: beat_quadrance
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: beat_basis
+      :type:  tuple[tuple[sympy.Rational, sympy.Rational], tuple[sympy.Rational, sympy.Rational]]
+
+
+   .. py:attribute:: csl_index
+      :type:  int
+
+
+   .. py:attribute:: csl_basis
+      :type:  tuple[tuple[int, int], tuple[int, int]]
+
+
+   .. py:attribute:: proved
+      :type:  bool
+
+
+.. py:function:: chladni_mode(m: int, n: int, *, sign: int = -1) -> ChladniModeSpec
+
+   Construct and prove exact Chladni eigenmode :math:`u_{m,n}^{\pm}(x, y)`.
+
+   .. math::
+
+      u_{m,n}^{\pm}(x, y) = \cos(m\pi x)\cos(n\pi y) \pm \cos(n\pi x)\cos(m\pi y)
+
+   :param m: First positive integer mode number.
+   :param n: Second positive integer mode number.
+   :param sign: ``+1`` for symmetric mode or ``-1`` for anti-symmetric mode.
+
+   :returns: Verified :class:`ChladniModeSpec`.
+
+   :raises ValueError: If ``m < 1``, ``n < 1``, ``sign not in (-1, 1)``, or ``m == n``
+       with ``sign == -1`` (identically zero mode).
+
+
+.. py:function:: find_chladni_degeneracies(max_index: int = 10) -> tuple[ChladniDegeneracy, ...]
+
+   Find accidental Chladni degeneracies with :math:`1 \le m \le n \le \text{max\_index}`.
+
+   :param max_index: Maximum integer mode index to scan.
+
+   :returns: Sorted tuple of :class:`ChladniDegeneracy` records (e.g., :math:`50 = 1^2+7^2 = 5^2+5^2`,
+             :math:`65 = 1^2+8^2 = 4^2+7^2`).
+
+
+.. py:function:: pythagorean_rotation_matrix(a: int, b: int, c: int) -> sympy.Matrix
+
+   Construct exact :math:`SO(2, \mathbb{Q})` rotation from triple ``(a, b, c)``.
+
+   .. math::
+
+      R = \frac{1}{c} \begin{pmatrix} a & -b \\ b & a \end{pmatrix}
+
+   :param a: Adjacent integer leg (:math:`\cos\theta = a / c`).
+   :param b: Opposite integer leg (:math:`\sin\theta = b / c`).
+   :param c: Integer hypotenuse (:math:`a^2 + b^2 = c^2`).
+
+   :returns: Exact :math:`2 \times 2` rational SymPy rotation matrix.
+
+
+.. py:function:: rational_moire_analysis(a: int, b: int, c: int) -> RationalMoireSpec
+
+   Prove exact moiré beat quadrance and CSL superlattice for triple ``(a, b, c)``.
+
+   :param a: Integer cosine numerator (:math:`\cos\theta = a / c`).
+   :param b: Integer sine numerator (:math:`\sin\theta = b / c`).
+   :param c: Primitive integer hypotenuse (:math:`a^2 + b^2 = c^2`).
+
+   :returns: Verified :class:`RationalMoireSpec` over :math:`\mathbb{Q}`.
+
+
+.. py:class:: FriezeGroupSpec
+
+   Exact specification of one of the 7 Euclidean frieze symmetry groups.
+
+
+   .. py:attribute:: code
+      :type:  str
+
+
+   .. py:attribute:: iuc
+      :type:  str
+
+
+   .. py:attribute:: conway_name
+      :type:  str
+
+
+   .. py:attribute:: point_group
+      :type:  str
+
+
+   .. py:attribute:: point_group_order
+      :type:  int
+
+
+   .. py:attribute:: translation_vector
+      :type:  tuple[sympy.Expr, sympy.Expr]
+
+
+   .. py:attribute:: generators
+      :type:  tuple[sympy.Matrix, ...]
+
+
+.. py:class:: GroupVerification
+
+   Exact symbolic closure and lattice-invariance proof for a symmetry group.
+
+
+   .. py:attribute:: symbol
+      :type:  str
+
+
+   .. py:attribute:: quotient_order
+      :type:  int
+
+
+   .. py:attribute:: expected_order
+      :type:  int
+
+
+   .. py:attribute:: isometries_valid
+      :type:  bool
+
+
+   .. py:attribute:: lattice_preserved
+      :type:  bool
+
+
+   .. py:attribute:: closed
+      :type:  bool
+
+
+   .. py:attribute:: proved
+      :type:  bool
+
+
+.. py:class:: LoebValencyReport
+
+   Exact Arthur L. Loeb topological valency and coordination invariants.
+
+
+   .. py:attribute:: vertices
+      :type:  int
+
+
+   .. py:attribute:: edges
+      :type:  int
+
+
+   .. py:attribute:: faces
+      :type:  int
+
+
+   .. py:attribute:: euler_characteristic
+      :type:  int
+
+
+   .. py:attribute:: mean_valency
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: mean_face_degree
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: reciprocal_sum
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: expected_reciprocal_sum
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: four_valency_defect
+      :type:  int
+
+
+   .. py:attribute:: six_vertex_defect
+      :type:  int
+
+
+   .. py:attribute:: six_face_defect
+      :type:  int
+
+
+   .. py:attribute:: proved
+      :type:  bool
+
+
+.. py:class:: RegularTilingSpec
+
+   Exact Schläfli classification record ``{k, v}`` for a regular tiling or solid.
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: face_degree
+      :type:  int
+
+
+   .. py:attribute:: vertex_valency
+      :type:  int
+
+
+   .. py:attribute:: reciprocal_sum
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: vertices
+      :type:  int | None
+      :value: None
+
+
+
+   .. py:attribute:: edges
+      :type:  int | None
+      :value: None
+
+
+
+   .. py:attribute:: faces
+      :type:  int | None
+      :value: None
+
+
+
+.. py:class:: WallpaperGroupSpec
+
+   Exact specification of one of the 17 Euclidean wallpaper symmetry groups.
+
+
+   .. py:attribute:: iuc
+      :type:  str
+
+
+   .. py:attribute:: lattice_type
+      :type:  str
+
+
+   .. py:attribute:: point_group
+      :type:  str
+
+
+   .. py:attribute:: point_group_order
+      :type:  int
+
+
+   .. py:attribute:: field_label
+      :type:  str
+
+
+   .. py:attribute:: basis
+      :type:  tuple[tuple[sympy.Expr, sympy.Expr], tuple[sympy.Expr, sympy.Expr]]
+
+
+   .. py:attribute:: generators
+      :type:  tuple[sympy.Matrix, ...]
+
+
+.. py:function:: affine_matrix(linear: sympy.Matrix, translation: tuple[int | sympy.Expr, int | sympy.Expr] = (sp.Integer(0), sp.Integer(0))) -> sympy.Matrix
+
+   Build an exact :math:`3 \times 3` homogeneous 2D affine matrix.
+
+   :param linear: Exact :math:`2 \times 2` SymPy matrix.
+   :param translation: Exact translation vector ``(tx, ty)``.
+
+   :returns: Exact :math:`3 \times 3` SymPy matrix ``[[L, t], [0, 1]]``.
+
+   :raises ValueError: If ``linear`` is not :math:`2 \times 2`.
+
+
+.. py:function:: affine_reflection(axis: str, translation: tuple[int | sympy.Expr, int | sympy.Expr] = (sp.Integer(0), sp.Integer(0))) -> sympy.Matrix
+
+   Return exact :math:`3 \times 3` reflection (or glide reflection) matrix.
+
+   :param axis: Reflection mirror axis: ``"x"`` (:math:`y \mapsto -y`),
+                ``"y"`` (:math:`x \mapsto -x`), ``"diag"`` (:math:`y = x`), or
+                ``"antidiag"`` (:math:`y = -x`).
+   :param translation: Optional exact translation vector (non-zero along axis gives a glide).
+
+   :returns: Exact :math:`3 \times 3` reflection or glide-reflection matrix.
+
+   :raises ValueError: If ``axis`` is unrecognized.
+
+
+.. py:function:: affine_rotation(order: int, translation: tuple[int | sympy.Expr, int | sympy.Expr] = (sp.Integer(0), sp.Integer(0))) -> sympy.Matrix
+
+   Return exact :math:`3 \times 3` crystallographic rotation of order ``n``.
+
+   :param order: Crystallographic rotation order in ``{1, 2, 3, 4, 6}``.
+   :param translation: Optional exact translation component.
+
+   :returns: Exact :math:`3 \times 3` affine rotation matrix over :math:`\mathbb{Q}`
+             or :math:`\mathbb{Q}(\sqrt{3})`.
+
+   :raises ValueError: If ``order`` violates the crystallographic restriction theorem.
+
+
+.. py:function:: affine_translation(tx: int | sympy.Expr, ty: int | sympy.Expr) -> sympy.Matrix
+
+   Return the exact :math:`3 \times 3` translation matrix by ``(tx, ty)``.
+
+
+.. py:function:: frieze_groups() -> tuple[FriezeGroupSpec, ...]
+
+   Return exact :math:`3 \times 3` matrix specifications for all 7 frieze groups.
+
+
+.. py:function:: loeb_valency_invariants(vertex_counts: dict[int, int], face_counts: dict[int, int], *, expected_chi: int = 2) -> LoebValencyReport
+
+   Verify Arthur Loeb's exact Euler–Loeb valency identities for a cellular complex.
+
+   Checks incidence consistency :math:`\sum_r r V_r = \sum_k k F_k = 2E`,
+   the exact reciprocal identity :math:`\frac{1}{\bar{k}} + \frac{1}{\bar{v}} =
+   \frac{1}{2} + \frac{\chi}{2E}`, and the 4- and 6-valency defect laws.
+
+   :param vertex_counts: Mapping ``{valency r: count V_r}``.
+   :param face_counts: Mapping ``{face sides k: count F_k}``.
+   :param expected_chi: Expected Euler characteristic (``2`` for sphere :math:`S^2`,
+                        ``0`` for torus / periodic planar tiling :math:`T^2`).
+
+   :returns: Verified :class:`LoebValencyReport`.
+
+   :raises ValueError: If vertex/face edge-incidence sums disagree or are odd/zero.
+
+
+.. py:function:: prove_platonic_solids() -> tuple[RegularTilingSpec, ...]
+
+   Prove via Loeb's spherical equation that exactly 5 Platonic solids exist.
+
+   Solves :math:`\frac{1}{k} + \frac{1}{v} > \frac{1}{2}` equivalently as
+   :math:`(k - 2)(v - 2) \in \{1, 2, 3\}` over integers :math:`k, v \ge 3`,
+   recovering exact :math:`(V, E, F)` from :math:`1/k + 1/v = 1/2 + 1/E`.
+
+   :returns: Exact 5-tuple of :class:`RegularTilingSpec` for the five Platonic solids.
+
+
+.. py:function:: prove_regular_tilings() -> tuple[RegularTilingSpec, ...]
+
+   Prove via Loeb's equation that only ``(3,6), (4,4), (6,3)`` tile the plane.
+
+   Solves :math:`\frac{1}{k} + \frac{1}{v} = \frac{1}{2}` equivalently as
+   :math:`(k - 2)(v - 2) = 4` over all integers :math:`k, v \ge 3`.
+
+   :returns: Exact 3-tuple of :class:`RegularTilingSpec` for triangular, square, and
+             hexagonal Euclidean tilings.
+
+
+.. py:function:: verify_all_frieze_groups() -> tuple[GroupVerification, ...]
+
+   Verify all 7 Euclidean frieze groups symbolically.
+
+
+.. py:function:: verify_all_wallpaper_groups() -> tuple[GroupVerification, ...]
+
+   Verify all 17 Euclidean wallpaper groups symbolically.
+
+
+.. py:function:: verify_frieze_group(spec: FriezeGroupSpec) -> GroupVerification
+
+   Prove exact closure, lattice invariance, and point-group order for a frieze group.
+
+   :param spec: Frieze group specification from :func:`frieze_groups`.
+
+   :returns: :class:`GroupVerification` proving exact algebraic closure modulo :math:`\mathbb{Z}`.
+
+
+.. py:function:: verify_wallpaper_group(spec: WallpaperGroupSpec) -> GroupVerification
+
+   Prove exact closure, lattice invariance, and quotient order for a wallpaper group.
+
+   :param spec: Wallpaper group specification from :func:`wallpaper_groups`.
+
+   :returns: :class:`GroupVerification` proving exact closure of :math:`G / L` over
+             :math:`\mathbb{Q}` or :math:`\mathbb{Q}(\sqrt{3})`.
+
+
+.. py:function:: wallpaper_groups() -> tuple[WallpaperGroupSpec, ...]
+
+   Return exact :math:`3 \times 3` matrix specifications for all 17 wallpaper groups.
+
+
+.. py:data:: __version__
+   :value: '0.1.0'
+
+

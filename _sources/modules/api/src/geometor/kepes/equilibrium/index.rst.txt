@@ -1,0 +1,470 @@
+src.geometor.kepes.equilibrium
+==============================
+
+.. py:module:: src.geometor.kepes.equilibrium
+
+.. autoapi-nested-parse::
+
+   Exact symbolic modular proportion lattices and Gestalt dynamic equilibrium.
+
+   Implements 100% exact SymPy models (zero ``float`` or ``sympy.Float`` atoms)
+   formalizing mathematical themes in György Kepes's *Language of Vision* (1944)
+   and *Module, Proportion, Symmetry, Rhythm* (1966):
+
+   - **Modular Proportion Lattices** over :math:`\mathbb{Q}`,
+     :math:`\mathbb{Q}(\sqrt{2})`, :math:`\mathbb{Q}(\sqrt{3})`, and
+     :math:`\mathbb{Q}(\phi)`: Richard Paul Lohse's cyclic modular progressions,
+     Ernő Lendvai's Fibonacci–golden axes (:math:`L/\phi + L/\phi^2 = L`), and
+     Jay Hambidge's root rectangles (:math:`\sqrt{1}` through :math:`\sqrt{5}`
+     and :math:`\phi`) with exact diagonal quadrance :math:`Q = 1 + n`.
+   - **Gestalt Dynamic Visual Equilibrium**: exact polygonal visual masses with
+     shoelace area :math:`A_i`, centroid :math:`\mathbf{c}_i`, and tonal weight
+     :math:`w_i \in \mathbb{Q}^+`; area-weighted visual centroid
+     :math:`\bar{\mathbf{x}}`; quadrance-tension functional :math:`T(\mathbf{p})`
+     and Huygens–Steiner parallel-axis minimization proof; and exact symbolic
+     counterbalance solving.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.kepes.equilibrium.PHI
+   src.geometor.kepes.equilibrium.SQRT2
+   src.geometor.kepes.equilibrium.SQRT3
+   src.geometor.kepes.equilibrium.SQRT5
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.geometor.kepes.equilibrium.LohseProgression
+   src.geometor.kepes.equilibrium.LendvaiGoldenAxis
+   src.geometor.kepes.equilibrium.RootRectangle
+   src.geometor.kepes.equilibrium.VisualMass
+   src.geometor.kepes.equilibrium.CounterbalanceSolution
+   src.geometor.kepes.equilibrium.EquilibriumComposition
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.kepes.equilibrium.quadrance
+   src.geometor.kepes.equilibrium.lohse_modular_progression
+   src.geometor.kepes.equilibrium.lendvai_golden_axis
+   src.geometor.kepes.equilibrium.hambidge_root_rectangle
+   src.geometor.kepes.equilibrium.build_root_rectangle_model
+   src.geometor.kepes.equilibrium.visual_centroid
+   src.geometor.kepes.equilibrium.quadrance_tension
+   src.geometor.kepes.equilibrium.verify_huygens_steiner_tension
+   src.geometor.kepes.equilibrium.solve_counterbalance
+   src.geometor.kepes.equilibrium.solve_counterbalance_weight
+   src.geometor.kepes.equilibrium.canonical_equilibrium_composition
+
+
+Module Contents
+---------------
+
+.. py:data:: PHI
+   :type:  sympy.Expr
+
+.. py:data:: SQRT2
+   :type:  sympy.Expr
+
+.. py:data:: SQRT3
+   :type:  sympy.Expr
+
+.. py:data:: SQRT5
+   :type:  sympy.Expr
+
+.. py:function:: quadrance(p: tuple[int | sympy.Expr, int | sympy.Expr], q: tuple[int | sympy.Expr, int | sympy.Expr]) -> sympy.Expr
+
+   Compute exact Rational Trigonometry quadrance :math:`Q(p, q)`.
+
+   :param p: First exact planar point ``(x1, y1)``.
+   :param q: Second exact planar point ``(x2, y2)``.
+
+   :returns: Simplified exact squared Euclidean distance ``(x2 - x1)**2 + (y2 - y1)**2``.
+
+
+.. py:class:: LohseProgression
+
+   Exact modular progression and cyclic equilibrium matrix (R. P. Lohse, 1966).
+
+
+   .. py:attribute:: kind
+      :type:  str
+
+
+   .. py:attribute:: terms
+      :type:  tuple[sympy.Expr, ...]
+
+
+   .. py:attribute:: grid
+      :type:  tuple[tuple[sympy.Expr, ...], ...]
+
+
+   .. py:attribute:: row_sums
+      :type:  tuple[sympy.Expr, ...]
+
+
+   .. py:attribute:: col_sums
+      :type:  tuple[sympy.Expr, ...]
+
+
+   .. py:attribute:: balanced
+      :type:  bool
+
+
+.. py:function:: lohse_modular_progression(kind: str, count: int, base: int | sympy.Expr = sp.Integer(1), step: int | sympy.Expr = sp.Integer(1)) -> LohseProgression
+
+   Construct an exact Richard Paul Lohse modular progression and cyclic grid.
+
+   :param kind: One of ``"arithmetic"`` (:math:`a_k = b + k s`),
+                ``"geometric"`` (:math:`a_k = b s^k`), or
+                ``"harmonic"`` (:math:`a_k = b / (1 + k s)`).
+   :param count: Number of progression steps (must be at least ``2``).
+   :param base: Exact initial term :math:`b > 0`.
+   :param step: Exact step parameter :math:`s` (ratio for geometric, increment for
+                arithmetic/harmonic).
+
+   :returns: :class:`LohseProgression` verifying exact row/column weight conservation.
+
+   :raises ValueError: If ``count < 2`` or ``kind`` is unsupported.
+
+
+.. py:class:: LendvaiGoldenAxis
+
+   Exact Fibonacci–golden proportional partition (Ernő Lendvai, 1966).
+
+
+   .. py:attribute:: span
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: major
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: minor
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: fibonacci_terms
+      :type:  tuple[sympy.Integer, ...]
+
+
+   .. py:attribute:: cassini_verified
+      :type:  bool
+
+
+   .. py:attribute:: geometric_mean_verified
+      :type:  bool
+
+
+.. py:function:: lendvai_golden_axis(span: int | sympy.Expr = sp.Integer(1), n_fibonacci: int = 10) -> LendvaiGoldenAxis
+
+   Compute exact golden-axis division and Fibonacci invariants (Lendvai, 1966).
+
+   :param span: Exact positive span :math:`L` to partition in extreme and mean ratio.
+   :param n_fibonacci: Number of Fibonacci terms :math:`F_1, \dots, F_n` (at least ``3``).
+
+   :returns: :class:`LendvaiGoldenAxis` with exact :math:`\mathbb{Q}(\phi)` segments
+             and verified Cassini and geometric-mean identities.
+
+   :raises ValueError: If ``n_fibonacci < 3``.
+
+
+.. py:class:: RootRectangle
+
+   Exact Jay Hambidge dynamic-symmetry root or golden rectangle.
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: width
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: height
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: aspect_ratio
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: reciprocal_width
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: diagonal_quadrance
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: vertices
+      :type:  tuple[tuple[sympy.Expr, sympy.Expr], ...]
+
+
+   .. py:attribute:: field_label
+      :type:  str
+
+
+   .. py:attribute:: reciprocal_verified
+      :type:  bool
+
+
+.. py:function:: hambidge_root_rectangle(kind: int | str) -> RootRectangle
+
+   Construct an exact Jay Hambidge root-``n`` or golden rectangle.
+
+   :param kind: Integer ``n`` in ``{1, 2, 3, 4, 5}`` for a :math:`\sqrt{n}`
+                rectangle, or ``"phi"`` / ``"golden"`` for a :math:`\phi` rectangle.
+
+   :returns: :class:`RootRectangle` with exact vertices, reciprocal strip, and
+             diagonal quadrance.
+
+   :raises ValueError: If ``kind`` is not a supported positive integer or ``"phi"``/``"golden"``.
+
+
+.. py:function:: build_root_rectangle_model(kind: int | str = 'phi') -> geometor.model.Model
+
+   Build an exact ``geometor.model.Model`` of a root or golden rectangle.
+
+   Constructs the outer rectangle and its exact reciprocal subdivision diagonal
+   using ``auto_intersect=False`` and zero floating-point coordinates.
+
+   :param kind: Root index ``n`` (e.g. ``2``, ``3``, ``5``) or ``"phi"``.
+
+   :returns: Verified :class:`geometor.model.Model` instance with exact coordinates.
+
+
+.. py:class:: VisualMass
+
+   Exact planar polygonal visual mass with symbolic optical weight.
+
+
+   .. py:attribute:: label
+      :type:  str
+
+
+   .. py:attribute:: vertices
+      :type:  tuple[tuple[sympy.Expr, sympy.Expr], ...]
+
+
+   .. py:attribute:: weight
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: area
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: centroid
+      :type:  tuple[sympy.Expr, sympy.Expr]
+
+
+   .. py:attribute:: moment
+      :type:  sympy.Expr
+
+
+   .. py:method:: from_polygon(label: str, vertices: collections.abc.Sequence[tuple[int | sympy.Expr, int | sympy.Expr]], weight: int | sympy.Expr = sp.Integer(1)) -> VisualMass
+      :classmethod:
+
+
+      Create an exact :class:`VisualMass` from simple polygon vertices.
+
+      :param label: Element identifier.
+      :param vertices: At least 3 exact ``(x, y)`` polygon vertices.
+      :param weight: Exact positive tonal weight :math:`w > 0`.
+
+      :returns: Exact :class:`VisualMass` with computed shoelace area and centroid.
+
+      :raises ValueError: If fewer than 3 vertices are given, area is zero, or weight <= 0.
+
+
+
+   .. py:method:: from_rect(label: str, x: int | sympy.Expr, y: int | sympy.Expr, width: int | sympy.Expr, height: int | sympy.Expr, weight: int | sympy.Expr = sp.Integer(1)) -> VisualMass
+      :classmethod:
+
+
+      Create an axis-aligned rectangular :class:`VisualMass`.
+
+      :param label: Element identifier.
+      :param x: Lower-left ``x`` coordinate.
+      :param y: Lower-left ``y`` coordinate.
+      :param width: Exact positive width.
+      :param height: Exact positive height.
+      :param weight: Exact positive tonal weight.
+
+      :returns: Exact rectangular :class:`VisualMass`.
+
+
+
+.. py:function:: visual_centroid(masses: collections.abc.Sequence[VisualMass]) -> tuple[sympy.Expr, sympy.Expr]
+
+   Compute exact area-weighted Gestalt visual centroid.
+
+   .. math::
+
+      \bar{\mathbf{x}} = \frac{\sum_i w_i A_i \mathbf{c}_i}{\sum_i w_i A_i}
+
+   :param masses: Non-empty sequence of :class:`VisualMass` elements.
+
+   :returns: Exact symbolic centroid ``(x_bar, y_bar)``.
+
+   :raises ValueError: If ``masses`` is empty.
+
+
+.. py:function:: quadrance_tension(masses: collections.abc.Sequence[VisualMass], point: tuple[int | sympy.Expr, int | sympy.Expr]) -> sympy.Expr
+
+   Evaluate exact quadrance-tension functional :math:`T(\mathbf{p})`.
+
+   .. math::
+
+      T(\mathbf{p}) = \sum_i w_i A_i \, Q(\mathbf{p}, \mathbf{c}_i)
+
+   :param masses: Sequence of :class:`VisualMass` elements.
+   :param point: Exact reference point ``(px, py)``.
+
+   :returns: Exact simplified symbolic tension value.
+
+
+.. py:function:: verify_huygens_steiner_tension(masses: collections.abc.Sequence[VisualMass], point: tuple[int | sympy.Expr, int | sympy.Expr]) -> tuple[sympy.Expr, sympy.Expr, bool]
+
+   Verify the exact parallel-axis visual-tension identity at ``point``.
+
+   Proves symbolically that
+
+   .. math::
+
+      T(\mathbf{p}) = T(\bar{\mathbf{x}}) + M \, Q(\mathbf{p}, \bar{\mathbf{x}}),
+      \qquad M = \sum_i w_i A_i,
+
+   certifying that :math:`\bar{\mathbf{x}}` uniquely minimizes quadrance tension.
+
+   :param masses: Non-empty sequence of :class:`VisualMass` elements.
+   :param point: Arbitrary exact test point ``(px, py)``.
+
+   :returns: Tuple ``(T(p), T(x_bar) + M * Q(p, x_bar), proved)``.
+
+
+.. py:class:: CounterbalanceSolution
+
+   Exact symbolic solution restoring asymmetric visual masses to equilibrium.
+
+
+   .. py:attribute:: target_center
+      :type:  tuple[sympy.Expr, sympy.Expr]
+
+
+   .. py:attribute:: unbalanced_centroid
+      :type:  tuple[sympy.Expr, sympy.Expr]
+
+
+   .. py:attribute:: compensating_mass
+      :type:  VisualMass
+
+
+   .. py:attribute:: combined_centroid
+      :type:  tuple[sympy.Expr, sympy.Expr]
+
+
+   .. py:attribute:: tension_before
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: tension_after
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: proved
+      :type:  bool
+
+
+.. py:function:: solve_counterbalance(masses: collections.abc.Sequence[VisualMass], target_center: tuple[int | sympy.Expr, int | sympy.Expr], *, width: int | sympy.Expr, height: int | sympy.Expr, weight: int | sympy.Expr, label: str = 'Counterbalance') -> CounterbalanceSolution
+
+   Symbolically solve for the compensating rectangular mass restoring equilibrium.
+
+   Given an asymmetric composition ``masses``, a target equilibrium center
+   :math:`\mathbf{x}^*`, and a compensating rectangle of exact dimensions
+   ``(width, height)`` and tonal weight ``weight``, solves
+
+   .. math::
+
+      \mathbf{c}_c = \mathbf{x}^* + \frac{\sum_i w_i A_i (\mathbf{x}^* - \mathbf{c}_i)}{w_c A_c}
+
+   so that the augmented composition has exact visual centroid :math:`\mathbf{x}^*`.
+
+   :param masses: Initial asymmetric :class:`VisualMass` elements.
+   :param target_center: Exact target center ``(x_star, y_star)``.
+   :param width: Exact positive width of compensating rectangle.
+   :param height: Exact positive height of compensating rectangle.
+   :param weight: Exact positive tonal weight of compensating rectangle.
+   :param label: Label assigned to the compensating mass.
+
+   :returns: :class:`CounterbalanceSolution` with exact verification flag.
+
+
+.. py:function:: solve_counterbalance_weight(masses: collections.abc.Sequence[VisualMass], target_center: tuple[int | sympy.Expr, int | sympy.Expr], candidate_centroid: tuple[int | sympy.Expr, int | sympy.Expr], candidate_area: int | sympy.Expr) -> sympy.Expr
+
+   Solve for the exact tonal weight required at a fixed collinear counterbalance locus.
+
+   :param masses: Initial asymmetric :class:`VisualMass` elements.
+   :param target_center: Target equilibrium point :math:`\mathbf{x}^*`.
+   :param candidate_centroid: Fixed centroid :math:`\mathbf{c}_c` on the ray opposite
+                              the initial centroid through :math:`\mathbf{x}^*`.
+   :param candidate_area: Exact positive area :math:`A_c` of the compensating shape.
+
+   :returns: Exact positive tonal weight :math:`w_c` achieving :math:`\bar{\mathbf{x}} = \mathbf{x}^*`.
+
+   :raises ValueError: If ``candidate_centroid`` is not collinear with and opposite
+       to the initial visual centroid across ``target_center``.
+
+
+.. py:class:: EquilibriumComposition
+
+   Canonical Gestalt equilibrium composition over :math:`\mathbb{Q}(\phi, \sqrt{2})`.
+
+
+   .. py:attribute:: canvas_width
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: canvas_height
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: target_center
+      :type:  tuple[sympy.Expr, sympy.Expr]
+
+
+   .. py:attribute:: initial_masses
+      :type:  tuple[VisualMass, ...]
+
+
+   .. py:attribute:: solution
+      :type:  CounterbalanceSolution
+
+
+.. py:function:: canonical_equilibrium_composition() -> EquilibriumComposition
+
+   Build the canonical golden/root-2 Gestalt equilibrium composition for Catalog I.
+
+   Inside a :math:`10 \times 6` modular field centered at :math:`(5, 3)`,
+   places three asymmetric visual masses proportioned in :math:`\mathbb{Q}`,
+   :math:`\mathbb{Q}(\sqrt{2})`, and :math:`\mathbb{Q}(\phi)`, then solves
+   symbolically for a dense dark-value compensating accent restoring exact
+   visual equilibrium at :math:`(5, 3)`.
+
+   :returns: Verified :class:`EquilibriumComposition` instance.
+
+

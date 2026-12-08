@@ -1,0 +1,617 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "geometor",
+    "org_name": "GEOMETOR",
+    "repo": "kepes",
+    "repo_name": "kepes",
+    "title": "Language of Vision and Modular Structure",
+    "base_url": "https://geometor.github.io/kepes",
+    "github_url": "https://github.com/geometor/kepes",
+    "emblem": "https://geometor.github.io/kepes/_static/medallion.svg"
+  },
+  "cards": {
+    "about/index": {
+      "id": "about/index",
+      "docname": "about/index",
+      "type": "article",
+      "title": "About",
+      "url": "https://geometor.github.io/kepes/about/",
+      "kicker": "GEOMETOR • kepes",
+      "description": "geometor/kepes honors György Kepes (1906–2001) through an original, 100% exact symbolic laboratory and essay-level bibliographic concordance structured under kepes-catalog, with scholarly registries in persons, sources, bibliography, and…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "About"
+    },
+    "bibliography": {
+      "id": "bibliography",
+      "docname": "bibliography",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/kepes/bibliography.html",
+      "kicker": "GEOMETOR • kepes",
+      "description": "Author: person-kepes (1944) · Publisher: Paul Theobald, Chicago (with introductory essays by Sigfried Giedion and S. I. Hayakawa)",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography",
+        "cite-kepes-1944",
+        "cite-kepes-1956",
+        "cite-kepes-1960",
+        "cite-kepes-1965-education",
+        "cite-kepes-1965-structure",
+        "cite-kepes-1965-motion",
+        "cite-kepes-1966-module",
+        "cite-kepes-1966-object",
+        "cite-kepes-1966-sign",
+        "cite-kepes-1972-environment",
+        "cite-blakinger-2016",
+        "cite-aaa-kepes-papers",
+        "cite-mit-mc0773",
+        "cite-mit-ac0664",
+        "cite-stanford-m1796",
+        "cite-eger-kepes-centre",
+        "cite-thompson-1917",
+        "cite-hambidge-1920"
+      ]
+    },
+    "catalog/01_dynamic_equilibrium/index": {
+      "id": "catalog/01_dynamic_equilibrium/index",
+      "docname": "catalog/01_dynamic_equilibrium/index",
+      "type": "catalog_entry",
+      "title": "Gestalt Dynamic Visual Equilibrium and Quadrance Tension",
+      "url": "https://geometor.github.io/kepes/catalog/01_dynamic_equilibrium/",
+      "kicker": "GEOMETOR • kepes",
+      "description": "Given planar polygonal visual masses M_1, \\dots, M_n with exact shoelace areas A_i, geometric centroids \\mathbf{c}_i, and positive tonal weights w_i \\in \\mathbb{Q}^+, the quadrance-tension functional T(\\mathbf{p}) = \\sum_i w_i A_i…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image": "https://geometor.github.io/kepes/catalog/01_dynamic_equilibrium/kepes_dynamic_equilibrium.svg",
+      "image_alt": "Gestalt Dynamic Visual Equilibrium and Quadrance Tension",
+      "labels": [
+        "kepes-01"
+      ]
+    },
+    "catalog/02_modular_proportion/index": {
+      "id": "catalog/02_modular_proportion/index",
+      "docname": "catalog/02_modular_proportion/index",
+      "type": "catalog_entry",
+      "title": "Modular Proportion Lattices: Lohse, Lendvai, and Hambidge",
+      "url": "https://geometor.github.io/kepes/catalog/02_modular_proportion/",
+      "kicker": "GEOMETOR • kepes",
+      "description": "Three canonical modular proportion frameworks highlighted in Module, Proportion, Symmetry, Rhythm (1966) share exact closed-form invariants over quadratic fields: (1) Richard Paul Lohse’s n \\times n cyclic progression grids conserve…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "Modular Proportion Lattices: Lohse, Lendvai, and Hambidge",
+      "labels": [
+        "kepes-02"
+      ]
+    },
+    "catalog/03_symmetry_and_loeb_valency/index": {
+      "id": "catalog/03_symmetry_and_loeb_valency/index",
+      "docname": "catalog/03_symmetry_and_loeb_valency/index",
+      "type": "catalog_entry",
+      "title": "7 Frieze Groups, 17 Wallpaper Groups, and Arthur Loeb Valency Proofs",
+      "url": "https://geometor.github.io/kepes/catalog/03_symmetry_and_loeb_valency/",
+      "kicker": "GEOMETOR • kepes",
+      "description": "Every discrete periodic ornament on the Euclidean strip belongs to exactly one of the 7 frieze groups (represented over \\mathbb{Q}), and every doubly periodic planar pattern belongs to exactly one of the 17 crystallographic wallpaper…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "7 Frieze Groups, 17 Wallpaper Groups, and Arthur Loeb Valency Proofs",
+      "labels": [
+        "kepes-03"
+      ]
+    },
+    "catalog/04_ulam_cellular_growth/index": {
+      "id": "catalog/04_ulam_cellular_growth/index",
+      "docname": "catalog/04_ulam_cellular_growth/index",
+      "type": "catalog_entry",
+      "title": "Stanislaw Ulam’s Recursive Cellular Growth Patterns",
+      "url": "https://geometor.github.io/kepes/catalog/04_ulam_cellular_growth/",
+      "kicker": "GEOMETOR • kepes",
+      "description": "Starting from a single seed cell at the origin under Stanislaw Ulam’s 1966 single-parent exclusion rule—activating a vacant site at generation t if and only if exactly one nearest neighbor is already occupied—the square-lattice automaton…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image": "https://geometor.github.io/kepes/catalog/04_ulam_cellular_growth/kepes_ulam_growth.svg",
+      "image_alt": "Stanislaw Ulam’s Recursive Cellular Growth Patterns",
+      "labels": [
+        "kepes-04"
+      ]
+    },
+    "catalog/05_moire_and_chladni/index": {
+      "id": "catalog/05_moire_and_chladni/index",
+      "docname": "catalog/05_moire_and_chladni/index",
+      "type": "catalog_entry",
+      "title": "Pythagorean Rational Moiré and Chladni Nodal Interference Fields",
+      "url": "https://geometor.github.io/kepes/catalog/05_moire_and_chladni/",
+      "kicker": "GEOMETOR • kepes",
+      "description": "For every primitive Pythagorean triple (a, b, c) (a^2 + b^2 = c^2), superposing the integer square lattice \\mathbb{Z}^2 with its rational rotation R(\\mathbb{Z}^2), R = \\frac{1}{c}\\begin{pmatrix} a & -b \\\\ b & a \\end{pmatrix} \\in SO(2…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image": "https://geometor.github.io/kepes/catalog/05_moire_and_chladni/kepes_rational_moire.svg",
+      "image_alt": "Pythagorean Rational Moiré and Chladni Nodal Interference Fields",
+      "labels": [
+        "kepes-05"
+      ]
+    },
+    "catalog/06_new_landscape_optics/index": {
+      "id": "catalog/06_new_landscape_optics/index",
+      "docname": "catalog/06_new_landscape_optics/index",
+      "type": "catalog_entry",
+      "title": "The New Landscape in Art and Science: Optical Morphology Bridge",
+      "url": "https://geometor.github.io/kepes/catalog/06_new_landscape_optics/",
+      "kicker": "GEOMETOR • kepes",
+      "description": "György Kepes’s The New Landscape in Art and Science (1956) demonstrated that twentieth-century scientific instrumentation—microscopy, X-ray crystallography, high-speed stroboscopy, and wave interferometry—revealed recurring mathematical…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "The New Landscape in Art and Science: Optical Morphology Bridge",
+      "labels": [
+        "kepes-06"
+      ]
+    },
+    "catalog/07_vision_and_value_concordance/index": {
+      "id": "catalog/07_vision_and_value_concordance/index",
+      "docname": "catalog/07_vision_and_value_concordance/index",
+      "type": "catalog_entry",
+      "title": "Vision + Value Series (1965–1966) and Arts of the Environment (1972) Concordance",
+      "url": "https://geometor.github.io/kepes/catalog/07_vision_and_value_concordance/",
+      "kicker": "GEOMETOR • kepes",
+      "description": "Between 1965 and 1972, György Kepes edited seven landmark interdisciplinary anthologies for George Braziller—the six-volume Vision + Value series (1965–1966) followed by Arts of the Environment (1972)—uniting over one hundred…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "Vision + Value Series (1965–1966) and Arts of the Environment (1972) Concordance",
+      "labels": [
+        "kepes-07"
+      ]
+    },
+    "catalog/08_mit_cavs_and_visual_grammar/index": {
+      "id": "catalog/08_mit_cavs_and_visual_grammar/index",
+      "docname": "catalog/08_mit_cavs_and_visual_grammar/index",
+      "type": "catalog_entry",
+      "title": "MIT CAVS (1967) and Gestalt Visual Grammar in GEOMETOR SVG Architecture",
+      "url": "https://geometor.github.io/kepes/catalog/08_mit_cavs_and_visual_grammar/",
+      "kicker": "GEOMETOR • kepes",
+      "description": "In 1967, György Kepes founded the MIT Center for Advanced Visual Studies (CAVS) to translate the visual-grammar research of Language of Vision (1944) and Vision + Value (1965–1966) into collaborative art–science practice. Every core…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "MIT CAVS (1967) and Gestalt Visual Grammar in GEOMETOR SVG Architecture",
+      "labels": [
+        "kepes-08"
+      ]
+    },
+    "catalog/index": {
+      "id": "catalog/index",
+      "docname": "catalog/index",
+      "type": "book",
+      "title": "Language of Vision and Modular Structure",
+      "url": "https://geometor.github.io/kepes/catalog/",
+      "subtitle": "György Kepes (1906–2001) — Exact Symbolic Visual-Grammar Lab & Vision + Value Concordance",
+      "kicker": "GEOMETOR • kepes",
+      "hero_kicker": "Chicago & MIT · 8 Entries · Exact SymPy Visual Grammar, Symmetry & Vision + Value Concordance",
+      "description": "Exact symbolic catalog and bibliographic concordance honoring György Kepes (1906–2001), verifying Gestalt dynamic equilibrium, Lohse/Lendvai/Hambidge modular lattices, 7 frieze and 17 wallpaper symmetry groups, Arthur Loeb valency…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image": "https://geometor.github.io/kepes/catalog/05_moire_and_chladni/kepes_rational_moire.svg",
+      "image_alt": "Language of Vision and Modular Structure",
+      "media_style": "vector",
+      "featured": 1,
+      "facets": {
+        "author": "György Kepes (1906–2001)",
+        "year": "1944",
+        "year_sort": 1944,
+        "year_label": "1944–1972",
+        "year_display": "1944–1972",
+        "edition_year": "2026"
+      },
+      "labels": [
+        "kepes-catalog"
+      ]
+    },
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "changelog",
+      "url": "https://geometor.github.io/kepes/changelog.html",
+      "kicker": "GEOMETOR • kepes",
+      "description": "Build 100% copyright-clean mathematical catalog, exact symbolic visual-grammar lab, and Vision + Value concordance honoring György Kepes (1906–2001): - geometor.kepes.equilibrium: Lohse cyclic modular grids, Lendvai Fibonacci–golden axes…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "changelog"
+    },
+    "connect": {
+      "id": "connect",
+      "docname": "connect",
+      "type": "article",
+      "title": "Connect",
+      "url": "https://geometor.github.io/kepes/connect.html",
+      "kicker": "GEOMETOR • kepes",
+      "description": "Join the discussion, report issues, or contribute via GitHub:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "Connect"
+    },
+    "demos/demo": {
+      "id": "demos/demo",
+      "docname": "demos/demo",
+      "type": "article",
+      "title": "Demo",
+      "url": "https://geometor.github.io/kepes/demos/demo.html",
+      "kicker": "GEOMETOR • kepes",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "Demo"
+    },
+    "demos/index": {
+      "id": "demos/index",
+      "docname": "demos/index",
+      "type": "article",
+      "title": "Demos",
+      "url": "https://geometor.github.io/kepes/demos/",
+      "kicker": "GEOMETOR • kepes",
+      "description": "Executable demonstration scripts in demos/:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "Demos"
+    },
+    "glossary": {
+      "id": "glossary",
+      "docname": "glossary",
+      "type": "article",
+      "title": "Glossary",
+      "url": "https://geometor.github.io/kepes/glossary.html",
+      "kicker": "GEOMETOR • kepes",
+      "description": "The standing-wave zero-amplitude locus u_{m,n}^{\\pm}(x, y) = \\cos(m\\pi x)\\cos(n\\pi y) \\pm \\cos(n\\pi x)\\cos(m\\pi y) = 0 on a free-edge square plate [0, 1]^2 with exact Laplacian eigenvalue -\\pi^2(m^2 + n^2), linking Kepes’s New Landscape…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "Glossary"
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "György Kepes",
+      "url": "https://geometor.github.io/kepes/",
+      "kicker": "GEOMETOR • kepes",
+      "description": "Honoring György Kepes (1906–2001) — author of Language of Vision (1944), The New Landscape in Art and Science (1956), editor of the Vision + Value series (1965–1972), and founder of the MIT Center for Advanced Visual Studies (1967) — this…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "György Kepes Pythagorean Rational Moiré Medallion"
+    },
+    "log/26.341-000000/index": {
+      "id": "log/26.341-000000/index",
+      "docname": "log/26.341-000000/index",
+      "type": "log",
+      "title": "Build Exact Symbolic Visual-Grammar Lab & Vision + Value Catalog (kepes)",
+      "url": "https://geometor.github.io/kepes/log/26.341-000000/",
+      "kicker": "GEOMETOR • kepes",
+      "description": "Built the 100% copyright-clean geometor.kepes mathematical catalog, exact symbolic visual-grammar laboratory, and Vision + Value concordance honoring György Kepes (1906–2001):",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "Build Exact Symbolic Visual-Grammar Lab & Vision + Value Catalog (kepes)",
+      "facets": {
+        "author": "phiarchitect",
+        "date": "26.341-000000",
+        "tags": [
+          "init",
+          "catalog",
+          "kepes",
+          "symmetry",
+          "moire",
+          "chladni",
+          "ulam"
+        ],
+        "categories": [
+          "initialization",
+          "release"
+        ]
+      }
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "Log",
+      "url": "https://geometor.github.io/kepes/log/",
+      "kicker": "GEOMETOR • kepes",
+      "description": "Chronological development and research log for geometor.kepes.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "Log"
+    },
+    "modules/api/src/geometor/kepes/__main__/index": {
+      "id": "modules/api/src/geometor/kepes/__main__/index",
+      "docname": "modules/api/src/geometor/kepes/__main__/index",
+      "type": "article",
+      "title": "src.geometor.kepes.__main__",
+      "url": "https://geometor.github.io/kepes/modules/api/src/geometor/kepes/__main__/",
+      "kicker": "GEOMETOR • kepes",
+      "description": "Package entry point for python -m geometor.kepes.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "src.geometor.kepes.__main__"
+    },
+    "modules/api/src/geometor/kepes/app/index": {
+      "id": "modules/api/src/geometor/kepes/app/index",
+      "docname": "modules/api/src/geometor/kepes/app/index",
+      "type": "article",
+      "title": "src.geometor.kepes.app",
+      "url": "https://geometor.github.io/kepes/modules/api/src/geometor/kepes/app/",
+      "kicker": "GEOMETOR • kepes",
+      "description": "Command-line interface for geometor.kepes.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "src.geometor.kepes.app"
+    },
+    "modules/api/src/geometor/kepes/catalog/index": {
+      "id": "modules/api/src/geometor/kepes/catalog/index",
+      "docname": "modules/api/src/geometor/kepes/catalog/index",
+      "type": "article",
+      "title": "src.geometor.kepes.catalog",
+      "url": "https://geometor.github.io/kepes/modules/api/src/geometor/kepes/catalog/",
+      "kicker": "GEOMETOR • kepes",
+      "description": "Catalog manifest loader and exact-symbolic validation helpers.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "src.geometor.kepes.catalog"
+    },
+    "modules/api/src/geometor/kepes/equilibrium/index": {
+      "id": "modules/api/src/geometor/kepes/equilibrium/index",
+      "docname": "modules/api/src/geometor/kepes/equilibrium/index",
+      "type": "article",
+      "title": "src.geometor.kepes.equilibrium",
+      "url": "https://geometor.github.io/kepes/modules/api/src/geometor/kepes/equilibrium/",
+      "kicker": "GEOMETOR • kepes",
+      "description": "Exact symbolic modular proportion lattices and Gestalt dynamic equilibrium.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "src.geometor.kepes.equilibrium"
+    },
+    "modules/api/src/geometor/kepes/figures/index": {
+      "id": "modules/api/src/geometor/kepes/figures/index",
+      "docname": "modules/api/src/geometor/kepes/figures/index",
+      "type": "article",
+      "title": "src.geometor.kepes.figures",
+      "url": "https://geometor.github.io/kepes/modules/api/src/geometor/kepes/figures/",
+      "kicker": "GEOMETOR • kepes",
+      "description": "Theme-adaptive .euclid-graphic SVG figure generators for geometor.kepes.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "src.geometor.kepes.figures"
+    },
+    "modules/api/src/geometor/kepes/growth/index": {
+      "id": "modules/api/src/geometor/kepes/growth/index",
+      "docname": "modules/api/src/geometor/kepes/growth/index",
+      "type": "article",
+      "title": "src.geometor.kepes.growth",
+      "url": "https://geometor.github.io/kepes/modules/api/src/geometor/kepes/growth/",
+      "kicker": "GEOMETOR • kepes",
+      "description": "Exact deterministic symbolic cellular growth models (Stanislaw Ulam, 1966).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "src.geometor.kepes.growth"
+    },
+    "modules/api/src/geometor/kepes/index": {
+      "id": "modules/api/src/geometor/kepes/index",
+      "docname": "modules/api/src/geometor/kepes/index",
+      "type": "article",
+      "title": "src.geometor.kepes",
+      "url": "https://geometor.github.io/kepes/modules/api/src/geometor/kepes/",
+      "kicker": "GEOMETOR • kepes",
+      "description": "Public package interface for geometor.kepes.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "src.geometor.kepes"
+    },
+    "modules/api/src/geometor/kepes/interference/index": {
+      "id": "modules/api/src/geometor/kepes/interference/index",
+      "docname": "modules/api/src/geometor/kepes/interference/index",
+      "type": "article",
+      "title": "src.geometor.kepes.interference",
+      "url": "https://geometor.github.io/kepes/modules/api/src/geometor/kepes/interference/",
+      "kicker": "GEOMETOR • kepes",
+      "description": "Exact symbolic Pythagorean rational-angle moiré and Chladni nodal fields.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "src.geometor.kepes.interference"
+    },
+    "modules/api/src/geometor/kepes/symmetry/index": {
+      "id": "modules/api/src/geometor/kepes/symmetry/index",
+      "docname": "modules/api/src/geometor/kepes/symmetry/index",
+      "type": "article",
+      "title": "src.geometor.kepes.symmetry",
+      "url": "https://geometor.github.io/kepes/modules/api/src/geometor/kepes/symmetry/",
+      "kicker": "GEOMETOR • kepes",
+      "description": "Exact symbolic frieze groups, wallpaper groups, and Arthur Loeb valency proofs.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "src.geometor.kepes.symmetry"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "Modules",
+      "url": "https://geometor.github.io/kepes/modules/",
+      "kicker": "GEOMETOR • kepes",
+      "description": "Exact symbolic Python 3.13 API summary for geometor.kepes (zero float or sympy.Float in mathematical computations):",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "Modules"
+    },
+    "persons": {
+      "id": "persons",
+      "docname": "persons",
+      "type": "article",
+      "title": "People",
+      "url": "https://geometor.github.io/kepes/persons.html",
+      "kicker": "GEOMETOR • kepes",
+      "description": "Dates: 1906–2001 · Role: Hungarian-Born Painter, Photographer, Visual Theorist & Founder of MIT CAVS (New Bauhaus, Chicago; MIT, Cambridge)",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "People",
+      "labels": [
+        "persons",
+        "person-kepes",
+        "person-moholy-nagy",
+        "person-whyte",
+        "person-smith",
+        "person-loeb",
+        "person-ulam",
+        "person-fuller",
+        "person-lendvai",
+        "person-lohse",
+        "person-arnheim",
+        "person-wiener",
+        "person-piene",
+        "person-thompson",
+        "person-hambidge"
+      ]
+    },
+    "sources/index": {
+      "id": "sources/index",
+      "docname": "sources/index",
+      "type": "article",
+      "title": "Sources",
+      "url": "https://geometor.github.io/kepes/sources/",
+      "kicker": "GEOMETOR • kepes",
+      "description": "Because György Kepes’s monographs (Language of Vision, 1944; The New Landscape in Art and Science, 1956) and edited anthologies (Vision + Value, 1965–1966; Arts of the Environment, 1972) remain under active copyright protection, this…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "Sources",
+      "labels": [
+        "sources"
+      ]
+    },
+    "sources/mit-cavs-archives": {
+      "id": "sources/mit-cavs-archives",
+      "docname": "sources/mit-cavs-archives",
+      "type": "source_record",
+      "title": "MIT Libraries & MIT CAVS Archives (MC-0773 / AC-0664)",
+      "url": "https://geometor.github.io/kepes/sources/mit-cavs-archives.html",
+      "kicker": "GEOMETOR • kepes",
+      "description": "Institutional archival provenance record for the György Kepes Papers (MC-0773), MIT Center for Advanced Visual Studies Records (AC-0664), and MIT ACT CAVS digital portal.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "MIT Libraries & MIT CAVS Archives (MC-0773 / AC-0664)",
+      "facets": {
+        "author": "György Kepes & MIT Center for Advanced Visual Studies",
+        "year": "1967",
+        "year_sort": 1967,
+        "year_display": "1967",
+        "era": "Massachusetts Institute of Technology, Cambridge",
+        "site_url": "https://archivesspace.mit.edu/repositories/2/resources/1357",
+        "languages": [
+          "English"
+        ]
+      },
+      "bib": {
+        "citation_key": "mit_ac0664"
+      },
+      "labels": [
+        "source-mit-cavs-archives"
+      ]
+    },
+    "sources/smithsonian-aaa-kepes": {
+      "id": "sources/smithsonian-aaa-kepes",
+      "docname": "sources/smithsonian-aaa-kepes",
+      "type": "source_record",
+      "title": "György Kepes Papers — Smithsonian AAA, Stanford & Eger",
+      "url": "https://geometor.github.io/kepes/sources/smithsonian-aaa-kepes.html",
+      "kicker": "GEOMETOR • kepes",
+      "description": "Provenance pointer uniting the Smithsonian Archives of American Art György Kepes Papers (1919–2002), Stanford Special Collections (M1796), and the Kepes Visual Centre in Eger, Hungary.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "György Kepes Papers — Smithsonian AAA, Stanford & Eger",
+      "facets": {
+        "author": "György Kepes",
+        "year": "1944",
+        "year_sort": 1944,
+        "year_display": "1944",
+        "era": "Smithsonian Institution / Stanford / Eger",
+        "site_url": "https://www.aaa.si.edu/collections/gyorgy-kepes-papers-725",
+        "languages": [
+          "English"
+        ]
+      },
+      "bib": {
+        "citation_key": "aaa_kepes_papers"
+      },
+      "labels": [
+        "source-smithsonian-aaa-kepes"
+      ]
+    },
+    "todos/index": {
+      "id": "todos/index",
+      "docname": "todos/index",
+      "type": "article",
+      "title": "Todos",
+      "url": "https://geometor.github.io/kepes/todos/",
+      "kicker": "GEOMETOR • kepes",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "Todos"
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "article",
+      "title": "Usage",
+      "url": "https://geometor.github.io/kepes/usage/",
+      "kicker": "GEOMETOR • kepes",
+      "description": "Run the kepes command-line interface, execute exact symbolic verification, regenerate all calibrated .euclid-graphic SVG figures, or build the Sphinx codex locally on Python 3.13:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/kepes/_static/medallion.svg",
+      "image_alt": "Usage"
+    }
+  },
+  "labels": {
+    "bibliography": "bibliography",
+    "cite-kepes-1944": "bibliography",
+    "cite-kepes-1956": "bibliography",
+    "cite-kepes-1960": "bibliography",
+    "cite-kepes-1965-education": "bibliography",
+    "cite-kepes-1965-structure": "bibliography",
+    "cite-kepes-1965-motion": "bibliography",
+    "cite-kepes-1966-module": "bibliography",
+    "cite-kepes-1966-object": "bibliography",
+    "cite-kepes-1966-sign": "bibliography",
+    "cite-kepes-1972-environment": "bibliography",
+    "cite-blakinger-2016": "bibliography",
+    "cite-aaa-kepes-papers": "bibliography",
+    "cite-mit-mc0773": "bibliography",
+    "cite-mit-ac0664": "bibliography",
+    "cite-stanford-m1796": "bibliography",
+    "cite-eger-kepes-centre": "bibliography",
+    "cite-thompson-1917": "bibliography",
+    "cite-hambidge-1920": "bibliography",
+    "kepes-01": "catalog/01_dynamic_equilibrium/index",
+    "kepes-02": "catalog/02_modular_proportion/index",
+    "kepes-03": "catalog/03_symmetry_and_loeb_valency/index",
+    "kepes-04": "catalog/04_ulam_cellular_growth/index",
+    "kepes-05": "catalog/05_moire_and_chladni/index",
+    "kepes-06": "catalog/06_new_landscape_optics/index",
+    "kepes-07": "catalog/07_vision_and_value_concordance/index",
+    "kepes-08": "catalog/08_mit_cavs_and_visual_grammar/index",
+    "kepes-catalog": "catalog/index",
+    "persons": "persons",
+    "person-kepes": "persons",
+    "person-moholy-nagy": "persons",
+    "person-whyte": "persons",
+    "person-smith": "persons",
+    "person-loeb": "persons",
+    "person-ulam": "persons",
+    "person-fuller": "persons",
+    "person-lendvai": "persons",
+    "person-lohse": "persons",
+    "person-arnheim": "persons",
+    "person-wiener": "persons",
+    "person-piene": "persons",
+    "person-thompson": "persons",
+    "person-hambidge": "persons",
+    "sources": "sources/index",
+    "source-mit-cavs-archives": "sources/mit-cavs-archives",
+    "source-smithsonian-aaa-kepes": "sources/smithsonian-aaa-kepes"
+  }
+}

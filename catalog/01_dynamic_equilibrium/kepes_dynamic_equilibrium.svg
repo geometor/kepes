@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" class="geometor-svg euclid-graphic kepes-diagram" data-graphic-id="kepes-dynamic-equilibrium">
+  <style>
+    .kepes-diagram {
+      --geom-canvas-bg: transparent;
+      --geom-fg: #e2e8f0;
+      --geom-muted: #94a3b8;
+      --geom-grid: rgba(148, 163, 184, 0.22);
+      --geom-axis: #94a3b8;
+      --geom-accent: #e8b85a;
+      --geom-accent-bg: rgba(232, 184, 90, 0.20);
+      --geom-assert: #5ec27e;
+      --geom-assert-bg: rgba(94, 194, 126, 0.18);
+      --geom-coincide: #38bdf8;
+      --geom-coincide-bg: rgba(56, 189, 248, 0.16);
+      --geom-rose: #fb7185;
+      --geom-rose-bg: rgba(251, 113, 133, 0.16);
+      --geom-panel-stroke: rgba(148, 163, 184, 0.30);
+      --geom-point-stroke: #0f172a;
+      --geom-font-sans: 'Fira Sans Condensed', 'Fira Sans', system-ui, sans-serif;
+      --geom-font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-family: var(--geom-font-sans);
+    }
+    @media (prefers-color-scheme: light) {
+      .kepes-diagram {
+        --geom-fg: #18181b;
+        --geom-muted: #52525b;
+        --geom-grid: rgba(82, 82, 91, 0.18);
+        --geom-axis: #52525b;
+        --geom-accent: #b07f10;
+        --geom-accent-bg: rgba(176, 127, 16, 0.16);
+        --geom-assert: #15803d;
+        --geom-assert-bg: rgba(21, 128, 61, 0.14);
+        --geom-coincide: #0284c7;
+        --geom-coincide-bg: rgba(2, 132, 199, 0.14);
+        --geom-rose: #be123c;
+        --geom-rose-bg: rgba(190, 18, 60, 0.12);
+        --geom-panel-stroke: rgba(82, 82, 91, 0.26);
+        --geom-point-stroke: #ffffff;
+      }
+    }
+    body.light-mode .kepes-diagram,
+    [data-theme="light"] .kepes-diagram,
+    [data-geom-theme="light"] .kepes-diagram {
+      --geom-fg: #18181b;
+      --geom-muted: #52525b;
+      --geom-grid: rgba(82, 82, 91, 0.18);
+      --geom-axis: #52525b;
+      --geom-accent: #b07f10;
+      --geom-accent-bg: rgba(176, 127, 16, 0.16);
+      --geom-assert: #15803d;
+      --geom-assert-bg: rgba(21, 128, 61, 0.14);
+      --geom-coincide: #0284c7;
+      --geom-coincide-bg: rgba(2, 132, 199, 0.14);
+      --geom-rose: #be123c;
+      --geom-rose-bg: rgba(190, 18, 60, 0.12);
+      --geom-panel-stroke: rgba(82, 82, 91, 0.26);
+      --geom-point-stroke: #ffffff;
+    }
+    .kepes-diagram .title {
+      fill: var(--geom-fg);
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .kepes-diagram .subtitle {
+      fill: var(--geom-muted);
+      font-size: 11px;
+    }
+    .kepes-diagram .tick-label {
+      fill: var(--geom-muted);
+      font-family: var(--geom-font-mono);
+      font-size: 10.5px;
+    }
+    .kepes-diagram .note-label {
+      fill: var(--geom-fg);
+      font-family: var(--geom-font-mono);
+      font-size: 11px;
+      font-weight: 600;
+    }
+    .kepes-diagram .gold-label {
+      fill: var(--geom-accent);
+      font-family: var(--geom-font-mono);
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .kepes-diagram .green-label {
+      fill: var(--geom-assert);
+      font-family: var(--geom-font-mono);
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .kepes-diagram .cyan-label {
+      fill: var(--geom-coincide);
+      font-family: var(--geom-font-mono);
+      font-size: 11px;
+      font-weight: 600;
+    }
+  </style>
+  <defs/>
+  <g data-layer="graphics" id="graphics">
+    <rect x="48" y="70" width="520" height="312" rx="4" fill="none" stroke="var(--geom-panel-stroke)" stroke-width="1.4"/>
+    <rect x="600" y="70" width="244" height="312" rx="4" fill="none" stroke="var(--geom-panel-stroke)" stroke-width="1.2"/>
+    <polygon points="79.20,215.60 247.48,215.60 247.48,111.60 79.20,111.60" fill="var(--geom-assert-bg)" stroke="var(--geom-assert)" stroke-width="2.0"/>
+    <polygon points="94.80,340.40 205.11,340.40 205.11,262.40 94.80,262.40" fill="var(--geom-coincide-bg)" stroke="var(--geom-coincide)" stroke-width="2.0"/>
+    <polygon points="287.20,163.60 349.60,163.60 349.60,101.20 287.20,101.20" fill="var(--geom-rose-bg)" stroke="var(--geom-rose)" stroke-width="2.0"/>
+    <polygon points="395.48,286.89 473.48,286.89 473.48,208.89 395.48,208.89" fill="var(--geom-accent-bg)" stroke="var(--geom-accent)" stroke-width="2.0"/>
+  </g>
+  <g data-layer="highlights" id="highlights">
+    <circle cx="308" cy="226" r="15" fill="var(--geom-accent-bg)" stroke="var(--geom-accent)" stroke-width="1.4"/>
+    <line x1="197.42" y1="206.86" x2="434.48" y2="247.89" stroke="var(--geom-accent)" stroke-width="2.2" stroke-dasharray="6 4"/>
+  </g>
+  <g data-layer="elements" id="elements">
+    <line x1="100" y1="70" x2="100" y2="382" stroke="var(--geom-grid)" stroke-width="0.9"/>
+    <line x1="152" y1="70" x2="152" y2="382" stroke="var(--geom-grid)" stroke-width="0.9"/>
+    <line x1="204" y1="70" x2="204" y2="382" stroke="var(--geom-grid)" stroke-width="0.9"/>
+    <line x1="256" y1="70" x2="256" y2="382" stroke="var(--geom-grid)" stroke-width="0.9"/>
+    <line x1="308" y1="70" x2="308" y2="382" stroke="var(--geom-axis)" stroke-width="1.3"/>
+    <line x1="360" y1="70" x2="360" y2="382" stroke="var(--geom-grid)" stroke-width="0.9"/>
+    <line x1="412" y1="70" x2="412" y2="382" stroke="var(--geom-grid)" stroke-width="0.9"/>
+    <line x1="464" y1="70" x2="464" y2="382" stroke="var(--geom-grid)" stroke-width="0.9"/>
+    <line x1="516" y1="70" x2="516" y2="382" stroke="var(--geom-grid)" stroke-width="0.9"/>
+    <line x1="48" y1="330" x2="568" y2="330" stroke="var(--geom-grid)" stroke-width="0.9"/>
+    <line x1="48" y1="278" x2="568" y2="278" stroke="var(--geom-grid)" stroke-width="0.9"/>
+    <line x1="48" y1="226" x2="568" y2="226" stroke="var(--geom-axis)" stroke-width="1.3"/>
+    <line x1="48" y1="174" x2="568" y2="174" stroke="var(--geom-grid)" stroke-width="0.9"/>
+    <line x1="48" y1="122" x2="568" y2="122" stroke="var(--geom-grid)" stroke-width="0.9"/>
+    <line x1="308" y1="226" x2="163.34" y2="163.60" stroke="var(--geom-assert)" stroke-width="1.6" stroke-dasharray="3 3" opacity="0.85"/>
+    <line x1="308" y1="226" x2="149.95" y2="301.40" stroke="var(--geom-coincide)" stroke-width="1.6" stroke-dasharray="3 3" opacity="0.85"/>
+    <line x1="308" y1="226" x2="318.40" y2="132.40" stroke="var(--geom-rose)" stroke-width="1.6" stroke-dasharray="3 3" opacity="0.85"/>
+    <line x1="308" y1="226" x2="434.48" y2="247.89" stroke="var(--geom-accent)" stroke-width="1.6" stroke-dasharray="3 3" opacity="0.85"/>
+    <rect x="622" y="112" width="75.94" height="18" rx="3" fill="var(--geom-assert-bg)" stroke="var(--geom-assert)" stroke-width="1.4"/>
+    <rect x="622" y="154" width="74.67" height="18" rx="3" fill="var(--geom-coincide-bg)" stroke="var(--geom-coincide)" stroke-width="1.4"/>
+    <rect x="622" y="196" width="50.69" height="18" rx="3" fill="var(--geom-rose-bg)" stroke="var(--geom-rose)" stroke-width="1.4"/>
+    <rect x="622" y="238" width="176" height="18" rx="3" fill="var(--geom-accent-bg)" stroke="var(--geom-accent)" stroke-width="1.4"/>
+  </g>
+  <g data-layer="points" id="points">
+    <circle cx="163.34" cy="163.60" r="4.5" fill="var(--geom-assert)" stroke="var(--geom-point-stroke)" stroke-width="1.6"/>
+    <circle cx="149.95" cy="301.40" r="4.5" fill="var(--geom-coincide)" stroke="var(--geom-point-stroke)" stroke-width="1.6"/>
+    <circle cx="318.40" cy="132.40" r="4.5" fill="var(--geom-rose)" stroke="var(--geom-point-stroke)" stroke-width="1.6"/>
+    <circle cx="434.48" cy="247.89" r="4.5" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.6"/>
+    <circle cx="197.42" cy="206.86" r="5.0" fill="var(--geom-rose)" stroke="var(--geom-point-stroke)" stroke-width="1.8"/>
+    <circle cx="308" cy="226" r="6.0" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="2.0"/>
+  </g>
+  <g data-layer="labels" id="labels">
+    <text x="48" y="30" class="title">Gestalt Dynamic Visual Equilibrium — Golden &amp; Root-2 Composition</text>
+    <text x="48" y="48" class="subtitle">Exact symbolic counterbalance over Q(φ, √2) · Center x* = (5, 3) · Zero float error</text>
+    <text x="618" y="96" class="title">Optical Moments Mᵢ = wᵢ Aᵢ</text>
+    <text x="189.42" y="195.86" text-anchor="end" class="note-label">x̄₀ (unbalanced)</text>
+    <text x="320" y="214" class="gold-label">x* = x̄_bal = (5, 3)</text>
+    <text x="163.34" y="179.60" text-anchor="middle" class="note-label">M1 (Golden)</text>
+    <text x="149.95" y="317.40" text-anchor="middle" class="note-label">M2 (Root-2)</text>
+    <text x="318.40" y="148.40" text-anchor="middle" class="note-label">M3 (Square)</text>
+    <text x="434.48" y="263.89" text-anchor="middle" class="note-label">M4 (Balance)</text>
+    <text x="622" y="107" class="green-label">M1 = 2φ ≈ 3.24</text>
+    <text x="622" y="149" class="cyan-label">M2 = 9√2/4 ≈ 3.18</text>
+    <text x="622" y="191" class="note-label">M3 = 54/25 = 2.16</text>
+    <text x="622" y="233" class="gold-label">M4 = 15/2 = 7.50</text>
+    <text x="618" y="294" class="title">Quadrance Tension T(x*)</text>
+    <text x="618" y="314" class="tick-label">T(p) = T(x̄) + M · Q(p, x̄)</text>
+    <text x="618" y="334" class="note-label">T₀(x*) ≈ 72.87 (off-center)</text>
+    <text x="618" y="354" class="gold-label">T_bal(x*) ≈ 118.57 (min at x*)</text>
+    <text x="618" y="372" class="green-label">Lever: M₀(x*−x̄₀) = M₄(c₄−x*)</text>
+    <text x="308" y="418" text-anchor="middle" class="note-label">Asymmetric optical masses balanced by exact high-density accent M4</text>
+  </g>
+</svg>

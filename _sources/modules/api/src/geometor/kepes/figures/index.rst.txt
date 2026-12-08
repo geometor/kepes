@@ -1,0 +1,118 @@
+src.geometor.kepes.figures
+==========================
+
+.. py:module:: src.geometor.kepes.figures
+
+.. autoapi-nested-parse::
+
+   Theme-adaptive ``.euclid-graphic`` SVG figure generators for ``geometor.kepes``.
+
+   Produces four calibrated, zero-JavaScript vector diagrams plus the Pantheon
+   medallion, constructed from exact symbolic models in
+   :mod:`geometor.kepes.equilibrium`, :mod:`geometor.kepes.growth`, and
+   :mod:`geometor.kepes.interference`:
+
+   1. ``kepes_dynamic_equilibrium.svg`` — Gestalt modular golden/root-2
+      composition with exact visual centroid, compensating counterbalance mass,
+      and quadrance-tension spokes.
+   2. ``kepes_ulam_growth.svg`` — Stanislaw Ulam (1966) recursive cellular growth
+      pattern on :math:`\mathbb{Z}^2` through generation 8 (89 cells, :math:`D_{4h}`
+      symmetry) paired with the exact popcount frontier spectrum.
+   3. ``kepes_rational_moire.svg`` — Exact Pythagorean :math:`(4,3,5)` and
+      :math:`(15,8,17)` rational-angle rotated square grids revealing exact
+      coincidence superlattices and rational moiré beat quadrances.
+   4. ``kepes_chladni_nodal.svg`` — Exact :math:`(m, n) = (3, 5)` anti-symmetric
+      and symmetric Chladni nodal contours connecting Kepes's *New Landscape*
+      directly to Hans Kayser's Lambdoma :math:`L(5, 3) = 5/3`.
+   5. ``docsrc/_static/medallion.svg`` — Clean ``emblem_only`` Pantheon medallion
+      depicting a Pythagorean rational-angle moiré modular square grid inside a
+      calibrated circular badge.
+
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.kepes.figures.render_dynamic_equilibrium_svg
+   src.geometor.kepes.figures.render_ulam_growth_svg
+   src.geometor.kepes.figures.render_rational_moire_svg
+   src.geometor.kepes.figures.render_chladni_nodal_svg
+   src.geometor.kepes.figures.render_medallion_svg
+   src.geometor.kepes.figures.generate_all_figures
+
+
+Module Contents
+---------------
+
+.. py:function:: render_dynamic_equilibrium_svg() -> str
+
+   Render Gestalt dynamic equilibrium over :math:`\mathbb{Q}(\phi, \sqrt{2})`.
+
+   Uses :func:`~geometor.kepes.equilibrium.canonical_equilibrium_composition` to
+   plot three asymmetric modular visual masses (golden, root-2, and square),
+   their unbalanced visual centroid :math:`\bar{\mathbf{x}}_0`, the exact
+   solved compensating counterbalance accent restoring :math:`\bar{\mathbf{x}} = (5, 3)`,
+   quadrance-tension vectors, and an optical-moment comparison panel.
+
+   :returns: Valid 5-layer ``.euclid-graphic`` SVG XML string.
+
+
+.. py:function:: render_ulam_growth_svg() -> str
+
+   Render Stanislaw Ulam's 1966 square-lattice growth crystal through ``t = 8``.
+
+   Left panel renders all 89 occupied cells on :math:`\mathbb{Z}^2` color-coded
+   by exact checkerboard generation parity with :math:`D_{4h}` reflection axes.
+   Right panel plots the exact frontier spectrum
+   :math:`|F_t| = 4 \cdot 3^{\operatorname{popcount}(t) - 1}`.
+
+   :returns: Valid 5-layer ``.euclid-graphic`` SVG XML string.
+
+
+.. py:function:: render_rational_moire_svg() -> str
+
+   Render Pythagorean ``(4,3,5)`` and ``(15,8,17)`` rational-angle moiré grids.
+
+   Uses :func:`~geometor.kepes.interference.rational_moire_analysis` to draw
+   two exact rational-angle superpositions of :math:`\mathbb{Z}^2` and
+   :math:`R(\mathbb{Z}^2)`, highlighting the exact coincidence site lattice
+   (CSL) fundamental square, coincidence nodes, and rational moiré beat
+   quadrance :math:`Q_{\text{beat}} = \frac{c}{2(c - a)}`.
+
+   :returns: Valid 5-layer ``.euclid-graphic`` SVG XML string.
+
+
+.. py:function:: render_chladni_nodal_svg() -> str
+
+   Render exact ``(3, 5)`` anti-symmetric and symmetric Chladni nodal plates.
+
+   Verifies :func:`~geometor.kepes.interference.chladni_mode` for ``(3, 5)``
+   with both signs, plotting zero-level standing-wave nodal contours, exact
+   nodal diagonals, and all 33 exact rational universal nodal crossings, while
+   linking directly to Hans Kayser's Lambdoma ratio :math:`L(5, 3) = 5/3`.
+
+   :returns: Valid 5-layer ``.euclid-graphic`` SVG XML string.
+
+
+.. py:function:: render_medallion_svg() -> str
+
+   Render the ``emblem_only`` Pantheon medallion for ``geometor/kepes``.
+
+   Depicts an exact Pythagorean :math:`(4, 3, 5)` rational-angle rotated moiré
+   modular square grid inside a dark circular badge (``#0e1410``) with emerald
+   (``#2e6f40``) and gold (``#d4af37``) strokes and zero text or JavaScript.
+
+   :returns: Valid 200x200 5-layer ``.euclid-graphic`` Pantheon medallion SVG XML string.
+
+
+.. py:function:: generate_all_figures(repo_root: pathlib.Path | None = None) -> list[pathlib.Path]
+
+   Write all four catalog SVG figures and the Pantheon medallion to ``docsrc/``.
+
+   :param repo_root: Optional repository root path (defaults to the ``kepes`` repo).
+
+   :returns: List of written absolute SVG file paths.
+
+
